@@ -1,0 +1,6 @@
+node_modules/
+artifacts/
+exports/
+.openai/
+.env
+.env.*
