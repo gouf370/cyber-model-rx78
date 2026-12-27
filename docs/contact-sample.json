@@ -1,0 +1,1122 @@
+{
+ "summary": {
+  "samples": 84,
+  "pairChecks": 265098,
+  "aabbOverlaps": 8037,
+  "triangleContacts": 4105
+ },
+ "rows": [
+  {
+   "name": "bare",
+   "opt": {
+    "gear": false
+   },
+   "mode": "body",
+   "count": 38952,
+   "broad": 330,
+   "total": 84
+  },
+  {
+   "name": "rifle",
+   "opt": {
+    "weapon": "rifle",
+    "shield": "arm"
+   },
+   "mode": "gear",
+   "count": 7220,
+   "broad": 214,
+   "total": 31
+  },
+  {
+   "name": "napalm",
+   "opt": {
+    "weapon": "napalm",
+    "shield": "arm"
+   },
+   "mode": "gear",
+   "count": 8810,
+   "broad": 243,
+   "total": 32
+  },
+  {
+   "name": "bazooka",
+   "opt": {
+    "weapon": "bazooka",
+    "shield": "arm"
+   },
+   "mode": "gear",
+   "count": 7832,
+   "broad": 219,
+   "total": 38
+  },
+  {
+   "name": "saber",
+   "opt": {
+    "weapon": "saber",
+    "shield": "arm"
+   },
+   "mode": "gear",
+   "count": 3852,
+   "broad": 143,
+   "total": 21
+  },
+  {
+   "name": "dual",
+   "opt": {
+    "weapon": "dual",
+    "shield": "none"
+   },
+   "mode": "gear",
+   "count": 1176,
+   "broad": 30,
+   "total": 18
+  },
+  {
+   "name": "javelin",
+   "opt": {
+    "weapon": "javelin",
+    "shield": "arm"
+   },
+   "mode": "gear",
+   "count": 5690,
+   "broad": 169,
+   "total": 20
+  },
+  {
+   "name": "hammer",
+   "opt": {
+    "weapon": "hammer",
+    "shield": "arm"
+   },
+   "mode": "gear",
+   "count": 8444,
+   "broad": 150,
+   "total": 22
+  },
+  {
+   "name": "none",
+   "opt": {
+    "weapon": "none",
+    "shield": "arm"
+   },
+   "mode": "gear",
+   "count": 3548,
+   "broad": 135,
+   "total": 15
+  },
+  {
+   "name": "rifle-hip",
+   "opt": {
+    "weapon": "rifle",
+    "carry": "hip",
+    "shield": "back"
+   },
+   "mode": "gear",
+   "count": 7220,
+   "broad": 21,
+   "total": 7
+  },
+  {
+   "name": "bazooka-hip",
+   "opt": {
+    "weapon": "bazooka",
+    "carry": "hip",
+    "shield": "arm"
+   },
+   "mode": "gear",
+   "count": 7832,
+   "broad": 137,
+   "total": 16
+  },
+  {
+   "name": "rifle-shield",
+   "opt": {
+    "weapon": "rifle",
+    "carry": "shield",
+    "shield": "arm"
+   },
+   "mode": "gear",
+   "count": 7220,
+   "broad": 189,
+   "total": 17
+  },
+  {
+   "name": "head-0",
+   "opt": {
+    "view": "head",
+    "stand": false,
+    "motions": {
+     "head": 0
+    }
+   },
+   "mode": "within",
+   "count": 120,
+   "broad": 57,
+   "total": 35
+  },
+  {
+   "name": "head-50",
+   "opt": {
+    "view": "head",
+    "stand": false,
+    "motions": {
+     "head": 50
+    }
+   },
+   "mode": "within",
+   "count": 120,
+   "broad": 70,
+   "total": 35
+  },
+  {
+   "name": "head-100",
+   "opt": {
+    "view": "head",
+    "stand": false,
+    "motions": {
+     "head": 100
+    }
+   },
+   "mode": "within",
+   "count": 120,
+   "broad": 76,
+   "total": 35
+  },
+  {
+   "name": "vents-0",
+   "opt": {
+    "view": "chest",
+    "stand": false,
+    "motions": {
+     "vents": 0
+    }
+   },
+   "mode": "within",
+   "count": 703,
+   "broad": 168,
+   "total": 124
+  },
+  {
+   "name": "vents-50",
+   "opt": {
+    "view": "chest",
+    "stand": false,
+    "motions": {
+     "vents": 50
+    }
+   },
+   "mode": "within",
+   "count": 703,
+   "broad": 170,
+   "total": 120
+  },
+  {
+   "name": "vents-100",
+   "opt": {
+    "view": "chest",
+    "stand": false,
+    "motions": {
+     "vents": 100
+    }
+   },
+   "mode": "within",
+   "count": 703,
+   "broad": 170,
+   "total": 120
+  },
+  {
+   "name": "hatch-0",
+   "opt": {
+    "view": "chest",
+    "stand": false,
+    "motions": {
+     "hatch": 0
+    }
+   },
+   "mode": "within",
+   "count": 703,
+   "broad": 168,
+   "total": 124
+  },
+  {
+   "name": "hatch-50",
+   "opt": {
+    "view": "chest",
+    "stand": false,
+    "motions": {
+     "hatch": 50
+    }
+   },
+   "mode": "within",
+   "count": 703,
+   "broad": 169,
+   "total": 122
+  },
+  {
+   "name": "hatch-100",
+   "opt": {
+    "view": "chest",
+    "stand": false,
+    "motions": {
+     "hatch": 100
+    }
+   },
+   "mode": "within",
+   "count": 703,
+   "broad": 168,
+   "total": 122
+  },
+  {
+   "name": "shutter-0",
+   "opt": {
+    "view": "chest",
+    "stand": false,
+    "motions": {
+     "shutter": 0
+    }
+   },
+   "mode": "within",
+   "count": 703,
+   "broad": 168,
+   "total": 124
+  },
+  {
+   "name": "shutter-50",
+   "opt": {
+    "view": "chest",
+    "stand": false,
+    "motions": {
+     "shutter": 50
+    }
+   },
+   "mode": "within",
+   "count": 703,
+   "broad": 169,
+   "total": 125
+  },
+  {
+   "name": "shutter-100",
+   "opt": {
+    "view": "chest",
+    "stand": false,
+    "motions": {
+     "shutter": 100
+    }
+   },
+   "mode": "within",
+   "count": 703,
+   "broad": 169,
+   "total": 125
+  },
+  {
+   "name": "fold-0",
+   "opt": {
+    "view": "core",
+    "stand": false,
+    "motions": {
+     "fold": 0
+    }
+   },
+   "mode": "within",
+   "count": 351,
+   "broad": 61,
+   "total": 50
+  },
+  {
+   "name": "fold-50",
+   "opt": {
+    "view": "core",
+    "stand": false,
+    "motions": {
+     "fold": 50
+    }
+   },
+   "mode": "within",
+   "count": 351,
+   "broad": 94,
+   "total": 65
+  },
+  {
+   "name": "fold-100",
+   "opt": {
+    "view": "core",
+    "stand": false,
+    "motions": {
+     "fold": 100
+    }
+   },
+   "mode": "within",
+   "count": 351,
+   "broad": 92,
+   "total": 61
+  },
+  {
+   "name": "canopy-0",
+   "opt": {
+    "view": "core",
+    "stand": false,
+    "motions": {
+     "canopy": 0
+    }
+   },
+   "mode": "within",
+   "count": 351,
+   "broad": 61,
+   "total": 50
+  },
+  {
+   "name": "canopy-50",
+   "opt": {
+    "view": "core",
+    "stand": false,
+    "motions": {
+     "canopy": 50
+    }
+   },
+   "mode": "within",
+   "count": 351,
+   "broad": 57,
+   "total": 47
+  },
+  {
+   "name": "canopy-100",
+   "opt": {
+    "view": "core",
+    "stand": false,
+    "motions": {
+     "canopy": 100
+    }
+   },
+   "mode": "within",
+   "count": 351,
+   "broad": 56,
+   "total": 45
+  },
+  {
+   "name": "leftKnee-0",
+   "opt": {
+    "view": "left-leg",
+    "stand": false,
+    "motions": {
+     "leftKnee": 0
+    }
+   },
+   "mode": "within",
+   "count": 300,
+   "broad": 145,
+   "total": 80
+  },
+  {
+   "name": "leftKnee-50",
+   "opt": {
+    "view": "left-leg",
+    "stand": false,
+    "motions": {
+     "leftKnee": 50
+    }
+   },
+   "mode": "within",
+   "count": 300,
+   "broad": 167,
+   "total": 79
+  },
+  {
+   "name": "leftKnee-100",
+   "opt": {
+    "view": "left-leg",
+    "stand": false,
+    "motions": {
+     "leftKnee": 100
+    }
+   },
+   "mode": "within",
+   "count": 300,
+   "broad": 165,
+   "total": 86
+  },
+  {
+   "name": "leftToe-0",
+   "opt": {
+    "view": "left-foot",
+    "stand": false,
+    "motions": {
+     "leftToe": 0
+    }
+   },
+   "mode": "within",
+   "count": 325,
+   "broad": 137,
+   "total": 84
+  },
+  {
+   "name": "leftToe-50",
+   "opt": {
+    "view": "left-foot",
+    "stand": false,
+    "motions": {
+     "leftToe": 50
+    }
+   },
+   "mode": "within",
+   "count": 325,
+   "broad": 137,
+   "total": 85
+  },
+  {
+   "name": "leftToe-100",
+   "opt": {
+    "view": "left-foot",
+    "stand": false,
+    "motions": {
+     "leftToe": 100
+    }
+   },
+   "mode": "within",
+   "count": 325,
+   "broad": 137,
+   "total": 86
+  },
+  {
+   "name": "leftElbow-0",
+   "opt": {
+    "view": "left-arm",
+    "stand": false,
+    "motions": {
+     "leftElbow": 0
+    }
+   },
+   "mode": "within",
+   "count": 561,
+   "broad": 152,
+   "total": 74
+  },
+  {
+   "name": "leftElbow-50",
+   "opt": {
+    "view": "left-arm",
+    "stand": false,
+    "motions": {
+     "leftElbow": 50
+    }
+   },
+   "mode": "within",
+   "count": 561,
+   "broad": 162,
+   "total": 78
+  },
+  {
+   "name": "leftElbow-100",
+   "opt": {
+    "view": "left-arm",
+    "stand": false,
+    "motions": {
+     "leftElbow": 100
+    }
+   },
+   "mode": "within",
+   "count": 561,
+   "broad": 201,
+   "total": 84
+  },
+  {
+   "name": "heat-0",
+   "opt": {
+    "view": "waist",
+    "stand": false,
+    "motions": {
+     "heat": 0
+    }
+   },
+   "mode": "within",
+   "count": 528,
+   "broad": 100,
+   "total": 73
+  },
+  {
+   "name": "heat-50",
+   "opt": {
+    "view": "waist",
+    "stand": false,
+    "motions": {
+     "heat": 50
+    }
+   },
+   "mode": "within",
+   "count": 528,
+   "broad": 100,
+   "total": 72
+  },
+  {
+   "name": "heat-100",
+   "opt": {
+    "view": "waist",
+    "stand": false,
+    "motions": {
+     "heat": 100
+    }
+   },
+   "mode": "within",
+   "count": 528,
+   "broad": 100,
+   "total": 72
+  },
+  {
+   "name": "visor-0",
+   "opt": {
+    "view": "shield",
+    "stand": false,
+    "motions": {
+     "visor": 0
+    }
+   },
+   "mode": "within",
+   "count": 45,
+   "broad": 14,
+   "total": 11
+  },
+  {
+   "name": "visor-50",
+   "opt": {
+    "view": "shield",
+    "stand": false,
+    "motions": {
+     "visor": 50
+    }
+   },
+   "mode": "within",
+   "count": 45,
+   "broad": 14,
+   "total": 11
+  },
+  {
+   "name": "visor-100",
+   "opt": {
+    "view": "shield",
+    "stand": false,
+    "motions": {
+     "visor": 100
+    }
+   },
+   "mode": "within",
+   "count": 45,
+   "broad": 14,
+   "total": 11
+  },
+  {
+   "name": "rail-0",
+   "opt": {
+    "view": "shield",
+    "stand": false,
+    "motions": {
+     "rail": 0
+    }
+   },
+   "mode": "within",
+   "count": 45,
+   "broad": 14,
+   "total": 11
+  },
+  {
+   "name": "rail-50",
+   "opt": {
+    "view": "shield",
+    "stand": false,
+    "motions": {
+     "rail": 50
+    }
+   },
+   "mode": "within",
+   "count": 45,
+   "broad": 14,
+   "total": 11
+  },
+  {
+   "name": "rail-100",
+   "opt": {
+    "view": "shield",
+    "stand": false,
+    "motions": {
+     "rail": 100
+    }
+   },
+   "mode": "within",
+   "count": 45,
+   "broad": 14,
+   "total": 11
+  },
+  {
+   "name": "scope-0",
+   "opt": {
+    "view": "rifle",
+    "stand": false,
+    "motions": {
+     "scope": 0
+    }
+   },
+   "mode": "within",
+   "count": 66,
+   "broad": 32,
+   "total": 26
+  },
+  {
+   "name": "scope-50",
+   "opt": {
+    "view": "rifle",
+    "stand": false,
+    "motions": {
+     "scope": 50
+    }
+   },
+   "mode": "within",
+   "count": 66,
+   "broad": 34,
+   "total": 26
+  },
+  {
+   "name": "scope-100",
+   "opt": {
+    "view": "rifle",
+    "stand": false,
+    "motions": {
+     "scope": 100
+    }
+   },
+   "mode": "within",
+   "count": 66,
+   "broad": 31,
+   "total": 26
+  },
+  {
+   "name": "grip-0",
+   "opt": {
+    "view": "rifle",
+    "stand": false,
+    "motions": {
+     "grip": 0
+    }
+   },
+   "mode": "within",
+   "count": 66,
+   "broad": 32,
+   "total": 26
+  },
+  {
+   "name": "grip-50",
+   "opt": {
+    "view": "rifle",
+    "stand": false,
+    "motions": {
+     "grip": 50
+    }
+   },
+   "mode": "within",
+   "count": 66,
+   "broad": 33,
+   "total": 29
+  },
+  {
+   "name": "grip-100",
+   "opt": {
+    "view": "rifle",
+    "stand": false,
+    "motions": {
+     "grip": 100
+    }
+   },
+   "mode": "within",
+   "count": 66,
+   "broad": 33,
+   "total": 27
+  },
+  {
+   "name": "rackClip-0",
+   "opt": {
+    "view": "rifle",
+    "stand": false,
+    "motions": {
+     "rackClip": 0
+    }
+   },
+   "mode": "within",
+   "count": 66,
+   "broad": 32,
+   "total": 26
+  },
+  {
+   "name": "rackClip-50",
+   "opt": {
+    "view": "rifle",
+    "stand": false,
+    "motions": {
+     "rackClip": 50
+    }
+   },
+   "mode": "within",
+   "count": 66,
+   "broad": 32,
+   "total": 26
+  },
+  {
+   "name": "rackClip-100",
+   "opt": {
+    "view": "rifle",
+    "stand": false,
+    "motions": {
+     "rackClip": 100
+    }
+   },
+   "mode": "within",
+   "count": 66,
+   "broad": 32,
+   "total": 26
+  },
+  {
+   "name": "sight-0",
+   "opt": {
+    "view": "bazooka",
+    "stand": false,
+    "motions": {
+     "sight": 0
+    }
+   },
+   "mode": "within",
+   "count": 91,
+   "broad": 25,
+   "total": 22
+  },
+  {
+   "name": "sight-50",
+   "opt": {
+    "view": "bazooka",
+    "stand": false,
+    "motions": {
+     "sight": 50
+    }
+   },
+   "mode": "within",
+   "count": 91,
+   "broad": 28,
+   "total": 22
+  },
+  {
+   "name": "sight-100",
+   "opt": {
+    "view": "bazooka",
+    "stand": false,
+    "motions": {
+     "sight": 100
+    }
+   },
+   "mode": "within",
+   "count": 91,
+   "broad": 28,
+   "total": 22
+  },
+  {
+   "name": "bazGrip-0",
+   "opt": {
+    "view": "bazooka",
+    "stand": false,
+    "motions": {
+     "bazGrip": 0
+    }
+   },
+   "mode": "within",
+   "count": 91,
+   "broad": 25,
+   "total": 22
+  },
+  {
+   "name": "bazGrip-50",
+   "opt": {
+    "view": "bazooka",
+    "stand": false,
+    "motions": {
+     "bazGrip": 50
+    }
+   },
+   "mode": "within",
+   "count": 91,
+   "broad": 25,
+   "total": 22
+  },
+  {
+   "name": "bazGrip-100",
+   "opt": {
+    "view": "bazooka",
+    "stand": false,
+    "motions": {
+     "bazGrip": 100
+    }
+   },
+   "mode": "within",
+   "count": 91,
+   "broad": 25,
+   "total": 22
+  },
+  {
+   "name": "bazClip-0",
+   "opt": {
+    "view": "bazooka",
+    "stand": false,
+    "motions": {
+     "bazClip": 0
+    }
+   },
+   "mode": "within",
+   "count": 91,
+   "broad": 25,
+   "total": 22
+  },
+  {
+   "name": "bazClip-50",
+   "opt": {
+    "view": "bazooka",
+    "stand": false,
+    "motions": {
+     "bazClip": 50
+    }
+   },
+   "mode": "within",
+   "count": 91,
+   "broad": 25,
+   "total": 22
+  },
+  {
+   "name": "bazClip-100",
+   "opt": {
+    "view": "bazooka",
+    "stand": false,
+    "motions": {
+     "bazClip": 100
+    }
+   },
+   "mode": "within",
+   "count": 91,
+   "broad": 25,
+   "total": 22
+  },
+  {
+   "name": "missiles-0",
+   "opt": {
+    "view": "core",
+    "stand": false,
+    "motions": {
+     "missiles": 0
+    }
+   },
+   "mode": "within",
+   "count": 351,
+   "broad": 61,
+   "total": 50
+  },
+  {
+   "name": "missiles-50",
+   "opt": {
+    "view": "core",
+    "stand": false,
+    "motions": {
+     "missiles": 50
+    }
+   },
+   "mode": "within",
+   "count": 351,
+   "broad": 61,
+   "total": 50
+  },
+  {
+   "name": "missiles-100",
+   "opt": {
+    "view": "core",
+    "stand": false,
+    "motions": {
+     "missiles": 100
+    }
+   },
+   "mode": "within",
+   "count": 351,
+   "broad": 61,
+   "total": 48
+  },
+  {
+   "name": "leftCuff-0",
+   "opt": {
+    "view": "left-foot",
+    "stand": false,
+    "motions": {
+     "leftCuff": 0
+    }
+   },
+   "mode": "within",
+   "count": 325,
+   "broad": 137,
+   "total": 84
+  },
+  {
+   "name": "leftCuff-50",
+   "opt": {
+    "view": "left-foot",
+    "stand": false,
+    "motions": {
+     "leftCuff": 50
+    }
+   },
+   "mode": "within",
+   "count": 325,
+   "broad": 138,
+   "total": 82
+  },
+  {
+   "name": "leftCuff-100",
+   "opt": {
+    "view": "left-foot",
+    "stand": false,
+    "motions": {
+     "leftCuff": 100
+    }
+   },
+   "mode": "within",
+   "count": 325,
+   "broad": 139,
+   "total": 82
+  },
+  {
+   "name": "leftHeel-0",
+   "opt": {
+    "view": "left-foot",
+    "stand": false,
+    "motions": {
+     "leftHeel": 0
+    }
+   },
+   "mode": "within",
+   "count": 325,
+   "broad": 137,
+   "total": 84
+  },
+  {
+   "name": "leftHeel-50",
+   "opt": {
+    "view": "left-foot",
+    "stand": false,
+    "motions": {
+     "leftHeel": 50
+    }
+   },
+   "mode": "within",
+   "count": 325,
+   "broad": 148,
+   "total": 86
+  },
+  {
+   "name": "leftHeel-100",
+   "opt": {
+    "view": "left-foot",
+    "stand": false,
+    "motions": {
+     "leftHeel": 100
+    }
+   },
+   "mode": "within",
+   "count": 325,
+   "broad": 157,
+   "total": 89
+  },
+  {
+   "name": "napalm-0",
+   "opt": {
+    "view": "napalm",
+    "explode": 0
+   },
+   "mode": "within",
+   "count": 10,
+   "broad": 7,
+   "total": 3
+  },
+  {
+   "name": "napalm-50",
+   "opt": {
+    "view": "napalm",
+    "explode": 50
+   },
+   "mode": "within",
+   "count": 10,
+   "broad": 4,
+   "total": 4
+  },
+  {
+   "name": "napalm-100",
+   "opt": {
+    "view": "napalm",
+    "explode": 100
+   },
+   "mode": "within",
+   "count": 10,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "name": "backpack-0",
+   "opt": {
+    "view": "backpack",
+    "explode": 0
+   },
+   "mode": "within",
+   "count": 45,
+   "broad": 23,
+   "total": 17
+  },
+  {
+   "name": "backpack-50",
+   "opt": {
+    "view": "backpack",
+    "explode": 50
+   },
+   "mode": "within",
+   "count": 45,
+   "broad": 7,
+   "total": 6
+  },
+  {
+   "name": "backpack-100",
+   "opt": {
+    "view": "backpack",
+    "explode": 100
+   },
+   "mode": "within",
+   "count": 45,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "name": "main-0",
+   "opt": {
+    "explode": 0
+   },
+   "mode": "body",
+   "count": 46172,
+   "broad": 525,
+   "total": 115
+  },
+  {
+   "name": "main-50",
+   "opt": {
+    "explode": 50
+   },
+   "mode": "body",
+   "count": 46172,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "name": "main-100",
+   "opt": {
+    "explode": 100
+   },
+   "mode": "body",
+   "count": 46172,
+   "broad": 0,
+   "total": 0
+  }
+ ]
+}

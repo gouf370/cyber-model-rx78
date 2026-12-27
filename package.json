@@ -1,0 +1,33 @@
+{
+  "name": "rx-78-2-model-kit-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/verify.js && node scripts/build.js",
+    "check": "node scripts/verify.js --strict && node scripts/marking-audit.js --strict && node tests/interaction.js && node scripts/build.js --offline && node tests/gestures.js",
+    "offline": "node scripts/build.js --offline",
+    "render": "node scripts/render.js",
+    "check:gl": "node tests/gpu.js",
+    "audit:contacts": "node scripts/audit.js",
+    "calibrate": "node scripts/calibrate.js && node scripts/assets.js",
+    "audit:marks": "node scripts/marking-audit.js --strict --capture",
+    "review:marks": "node scripts/marking-review.js docs/markings 2"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@fontsource/barlow-condensed": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7",
+    "@napi-rs/canvas": "0.1.87",
+    "esbuild": "0.25.10",
+    "koffi": "2.15.2",
+    "linkedom": "0.18.12",
+    "pngjs": "7.0.0",
+    "three-mesh-bvh": "0.9.2"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

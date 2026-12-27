@@ -1,0 +1,287 @@
+{
+  "version": "MG 1/100 RX-78-2 ガンダム Ver.2.0 · 2008 · 0155520 · 2028924 · 557",
+  "revision": 2,
+  "manual": {
+    "bytes": 3785660,
+    "sha256": "0b26ab7c86a8abd6ce2274c0ee69fa93e3d1484da0f77da7a39dc3e29ef073ac",
+    "spreads": 12
+  },
+  "directory": "https://manual.bandai-hobby.net/?freeword=2028924",
+  "searchProvider": "Yahoo! JAPAN",
+  "queries": [
+    "MG 1/100 RX-78-2 ガンダム Ver.2.0 マーキングシール 102 ガンダムデカール 貼り",
+    "MG RX-78-2 ガンダム Ver.2.0 シール デカール 肩 ランドセル コアファイター 素組み",
+    "MG RX-78-2 Gundam Ver 2.0 stickers markings dry transfer decal sheet shoulders original 2008",
+    "MG 1/100 ガンダム Ver.2.0 0155520 ホイルシール ガンダムデカール 画像",
+    "MG ガンダム Ver.2.0 取扱説明書 シール 貼り方 ビームライフル スーパーナパーム マーキング",
+    "MG 1/100 RX-78-2 Ver2.0 ガンダム デカール 貼ってみた バズーカ シールド",
+    "MG RX-78-2 Ver.2.0 ガンダム コアファイター マーキング WB 正面 翼",
+    "MG 1/100 RX-78-2 ガンダム Ver.2.0 背面 脹脛 膝 ランドセル スラスター アップ レビュー",
+    "Gundam MG RX 78 2 2.0 素组 贴纸 刮贴 细节 盾牌 腰部 背面",
+    "MG RX-78-2 2.0 데칼 마킹 건담 어깨 습식 데칼 달롱넷",
+    "\"MG 1/100\" \"ガンダム Ver.2.0\" \"シール\" ランナー レビュー 画像 -RG",
+    "MG RX-78-2 ver 2.0 gunpla \"dry transfers\" unboxing -RG -HG 2008 Gundam stickers",
+    "\"MG\" \"RX-78-2 ガンダムVer.2.0\" 付属シール ランナー -RG",
+    "\"MG 1/100\" \"Gundam Ver.2.0\" \"SUPER NAPALM\" \"X4\" decal scan 第2版",
+    "\"MG\" \"ガンダム Ver2.0\" マーキングシール ガンダムデカール 肩 -RG -水転写",
+    "\"MG\" \"ガンダムVer.2.0\" 素組み ヒザ 背面 シール つま先 ふくらはぎ -RG",
+    "\"MG\" \"ガンダム Ver.2.0\" \"コア・ファイター\" 翼 先端 シール 背面 -RG",
+    "MG 1/100 \"RX-78-2\" ver2.0 gundam gunpla 2008 model decal gun dry transfer photos",
+    "site:robot.watch.impress.co.jp ガンダム Ver.2.0 「ガンダムデカール」 MG RX-78-2 ガンダム 完成",
+    "site:1999.co.jp ガンダム Ver.2.0 MG RX78-2 ガンダム Ver2 2008 バンダイ ガンプラ",
+    "MG 1/100 RX-78-2 \"Ver.2.0\" 付属 デカール ガンダム 完成 102 WB ガンプラ -RG -HG -PG",
+    "MG \"RX-78-2\" ver 2.0 單體 2008 轉印貼 貼紙 萬代 完工 模型 素組 -RG",
+    "MG RX-78-2 \"ver.2.0\" マーキングシール シールのみ ガンダムデカール 102 残り 未使用 -rg -3.0",
+    "MG RX-78-2 ガンダム Ver.2.0 完成 デカール貼り スーパーナパーム 2008 プラモデル -RG -3.0",
+    "site:78dm.net MG RX78 2.0 转印贴纸 板件实物 2008 元祖",
+    "ガンプラ MG ガンダムVer.2.0 リアスカート 折りたたみ ガンダムデカール 手持ち 貼り込み レビュー -RG"
+  ],
+  "method": "正文与原图分开记录，使用原始链接。按手册区分装配位置、箔贴与标记例。图片只用于比对。页码以印刷页为准，PDF 文件页另列。",
+  "references": [
+    {
+      "name": "说明书库 557",
+      "category": "厂商",
+      "url": "https://manual.bandai-hobby.net/menus/detail/557",
+      "observation": "核对原文商品名、商品编号、比例及说明书下载位置。"
+    },
+    {
+      "name": "BANDAI SPIRITS",
+      "category": "厂商",
+      "url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4543112555205000&grp_id=5325",
+      "observation": "核对发行日、可动骨架、收纳机构和附件。"
+    },
+    {
+      "name": "板件和附属贴纸",
+      "category": "手册",
+      "url": "https://manual.bandai-hobby.net/pdf/557.pdf#page=3",
+      "observation": "核对 Ver.2.0、板件、禁用件和三类附属贴纸。",
+      "pdfPage": 3,
+      "printedPage": "4–5"
+    },
+    {
+      "name": "头部组装 · 步骤 3",
+      "category": "手册",
+      "url": "https://manual.bandai-hobby.net/pdf/557.pdf#page=6",
+      "observation": "头部 C4 与 C5，箔贴 ア、イ、ウ 的边界及方向。",
+      "pdfPage": 6,
+      "printedPage": "10"
+    },
+    {
+      "name": "武器 · 步骤 13–15",
+      "category": "手册",
+      "url": "https://manual.bandai-hobby.net/pdf/557.pdf#page=10",
+      "observation": "K20 步枪护罩、G12 双联件、G14 筒体、G15 前盖及火箭筒弹仓。",
+      "pdfPage": 10,
+      "printedPage": "18–19"
+    },
+    {
+      "name": "武器与盾牌",
+      "category": "手册",
+      "url": "https://manual.bandai-hobby.net/pdf/557.pdf#page=11",
+      "observation": "火箭筒、观察窗及 D22 背面配件。",
+      "pdfPage": 11,
+      "printedPage": "20–21"
+    },
+    {
+      "name": "Seal 标记示例",
+      "category": "手册",
+      "url": "https://manual.bandai-hobby.net/pdf/557.pdf#page=12",
+      "observation": "平假名为标记贴，拉丁字母为干转印。按引线、反面注记、左右差别和倍数确定贴放位置，图上没有给 J 指定位置。",
+      "pdfPage": 12,
+      "printedPage": "23"
+    },
+    {
+      "name": "Dalong · MG 111",
+      "category": "板件及说明书副本",
+      "url": "https://www.dalong.net/reviews/mg/m111/m111_i.htm",
+      "observation": "同盒板件与贴纸表，对照第 23 页低对比度引线。",
+      "images": [
+        "https://www.dalong.net/reviews/mg/m111/p/m111_runner.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_mb0023.JPG"
+      ]
+    },
+    {
+      "name": "ガンプラの山を崩せ",
+      "category": "同版实物",
+      "url": "https://schizophonic9.com/re9/mg_gundamver2.html",
+      "observation": "对照三种随盒贴纸。H 比 J 的 102 小，H 本身带锚徽。M、N 为 WB 的两种排列。",
+      "images": [
+        "https://schizophonic9.com/re9/mg_gundamver2002.jpg"
+      ]
+    },
+    {
+      "name": "ガンプラ ポッチ",
+      "category": "同版实物",
+      "url": "https://gunplapocchi.com/mg-gundam-ver2/",
+      "observation": "交叉核对附属贴纸、干转印与箔贴，无额外水贴。",
+      "images": [
+        "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-04.jpg"
+      ]
+    },
+    {
+      "name": "ガンプラ BLOG",
+      "category": "同版实物",
+      "url": "https://www.gunplablog.com/archives/gunpla/08750mg_rx782_v/",
+      "observation": "对照附属贴纸套数与眼框轮廓。",
+      "images": [
+        "https://www.gunplablog.com/img/026/R1033618.jpg"
+      ]
+    },
+    {
+      "name": "Hobby Search",
+      "category": "同版实物",
+      "url": "https://www.1999.co.jp/10072610",
+      "observation": "对照原套件板件及贴纸，对另售贴花做排除。",
+      "images": [
+        "https://www.1999.co.jp/itbig07/10072610n.jpg",
+        "https://www.1999.co.jp/itbig07/10072610n2.jpg"
+      ]
+    },
+    {
+      "name": "Robot Watch",
+      "category": "同版组装",
+      "url": "https://robot.watch.impress.co.jp/cda/column/2009/04/09/1702.html",
+      "observation": "对照透明底件、完整黑色箔贴外框、黄色双眼和两个红色摄影机贴片。",
+      "images": [
+        "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_34.jpg",
+        "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_35.jpg",
+        "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_38.jpg"
+      ]
+    },
+    {
+      "name": "Dalong · 肩部俯看",
+      "category": "同版贴标完成例",
+      "url": "https://www.dalong.net/reviews/mg/m111/m111_p.htm",
+      "observation": "两组斜上方照片在左右肩顶的框标两侧均可看到短槽。结合第 23 页肩上面注记，复核 F13 上的く。槽深和槽底形状为估计。",
+      "images": [
+        "https://www.dalong.net/reviews/mg/m111/p/m111_04.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_05.jpg"
+      ]
+    },
+    {
+      "name": "Dalong · 双肩及四肢",
+      "category": "同版贴标完成例",
+      "url": "https://www.dalong.net/reviews/mg/m111/m111_p.htm",
+      "observation": "对照 F13 正面 B+H 和 I，背面 H 与 I，胸侧折角、上臂、腕部和腿脚。作例含渗线，局部贴纸差别回查手册。",
+      "images": [
+        "https://www.dalong.net/reviews/mg/m111/p/m111_08.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_10.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_11.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_12.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_13.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_14.jpg"
+      ]
+    },
+    {
+      "name": "Dalong · 步枪与下挂燃烧弹",
+      "category": "同版贴标完成例",
+      "url": "https://www.dalong.net/reviews/mg/m111/m111_p.htm",
+      "observation": "核对 BEAM RIFLE、右端框、开窗、E 的分行、X4、筒口与吊耳位置。",
+      "images": [
+        "https://www.dalong.net/reviews/mg/m111/p/m111_18.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_20.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_24.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_25.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_26.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_27.jpg"
+      ]
+    },
+    {
+      "name": "Dalong · 火箭筒",
+      "category": "同版贴标完成例",
+      "url": "https://www.dalong.net/reviews/mg/m111/m111_p.htm",
+      "observation": "核对 C、D、G 和另一面的 B，单侧弹仓底部 X4，观察侧槽数量。",
+      "images": [
+        "https://www.dalong.net/reviews/mg/m111/p/m111_28.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_29.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_31.jpg"
+      ]
+    },
+    {
+      "name": "Dalong · 盾背",
+      "category": "同版贴标完成例",
+      "url": "https://www.dalong.net/reviews/mg/m111/m111_p.htm",
+      "observation": "将横向照片按观察窗朝上读图。ち 的箭头和 WINDOW、左右红色引导箭头及单侧 て。",
+      "images": [
+        "https://www.dalong.net/reviews/mg/m111/p/m111_35.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_36.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_37.jpg"
+      ]
+    },
+    {
+      "name": "Dalong · 核心战机",
+      "category": "同版贴标完成例",
+      "url": "https://www.dalong.net/reviews/mg/m111/m111_p.htm",
+      "observation": "对照机翼顶面、垂尾 WB 和舱盖两侧。",
+      "images": [
+        "https://www.dalong.net/reviews/mg/m111/p/m111_65.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_68.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_69.jpg",
+        "https://www.dalong.net/reviews/mg/m111/p/m111_70.jpg"
+      ]
+    },
+    {
+      "name": "ガンプラの山を崩せ · 背包及外壳",
+      "category": "同版素组",
+      "url": "https://schizophonic9.com/re9/mg_gundamver2.html",
+      "observation": "比对脸颊、面罩、肩甲边缘、背包底部双喷口、剑座、舱门和肘盖。比较图仅读取标注 Ver.2.0 的一侧。",
+      "images": [
+        "https://schizophonic9.com/re9/mg_gundamver2066.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2043.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2045.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2046.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2044.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2071.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2073.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2075.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2076.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2077.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2067.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2068.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2069.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2070.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2078.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2079.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2080.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2081.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2082.jpg"
+      ]
+    },
+    {
+      "name": "ガンプラの山を崩せ · 装备",
+      "category": "同版素组",
+      "url": "https://schizophonic9.com/re9/mg_gundamver2.html",
+      "observation": "区分步枪护罩与标记，辨认燃烧弹前盖分界、双联件、四孔、吊架和盾背加强筋。",
+      "images": [
+        "https://schizophonic9.com/re9/mg_gundamver2100.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2128.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2093.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2094.jpg",
+        "https://schizophonic9.com/re9/mg_gundamver2091.jpg"
+      ]
+    },
+    {
+      "name": "ガンプラ ポッチ · 装备",
+      "category": "同版素组",
+      "url": "https://gunplapocchi.com/mg-gundam-ver2/",
+      "observation": "核对瞄具、武器挂接以及火箭筒两面。",
+      "images": [
+        "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-33.jpg",
+        "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-39.jpg",
+        "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-42.jpg"
+      ]
+    },
+    {
+      "name": "另售ガンダムデカール",
+      "category": "排除",
+      "url": "https://www.1999.co.jp/10073983",
+      "observation": "独立销售的补充贴花，不能用来填补 P.23 未标的位置。"
+    },
+    {
+      "name": "制作例",
+      "category": "排除",
+      "url": "https://miffyburian.blog.fc2.com/blog-entry-1325.html",
+      "observation": "有另加贴花，不用来确定原盒标记。"
+    }
+  ]
+}

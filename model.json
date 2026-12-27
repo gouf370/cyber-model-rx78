@@ -1,0 +1,25 @@
+{
+  "id": "rx78-mg-2-557",
+  "model": "RX-78-2",
+  "name": "高达",
+  "original": "MG 1/100 RX-78-2ガンダム Ver2.0",
+  "manufacturer": "BANDAI",
+  "grade": "MG",
+  "scale": "1/100",
+  "edition": "Ver.2.0",
+  "release": "2008-07-26",
+  "catalogCode": "2028924",
+  "coverNumber": "0155520",
+  "jan": [
+    "4543112555205",
+    "4573102615831"
+  ],
+  "manualId": 557,
+  "manual": "https://manual.bandai-hobby.net/pdf/557.pdf",
+  "copyrightOwner": "万代",
+  "instanceCount": 367,
+  "runnerCount": 14,
+  "unit": "mm",
+  "heightNote": "以设定头顶高 18.0 m 按 1/100 换算，足底至头顶约 180 mm。天线尖端、剑柄、武器、支架另计。无同版成品量尺数据。",
+  "basis": "说明书分件、同版照片与正投影比例估算。造型、装甲厚度、插销与活动轨迹仅作结构教学。"
+}

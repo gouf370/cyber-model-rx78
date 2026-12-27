@@ -1,0 +1,211 @@
+{
+  "source": "https://manual.bandai-hobby.net/pdf/557.pdf",
+  "groups": 19,
+  "instances": 367,
+  "meshes": 1162,
+  "triangles": 295234,
+  "recesses": 49,
+  "markings": {
+    "sites": 91,
+    "designs": 45,
+    "owners": 58
+  },
+  "comparisons": 30,
+  "ledger": {
+    "A": 33,
+    "B": 8,
+    "C": 11,
+    "D": 25,
+    "E": 38,
+    "F": 22,
+    "G": 23,
+    "H": 52,
+    "I": 57,
+    "J": 50,
+    "K": 22,
+    "PC": 8,
+    "SB1": 2,
+    "HM-1": 13,
+    "POM": 3
+  },
+  "surfaceLayerMeshes": [
+    1044,
+    7,
+    94,
+    17
+  ],
+  "assembledVisible": 318,
+  "bareBounds": {
+    "min": [
+      -42.183843147856685,
+      -0.11800000071526952,
+      -22.5049991607666
+    ],
+    "max": [
+      42.183843147856685,
+      180.1772699356079,
+      27.63755684193572
+    ]
+  },
+  "partAudit": {
+    "only": 367,
+    "separated": 367,
+    "hidden": 367
+  },
+  "stepCounts": [
+    29,
+    48,
+    16,
+    31,
+    31,
+    134,
+    52,
+    51,
+    51,
+    33,
+    135,
+    296,
+    12,
+    17,
+    14,
+    8,
+    16,
+    10,
+    318
+  ],
+  "equipmentInputs": 72,
+  "motion": {
+    "distinctTransforms": 89,
+    "drivers": 39,
+    "samplesPerTransform": 101,
+    "rotationCount": 8989,
+    "rigidityChecks": 75750,
+    "maxPivotError": 1.0658141036401503e-14,
+    "maxMatrixError": 6.661338147750939e-16,
+    "returnError": 0
+  },
+  "pickAndLayers": {
+    "isolated": 367,
+    "minimumPixels": 230,
+    "groupViews": 228,
+    "reachable": 367,
+    "transparentCover": 2615,
+    "behindCanopy": 2365,
+    "tables": [
+      {
+        "group": "head",
+        "reachable": 16,
+        "instances": 16,
+        "masked": []
+      },
+      {
+        "group": "chest",
+        "reachable": 38,
+        "instances": 38,
+        "masked": []
+      },
+      {
+        "group": "core",
+        "reachable": 29,
+        "instances": 29,
+        "masked": []
+      },
+      {
+        "group": "backpack",
+        "reachable": 10,
+        "instances": 10,
+        "masked": []
+      },
+      {
+        "group": "right-arm",
+        "reachable": 34,
+        "instances": 34,
+        "masked": []
+      },
+      {
+        "group": "left-arm",
+        "reachable": 34,
+        "instances": 34,
+        "masked": []
+      },
+      {
+        "group": "waist",
+        "reachable": 33,
+        "instances": 33,
+        "masked": []
+      },
+      {
+        "group": "right-leg",
+        "reachable": 25,
+        "instances": 25,
+        "masked": []
+      },
+      {
+        "group": "left-leg",
+        "reachable": 25,
+        "instances": 25,
+        "masked": []
+      },
+      {
+        "group": "right-foot",
+        "reachable": 26,
+        "instances": 26,
+        "masked": []
+      },
+      {
+        "group": "left-foot",
+        "reachable": 26,
+        "instances": 26,
+        "masked": []
+      },
+      {
+        "group": "shield",
+        "reachable": 10,
+        "instances": 10,
+        "masked": []
+      },
+      {
+        "group": "rifle",
+        "reachable": 12,
+        "instances": 12,
+        "masked": []
+      },
+      {
+        "group": "napalm",
+        "reachable": 5,
+        "instances": 5,
+        "masked": []
+      },
+      {
+        "group": "sabers",
+        "reachable": 4,
+        "instances": 4,
+        "masked": []
+      },
+      {
+        "group": "bazooka",
+        "reachable": 14,
+        "instances": 14,
+        "masked": []
+      },
+      {
+        "group": "javelin",
+        "reachable": 7,
+        "instances": 7,
+        "masked": []
+      },
+      {
+        "group": "hammer",
+        "reachable": 16,
+        "instances": 16,
+        "masked": []
+      },
+      {
+        "group": "accessories",
+        "reachable": 3,
+        "instances": 3,
+        "masked": []
+      }
+    ]
+  }
+}

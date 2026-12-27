@@ -1,0 +1,5967 @@
+{
+  "projected": [
+    {
+      "view": "full",
+      "yaw": 0,
+      "pitch": 0,
+      "w": 976,
+      "h": 1840,
+      "centers": [
+        {
+          "key": "head-c4-ア",
+          "group": "head",
+          "id": "ア",
+          "x": 0.49949,
+          "y": 0.09342,
+          "n": 1222
+        },
+        {
+          "key": "head-c5-イ",
+          "group": "head",
+          "id": "イ",
+          "x": 0.49949,
+          "y": 0.0507,
+          "n": 332
+        },
+        {
+          "key": "chest-a13-こ",
+          "group": "chest",
+          "id": "こ",
+          "x": 0.58048,
+          "y": 0.28559,
+          "n": 84
+        },
+        {
+          "key": "chest-a20-か",
+          "group": "chest",
+          "id": "か",
+          "x": 0.5726,
+          "y": 0.30823,
+          "n": 29
+        },
+        {
+          "key": "chest-a20-す",
+          "group": "chest",
+          "id": "す",
+          "x": 0.41914,
+          "y": 0.32943,
+          "n": 48
+        },
+        {
+          "key": "chest-b8-か",
+          "group": "chest",
+          "id": "か",
+          "x": 0.3557,
+          "y": 0.16472,
+          "n": 12
+        },
+        {
+          "key": "chest-b8-k",
+          "group": "chest",
+          "id": "K",
+          "x": 0.31535,
+          "y": 0.23587,
+          "n": 9
+        },
+        {
+          "key": "chest-b8-か-2",
+          "group": "chest",
+          "id": "か",
+          "x": 0.6441,
+          "y": 0.16464,
+          "n": 14
+        },
+        {
+          "key": "chest-b8-l",
+          "group": "chest",
+          "id": "L",
+          "x": 0.68366,
+          "y": 0.23773,
+          "n": 12
+        },
+        {
+          "key": "chest-b8-o",
+          "group": "chest",
+          "id": "O",
+          "x": 0.62869,
+          "y": 0.19685,
+          "n": 15
+        },
+        {
+          "key": "right-arm-f13-i",
+          "group": "right-arm",
+          "id": "I",
+          "x": 0.22848,
+          "y": 0.16281,
+          "n": 1038
+        },
+        {
+          "key": "right-arm-f10-お",
+          "group": "right-arm",
+          "id": "お",
+          "x": 0.2173,
+          "y": 0.26952,
+          "n": 23
+        },
+        {
+          "key": "right-arm-f10-せ",
+          "group": "right-arm",
+          "id": "せ",
+          "x": 0.16291,
+          "y": 0.25924,
+          "n": 3
+        },
+        {
+          "key": "left-arm-f13-b",
+          "group": "left-arm",
+          "id": "B",
+          "x": 0.75767,
+          "y": 0.15526,
+          "n": 773
+        },
+        {
+          "key": "left-arm-f13-h",
+          "group": "left-arm",
+          "id": "H",
+          "x": 0.79101,
+          "y": 0.16976,
+          "n": 477
+        },
+        {
+          "key": "left-arm-f10-お",
+          "group": "left-arm",
+          "id": "お",
+          "x": 0.77999,
+          "y": 0.26961,
+          "n": 22
+        },
+        {
+          "key": "left-arm-f10-そ",
+          "group": "left-arm",
+          "id": "そ",
+          "x": 0.83607,
+          "y": 0.26069,
+          "n": 3
+        },
+        {
+          "key": "right-leg-f5-え",
+          "group": "right-leg",
+          "id": "え",
+          "x": 0.32312,
+          "y": 0.55635,
+          "n": 19
+        },
+        {
+          "key": "right-leg-f12-き",
+          "group": "right-leg",
+          "id": "き",
+          "x": 0.26584,
+          "y": 0.74562,
+          "n": 79
+        },
+        {
+          "key": "right-leg-f12-そ",
+          "group": "right-leg",
+          "id": "そ",
+          "x": 0.15164,
+          "y": 0.85,
+          "n": 1
+        },
+        {
+          "key": "left-leg-f7-え",
+          "group": "left-leg",
+          "id": "え",
+          "x": 0.67251,
+          "y": 0.55644,
+          "n": 19
+        },
+        {
+          "key": "left-leg-f12-き",
+          "group": "left-leg",
+          "id": "き",
+          "x": 0.7329,
+          "y": 0.74563,
+          "n": 77
+        },
+        {
+          "key": "left-leg-f12-せ",
+          "group": "left-leg",
+          "id": "せ",
+          "x": 0.84734,
+          "y": 0.85,
+          "n": 1
+        },
+        {
+          "key": "right-foot-a15-ぬ",
+          "group": "right-foot",
+          "id": "ぬ",
+          "x": 0.31792,
+          "y": 0.95691,
+          "n": 7
+        },
+        {
+          "key": "right-foot-a15-な",
+          "group": "right-foot",
+          "id": "な",
+          "x": 0.32185,
+          "y": 0.9574,
+          "n": 8
+        },
+        {
+          "key": "right-foot-e3-お",
+          "group": "right-foot",
+          "id": "お",
+          "x": 0.19419,
+          "y": 0.90281,
+          "n": 17
+        },
+        {
+          "key": "left-foot-e3-お",
+          "group": "left-foot",
+          "id": "お",
+          "x": 0.80464,
+          "y": 0.90285,
+          "n": 21
+        }
+      ],
+      "checks": [
+        {
+          "family": "arm",
+          "axis": "x",
+          "ids": "IH"
+        },
+        {
+          "family": "arm",
+          "axis": "y",
+          "ids": "BH"
+        },
+        {
+          "family": "chest",
+          "axis": "x",
+          "ids": "すこ"
+        }
+      ]
+    },
+    {
+      "view": "full",
+      "yaw": 180,
+      "pitch": 0,
+      "w": 976,
+      "h": 1840,
+      "centers": [
+        {
+          "key": "head-c5-ウ",
+          "group": "head",
+          "id": "ウ",
+          "x": 0.49946,
+          "y": 0.06265,
+          "n": 333
+        },
+        {
+          "key": "head-d20-え",
+          "group": "head",
+          "id": "え",
+          "x": 0.58675,
+          "y": 0.09239,
+          "n": 3
+        },
+        {
+          "key": "head-d19-え",
+          "group": "head",
+          "id": "え",
+          "x": 0.41291,
+          "y": 0.09348,
+          "n": 1
+        },
+        {
+          "key": "chest-a20-ぬ",
+          "group": "chest",
+          "id": "ぬ",
+          "x": 0.56181,
+          "y": 0.33075,
+          "n": 65
+        },
+        {
+          "key": "chest-a20-な",
+          "group": "chest",
+          "id": "な",
+          "x": 0.59099,
+          "y": 0.33086,
+          "n": 71
+        },
+        {
+          "key": "backpack-g10-の",
+          "group": "backpack",
+          "id": "の",
+          "x": 0.57302,
+          "y": 0.22001,
+          "n": 124
+        },
+        {
+          "key": "backpack-g11-1-か",
+          "group": "backpack",
+          "id": "か",
+          "x": 0.67008,
+          "y": 0.17989,
+          "n": 1
+        },
+        {
+          "key": "backpack-g11-2-か",
+          "group": "backpack",
+          "id": "か",
+          "x": 0.32941,
+          "y": 0.18071,
+          "n": 2
+        },
+        {
+          "key": "waist-e14-ね",
+          "group": "waist",
+          "id": "ね",
+          "x": 0.49944,
+          "y": 0.36468,
+          "n": 134
+        },
+        {
+          "key": "right-arm-f13-h",
+          "group": "right-arm",
+          "id": "H",
+          "x": 0.78727,
+          "y": 0.16729,
+          "n": 481
+        },
+        {
+          "key": "right-arm-f10-せ",
+          "group": "right-arm",
+          "id": "せ",
+          "x": 0.83607,
+          "y": 0.25978,
+          "n": 1
+        },
+        {
+          "key": "right-arm-e1-い",
+          "group": "right-arm",
+          "id": "い",
+          "x": 0.85485,
+          "y": 0.32699,
+          "n": 3
+        },
+        {
+          "key": "right-arm-e2-き",
+          "group": "right-arm",
+          "id": "き",
+          "x": 0.81335,
+          "y": 0.39594,
+          "n": 76
+        },
+        {
+          "key": "left-arm-f13-i",
+          "group": "left-arm",
+          "id": "I",
+          "x": 0.22848,
+          "y": 0.16281,
+          "n": 1038
+        },
+        {
+          "key": "left-arm-f10-そ",
+          "group": "left-arm",
+          "id": "そ",
+          "x": 0.16291,
+          "y": 0.25924,
+          "n": 3
+        },
+        {
+          "key": "left-arm-e1-あ",
+          "group": "left-arm",
+          "id": "あ",
+          "x": 0.1437,
+          "y": 0.32704,
+          "n": 4
+        },
+        {
+          "key": "left-arm-e2-き",
+          "group": "left-arm",
+          "id": "き",
+          "x": 0.18536,
+          "y": 0.39592,
+          "n": 75
+        },
+        {
+          "key": "right-leg-f6-し",
+          "group": "right-leg",
+          "id": "し",
+          "x": 0.63235,
+          "y": 0.48064,
+          "n": 35
+        },
+        {
+          "key": "right-leg-f5-そ",
+          "group": "right-leg",
+          "id": "そ",
+          "x": 0.74898,
+          "y": 0.55897,
+          "n": 2
+        },
+        {
+          "key": "right-leg-f9-に",
+          "group": "right-leg",
+          "id": "に",
+          "x": 0.72627,
+          "y": 0.85093,
+          "n": 68
+        },
+        {
+          "key": "right-leg-f12-そ",
+          "group": "right-leg",
+          "id": "そ",
+          "x": 0.84508,
+          "y": 0.84478,
+          "n": 5
+        },
+        {
+          "key": "right-leg-e6-い",
+          "group": "right-leg",
+          "id": "い",
+          "x": 0.7436,
+          "y": 0.64124,
+          "n": 41
+        },
+        {
+          "key": "left-leg-f8-し",
+          "group": "left-leg",
+          "id": "し",
+          "x": 0.36667,
+          "y": 0.48105,
+          "n": 31
+        },
+        {
+          "key": "left-leg-f7-せ",
+          "group": "left-leg",
+          "id": "せ",
+          "x": 0.25,
+          "y": 0.55897,
+          "n": 2
+        },
+        {
+          "key": "left-leg-f9-に",
+          "group": "left-leg",
+          "id": "に",
+          "x": 0.27286,
+          "y": 0.85099,
+          "n": 68
+        },
+        {
+          "key": "left-leg-f12-せ",
+          "group": "left-leg",
+          "id": "せ",
+          "x": 0.15369,
+          "y": 0.84475,
+          "n": 3
+        },
+        {
+          "key": "left-leg-e5-あ",
+          "group": "left-leg",
+          "id": "あ",
+          "x": 0.25517,
+          "y": 0.64132,
+          "n": 40
+        },
+        {
+          "key": "right-foot-a16-う",
+          "group": "right-foot",
+          "id": "う",
+          "x": 0.75444,
+          "y": 0.9589,
+          "n": 81
+        },
+        {
+          "key": "right-foot-a16-さ",
+          "group": "right-foot",
+          "id": "さ",
+          "x": 0.8627,
+          "y": 0.95956,
+          "n": 12
+        },
+        {
+          "key": "right-foot-a14-つ",
+          "group": "right-foot",
+          "id": "つ",
+          "x": 0.90392,
+          "y": 0.96002,
+          "n": 9
+        },
+        {
+          "key": "right-foot-a15-さ",
+          "group": "right-foot",
+          "id": "さ",
+          "x": 0.89827,
+          "y": 0.95901,
+          "n": 7
+        },
+        {
+          "key": "right-foot-f2-い",
+          "group": "right-foot",
+          "id": "い",
+          "x": 0.78054,
+          "y": 0.89839,
+          "n": 26
+        },
+        {
+          "key": "left-foot-a16-う",
+          "group": "left-foot",
+          "id": "う",
+          "x": 0.24418,
+          "y": 0.9588,
+          "n": 73
+        },
+        {
+          "key": "left-foot-a16-け",
+          "group": "left-foot",
+          "id": "け",
+          "x": 0.13678,
+          "y": 0.95971,
+          "n": 16
+        },
+        {
+          "key": "left-foot-a14-つ",
+          "group": "left-foot",
+          "id": "つ",
+          "x": 0.09344,
+          "y": 0.95957,
+          "n": 5
+        },
+        {
+          "key": "left-foot-a15-け",
+          "group": "left-foot",
+          "id": "け",
+          "x": 0.10007,
+          "y": 0.95918,
+          "n": 9
+        },
+        {
+          "key": "left-foot-f2-あ",
+          "group": "left-foot",
+          "id": "あ",
+          "x": 0.21569,
+          "y": 0.89839,
+          "n": 29
+        }
+      ],
+      "checks": [
+        {
+          "family": "arm",
+          "axis": "x",
+          "ids": "IH"
+        },
+        {
+          "absent": "B"
+        },
+        {
+          "family": "leg",
+          "axis": "x",
+          "ids": "あい"
+        },
+        {
+          "family": "foot",
+          "axis": "x",
+          "ids": "あい"
+        },
+        {
+          "family": "chest",
+          "axis": "x",
+          "ids": "ぬな"
+        }
+      ]
+    },
+    {
+      "view": "shield",
+      "yaw": 180,
+      "pitch": 0,
+      "w": 1040,
+      "h": 1380,
+      "centers": [
+        {
+          "key": "shield-d22-ふ",
+          "group": "shield",
+          "id": "ふ",
+          "x": 0.57719,
+          "y": 0.25683,
+          "n": 124
+        },
+        {
+          "key": "shield-d22-ひ",
+          "group": "shield",
+          "id": "ひ",
+          "x": 0.42182,
+          "y": 0.25676,
+          "n": 122
+        },
+        {
+          "key": "shield-d22-ち",
+          "group": "shield",
+          "id": "ち",
+          "x": 0.4928,
+          "y": 0.17511,
+          "n": 155
+        },
+        {
+          "key": "shield-d22-て",
+          "group": "shield",
+          "id": "て",
+          "x": 0.56728,
+          "y": 0.44691,
+          "n": 108
+        }
+      ],
+      "checks": [
+        {
+          "family": "shield",
+          "axis": "x",
+          "ids": "ひふ"
+        },
+        {
+          "family": "shield",
+          "axis": "y",
+          "ids": "ちふて"
+        }
+      ]
+    },
+    {
+      "view": "rifle",
+      "yaw": 90,
+      "pitch": 0,
+      "w": 1040,
+      "h": 666,
+      "centers": [
+        {
+          "key": "rifle-k20-f",
+          "group": "rifle",
+          "id": "F",
+          "x": 0.7351,
+          "y": 0.47512,
+          "n": 1158
+        }
+      ],
+      "checks": [
+        {
+          "absent": "A"
+        }
+      ]
+    },
+    {
+      "view": "rifle",
+      "yaw": -90,
+      "pitch": 0,
+      "w": 1040,
+      "h": 666,
+      "centers": [
+        {
+          "key": "rifle-k20-a",
+          "group": "rifle",
+          "id": "A",
+          "x": 0.25856,
+          "y": 0.47523,
+          "n": 1059
+        }
+      ],
+      "checks": [
+        {
+          "absent": "F"
+        }
+      ]
+    },
+    {
+      "view": "bazooka",
+      "yaw": 90,
+      "pitch": 0,
+      "w": 1040,
+      "h": 666,
+      "centers": [
+        {
+          "key": "bazooka-d1-g",
+          "group": "bazooka",
+          "id": "G",
+          "x": 0.65352,
+          "y": 0.41075,
+          "n": 851
+        },
+        {
+          "key": "bazooka-k19-c",
+          "group": "bazooka",
+          "id": "C",
+          "x": 0.44725,
+          "y": 0.41956,
+          "n": 184
+        },
+        {
+          "key": "bazooka-k8-d",
+          "group": "bazooka",
+          "id": "D",
+          "x": 0.85709,
+          "y": 0.69172,
+          "n": 162
+        }
+      ],
+      "checks": [
+        {
+          "family": "bazooka",
+          "axis": "x",
+          "ids": "CGD"
+        },
+        {
+          "absent": "B"
+        }
+      ]
+    },
+    {
+      "view": "bazooka",
+      "yaw": -90,
+      "pitch": 0,
+      "w": 1040,
+      "h": 666,
+      "centers": [
+        {
+          "key": "bazooka-d1-b",
+          "group": "bazooka",
+          "id": "B",
+          "x": 0.34071,
+          "y": 0.41349,
+          "n": 525
+        }
+      ],
+      "checks": [
+        {
+          "absent": "C"
+        },
+        {
+          "absent": "G"
+        },
+        {
+          "absent": "D"
+        }
+      ]
+    },
+    {
+      "view": "napalm",
+      "yaw": 90,
+      "pitch": 0,
+      "w": 1040,
+      "h": 666,
+      "centers": [
+        {
+          "key": "napalm-g14-e",
+          "group": "napalm",
+          "id": "E",
+          "x": 0.60647,
+          "y": 0.68464,
+          "n": 5760
+        }
+      ],
+      "checks": []
+    },
+    {
+      "view": "napalm",
+      "yaw": -90,
+      "pitch": 0,
+      "w": 1040,
+      "h": 666,
+      "centers": [],
+      "checks": [
+        {
+          "absent": "E"
+        }
+      ]
+    },
+    {
+      "view": "core",
+      "yaw": 90,
+      "pitch": 0,
+      "w": 1040,
+      "h": 666,
+      "centers": [
+        {
+          "key": "core-a8-n",
+          "group": "core",
+          "id": "N",
+          "x": 0.86829,
+          "y": 0.40944,
+          "n": 1022
+        },
+        {
+          "key": "core-b1-こ",
+          "group": "core",
+          "id": "こ",
+          "x": 0.3766,
+          "y": 0.55372,
+          "n": 360
+        }
+      ],
+      "checks": [
+        {
+          "family": "core",
+          "axis": "x",
+          "ids": "こN"
+        },
+        {
+          "absent": "M"
+        }
+      ]
+    },
+    {
+      "view": "core",
+      "yaw": -90,
+      "pitch": 0,
+      "w": 1040,
+      "h": 666,
+      "centers": [
+        {
+          "key": "core-a8-m",
+          "group": "core",
+          "id": "M",
+          "x": 0.13259,
+          "y": 0.40948,
+          "n": 1015
+        }
+      ],
+      "checks": [
+        {
+          "absent": "N"
+        },
+        {
+          "absent": "こ"
+        }
+      ]
+    },
+    {
+      "view": "core",
+      "yaw": 0,
+      "pitch": 87,
+      "w": 1040,
+      "h": 666,
+      "centers": [
+        {
+          "key": "core-a12-た",
+          "group": "core",
+          "id": "た",
+          "x": 0.26544,
+          "y": 0.15772,
+          "n": 136
+        },
+        {
+          "key": "core-d12-く",
+          "group": "core",
+          "id": "く",
+          "x": 0.42062,
+          "y": 0.22421,
+          "n": 120
+        },
+        {
+          "key": "core-a11-た",
+          "group": "core",
+          "id": "た",
+          "x": 0.73162,
+          "y": 0.15761,
+          "n": 139
+        },
+        {
+          "key": "core-d13-く",
+          "group": "core",
+          "id": "く",
+          "x": 0.57838,
+          "y": 0.2244,
+          "n": 125
+        }
+      ],
+      "checks": [
+        {
+          "family": "core",
+          "axis": "x",
+          "ids": "たくくた"
+        }
+      ]
+    }
+  ],
+  "depthComparisons": 88,
+  "kit": "MG RX-78-2 Gundam Ver.2.0 · 557",
+  "reference": "P.10 / P.23",
+  "layers": [
+    {
+      "name": "箔贴",
+      "designs": 3,
+      "sites": 3
+    },
+    {
+      "name": "标记贴",
+      "designs": 28,
+      "sites": 71
+    },
+    {
+      "name": "干转印",
+      "designs": 14,
+      "sites": 17
+    }
+  ],
+  "carriers": 58,
+  "normalChecks": 91,
+  "transforms": 611,
+  "rigidError": 0,
+  "designs": 45,
+  "total": 91,
+  "methods": "每处在所在组装好、无支架、默认姿势下，以专用视角比较可见墨层与单独墨层像素（320 × 186）。箔贴允许被眼檐遮挡，印字背面另查翻面漏出。覆盖率只指模型表面投影。标记贴和干转印逐项揭下前后逐像素对比深度。另查逐项揭贴、方向、分解、拆下及关联动作。深度变化超过标记宽度的 15% 时复核是否误入邻面，本阈值只用于本模型排错。",
+  "countPerID": {
+    "ア": 1,
+    "ウ": 1,
+    "イ": 1,
+    "え": 4,
+    "こ": 2,
+    "か": 5,
+    "す": 3,
+    "ぬ": 2,
+    "な": 2,
+    "K": 1,
+    "L": 1,
+    "O": 1,
+    "は": 2,
+    "と": 2,
+    "の": 1,
+    "う": 4,
+    "し": 3,
+    "ね": 1,
+    "I": 2,
+    "H": 2,
+    "く": 4,
+    "お": 6,
+    "せ": 3,
+    "い": 3,
+    "き": 4,
+    "B": 2,
+    "そ": 3,
+    "あ": 3,
+    "に": 2,
+    "さ": 2,
+    "つ": 2,
+    "け": 2,
+    "た": 2,
+    "M": 1,
+    "N": 1,
+    "ふ": 1,
+    "ひ": 1,
+    "ち": 1,
+    "て": 1,
+    "A": 1,
+    "F": 1,
+    "E": 1,
+    "G": 1,
+    "C": 1,
+    "D": 1
+  },
+  "issues": [],
+  "placements": [
+    {
+      "key": "head-c4-ア",
+      "part": "head-c4",
+      "group": "head",
+      "id": "ア",
+      "layer": 1,
+      "location": "眉檐下方",
+      "name": "双眼与黑色眼框",
+      "width": 10.3,
+      "point": [
+        0,
+        -0.56,
+        11.02
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "lens": true,
+      "center": [
+        0,
+        0.28152,
+        11.02
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.994522,
+      "relativeDepth": null,
+      "camera": [
+        0,
+        -6
+      ],
+      "seenPixels": 7136,
+      "inkPixels": 12122,
+      "exposedRatio": 0.588682,
+      "reversePixels": null
+    },
+    {
+      "key": "head-c5-ウ",
+      "part": "head-c5",
+      "group": "head",
+      "id": "ウ",
+      "layer": 1,
+      "location": "后端",
+      "name": "后摄影机红片",
+      "width": 2.2,
+      "point": [
+        0,
+        0,
+        0.13
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "lens": true,
+      "center": [
+        0,
+        5.88885,
+        -9.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.996195,
+      "relativeDepth": null,
+      "camera": [
+        180,
+        5
+      ],
+      "seenPixels": 18830,
+      "inkPixels": 18830,
+      "exposedRatio": 1,
+      "reversePixels": null
+    },
+    {
+      "key": "head-c5-イ",
+      "part": "head-c5",
+      "group": "head",
+      "id": "イ",
+      "layer": 1,
+      "location": "前端",
+      "name": "前摄影机红片",
+      "width": 2.2,
+      "point": [
+        0,
+        0,
+        0.13
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "lens": true,
+      "center": [
+        0,
+        8.14671,
+        8.46
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.994522,
+      "relativeDepth": null,
+      "camera": [
+        0,
+        6
+      ],
+      "seenPixels": 18832,
+      "inkPixels": 18832,
+      "exposedRatio": 1,
+      "reversePixels": null
+    },
+    {
+      "key": "head-d20-え",
+      "part": "head-d20",
+      "group": "head",
+      "id": "え",
+      "layer": 2,
+      "location": "右后盔缝上方",
+      "name": "灰色双行",
+      "width": 1.93,
+      "point": [
+        -8.7,
+        -0.825,
+        -4.67
+      ],
+      "angles": [
+        1,
+        -111,
+        0
+      ],
+      "base": [
+        "white"
+      ],
+      "coverage": 1,
+      "faceCount": 280,
+      "range": [
+        0.077154,
+        0.267582
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.32254,
+      "center": [
+        -8.869322,
+        0.035333,
+        -4.734987
+      ],
+      "normal": [
+        -0.933583,
+        0.005835,
+        -0.358314
+      ],
+      "up": [
+        0,
+        0.999825,
+        0.018705
+      ],
+      "screenUp": 0.999847,
+      "relativeDepth": 0.098667,
+      "camera": [
+        -110.997,
+        0.334
+      ],
+      "seenPixels": 735,
+      "inkPixels": 735,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "head-d19-え",
+      "part": "head-d19",
+      "group": "head",
+      "id": "え",
+      "layer": 2,
+      "location": "左后盔缝上方",
+      "name": "灰色双行",
+      "width": 1.93,
+      "point": [
+        8.7,
+        -0.825,
+        -4.67
+      ],
+      "angles": [
+        1,
+        111,
+        0
+      ],
+      "base": [
+        "white"
+      ],
+      "coverage": 1,
+      "faceCount": 232,
+      "range": [
+        0.076464,
+        0.267343
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.32254,
+      "center": [
+        8.868888,
+        0.035331,
+        -4.73482
+      ],
+      "normal": [
+        0.933583,
+        0.005835,
+        -0.358314
+      ],
+      "up": [
+        0,
+        0.999825,
+        0.018705
+      ],
+      "screenUp": 0.999847,
+      "relativeDepth": 0.098901,
+      "camera": [
+        110.997,
+        0.334
+      ],
+      "seenPixels": 686,
+      "inkPixels": 686,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-a13-こ",
+      "part": "chest-a13",
+      "group": "chest",
+      "id": "こ",
+      "layer": 2,
+      "location": "左上腹斜条",
+      "name": "斜黄条",
+      "width": 3.14,
+      "point": [
+        8.1,
+        131.05,
+        11.31
+      ],
+      "angles": [
+        7,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 18,
+      "range": [
+        0.003893,
+        0.02362
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 1.2403,
+      "center": [
+        8.1,
+        131.047227,
+        11.332587
+      ],
+      "normal": [
+        0,
+        -0.121869,
+        0.992546
+      ],
+      "up": [
+        0,
+        0.992546,
+        0.121869
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.006283,
+      "camera": [
+        0,
+        -7
+      ],
+      "seenPixels": 4934,
+      "inkPixels": 4934,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-a20-か",
+      "part": "chest-a20",
+      "group": "chest",
+      "id": "か",
+      "layer": 2,
+      "location": "左下腹上缘",
+      "name": "白色双行",
+      "width": 2.58,
+      "point": [
+        7.44,
+        126.77,
+        10.61
+      ],
+      "angles": [
+        -7,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 152,
+      "range": [
+        0.026369,
+        0.026579
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 0.431168,
+      "center": [
+        7.44,
+        126.774323,
+        10.64521
+      ],
+      "normal": [
+        0,
+        0.121869,
+        0.992546
+      ],
+      "up": [
+        0,
+        0.992546,
+        -0.121869
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.000081,
+      "camera": [
+        0,
+        7
+      ],
+      "seenPixels": 1356,
+      "inkPixels": 1356,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-a20-す",
+      "part": "chest-a20",
+      "group": "chest",
+      "id": "す",
+      "layer": 2,
+      "location": "右下腹下缘",
+      "name": "白色 CAUTION 三行",
+      "width": 3.59,
+      "point": [
+        -8.23,
+        122.63,
+        11.12
+      ],
+      "angles": [
+        -7,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 282,
+      "range": [
+        0.022601,
+        0.023
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 0.8215,
+      "center": [
+        -8.23,
+        122.633876,
+        11.151564
+      ],
+      "normal": [
+        0,
+        0.121869,
+        0.992546
+      ],
+      "up": [
+        0,
+        0.992546,
+        -0.121869
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.000111,
+      "camera": [
+        0,
+        7
+      ],
+      "seenPixels": 2661,
+      "inkPixels": 2661,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-a20-ぬ",
+      "part": "chest-a20",
+      "group": "chest",
+      "id": "ぬ",
+      "layer": 2,
+      "location": "后腰右侧内标",
+      "name": "黄色 E 形标",
+      "width": 1.92,
+      "point": [
+        -6.37,
+        122.42,
+        -10.4
+      ],
+      "angles": [
+        5,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 134,
+      "range": [
+        -0.052166,
+        -0.009469
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 1.477814,
+      "center": [
+        -6.37,
+        122.418098,
+        -10.378265
+      ],
+      "normal": [
+        0,
+        0.087156,
+        -0.996195
+      ],
+      "up": [
+        0,
+        0.996195,
+        0.087156
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.022238,
+      "camera": [
+        180,
+        5
+      ],
+      "seenPixels": 4243,
+      "inkPixels": 4243,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-a20-な",
+      "part": "chest-a20",
+      "group": "chest",
+      "id": "な",
+      "layer": 2,
+      "location": "后腰右侧外标",
+      "name": "黄色箭头",
+      "width": 1.93,
+      "point": [
+        -9.31,
+        122.42,
+        -10.4
+      ],
+      "angles": [
+        5,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 129,
+      "range": [
+        -0.073266,
+        -0.006719
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 1.852972,
+      "center": [
+        -9.31,
+        122.417299,
+        -10.369125
+      ],
+      "normal": [
+        0,
+        0.087156,
+        -0.996195
+      ],
+      "up": [
+        0,
+        0.996195,
+        0.087156
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.03448,
+      "camera": [
+        180,
+        5
+      ],
+      "seenPixels": 4361,
+      "inkPixels": 4361,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-b8-か",
+      "part": "chest-b8",
+      "group": "chest",
+      "id": "か",
+      "layer": 2,
+      "location": "右胸斜面上缘",
+      "name": "白色双行",
+      "width": 2.64,
+      "point": [
+        -14.52,
+        154.34,
+        9.52
+      ],
+      "angles": [
+        -43,
+        -2,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 164,
+      "range": [
+        -0.004432,
+        0.009055
+      ],
+      "baseColors": [
+        "blue"
+      ],
+      "height": 0.441195,
+      "center": [
+        -14.520395,
+        154.34771,
+        9.528268
+      ],
+      "normal": [
+        -0.034899,
+        0.681583,
+        0.730908
+      ],
+      "up": [
+        0,
+        0.731354,
+        -0.681998
+      ],
+      "screenUp": 0.999471,
+      "relativeDepth": 0.005109,
+      "camera": [
+        -2.734,
+        42.967
+      ],
+      "seenPixels": 1470,
+      "inkPixels": 1470,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-b8-k",
+      "part": "chest-b8",
+      "group": "chest",
+      "id": "K",
+      "layer": 3,
+      "location": "右胸进气口外侧",
+      "name": "右胸折角",
+      "width": 5.01,
+      "point": [
+        -18.592,
+        140.67,
+        11.22
+      ],
+      "angles": [
+        0,
+        -86,
+        0
+      ],
+      "depth": 0.394,
+      "coverage": 1,
+      "faceCount": 223,
+      "range": [
+        -0.061957,
+        0.088103
+      ],
+      "baseColors": [
+        "blue"
+      ],
+      "height": 3.706107,
+      "center": [
+        -18.614019,
+        140.67,
+        11.22154
+      ],
+      "normal": [
+        -0.997564,
+        0,
+        0.069756
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.029952,
+      "camera": [
+        -86,
+        0
+      ],
+      "seenPixels": 6487,
+      "inkPixels": 6487,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-b8-か-2",
+      "part": "chest-b8",
+      "group": "chest",
+      "id": "か",
+      "layer": 2,
+      "location": "左胸斜面上缘",
+      "name": "白色双行",
+      "width": 2.64,
+      "point": [
+        14.52,
+        154.34,
+        9.52
+      ],
+      "angles": [
+        -43,
+        2,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 148,
+      "range": [
+        -0.007753,
+        0.006495
+      ],
+      "baseColors": [
+        "blue"
+      ],
+      "height": 0.441195,
+      "center": [
+        14.520292,
+        154.345706,
+        9.526119
+      ],
+      "normal": [
+        0.034899,
+        0.681583,
+        0.730908
+      ],
+      "up": [
+        0,
+        0.731354,
+        -0.681998
+      ],
+      "screenUp": 0.999471,
+      "relativeDepth": 0.005397,
+      "camera": [
+        2.734,
+        42.967
+      ],
+      "seenPixels": 1425,
+      "inkPixels": 1425,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-b8-l",
+      "part": "chest-b8",
+      "group": "chest",
+      "id": "L",
+      "layer": 3,
+      "location": "左胸进气口外侧",
+      "name": "左胸折角",
+      "width": 5.01,
+      "point": [
+        18.592,
+        140.67,
+        11.22
+      ],
+      "angles": [
+        0,
+        86,
+        0
+      ],
+      "depth": 0.394,
+      "coverage": 1,
+      "faceCount": 218,
+      "range": [
+        -0.061957,
+        0.088103
+      ],
+      "baseColors": [
+        "blue"
+      ],
+      "height": 3.706107,
+      "center": [
+        18.614019,
+        140.67,
+        11.22154
+      ],
+      "normal": [
+        0.997564,
+        0,
+        0.069756
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.029952,
+      "camera": [
+        86,
+        0
+      ],
+      "seenPixels": 6494,
+      "inkPixels": 6494,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-b8-o",
+      "part": "chest-b8",
+      "group": "chest",
+      "id": "O",
+      "layer": 3,
+      "location": "左进气口上方",
+      "name": "左胸白色短标",
+      "width": 3.16,
+      "point": [
+        12.65,
+        148.22,
+        15.43
+      ],
+      "angles": [
+        -42,
+        2,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 46,
+      "range": [
+        -0.131955,
+        -0.126324
+      ],
+      "baseColors": [
+        "blue"
+      ],
+      "height": 0.221561,
+      "center": [
+        12.645807,
+        148.13966,
+        15.340773
+      ],
+      "normal": [
+        0.034899,
+        0.668723,
+        0.742692
+      ],
+      "up": [
+        0,
+        0.743145,
+        -0.669131
+      ],
+      "screenUp": 0.999507,
+      "relativeDepth": 0.001782,
+      "camera": [
+        2.69,
+        41.969
+      ],
+      "seenPixels": 1326,
+      "inkPixels": 1326,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-b7-は",
+      "part": "chest-b7",
+      "group": "chest",
+      "id": "は",
+      "layer": 2,
+      "location": "右肩轴后方",
+      "name": "肩后交叉纹",
+      "width": 2.77,
+      "point": [
+        -19.245,
+        151.86,
+        -7.32
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 86,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "blue"
+      ],
+      "height": 1.269224,
+      "center": [
+        -19.254,
+        151.86,
+        -7.32
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        -90,
+        0
+      ],
+      "seenPixels": 4143,
+      "inkPixels": 4143,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-b7-は-2",
+      "part": "chest-b7",
+      "group": "chest",
+      "id": "は",
+      "layer": 2,
+      "location": "左肩轴后方",
+      "name": "肩后交叉纹",
+      "width": 2.77,
+      "point": [
+        19.245,
+        151.86,
+        -7.32
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 86,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "blue"
+      ],
+      "height": 1.269224,
+      "center": [
+        19.254,
+        151.86,
+        -7.32
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        90,
+        0
+      ],
+      "seenPixels": 4143,
+      "inkPixels": 4143,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-b4-と",
+      "part": "chest-b4",
+      "group": "chest",
+      "id": "と",
+      "layer": 2,
+      "location": "舱门右侧壁",
+      "name": "白色上下箭头",
+      "width": 2.02,
+      "point": [
+        -5.23,
+        127.41,
+        14.84
+      ],
+      "angles": [
+        0,
+        -90,
+        22
+      ],
+      "coverage": 1,
+      "faceCount": 128,
+      "range": [
+        -0.025713,
+        0.114977
+      ],
+      "baseColors": [
+        "blue"
+      ],
+      "height": 1.63032,
+      "center": [
+        -5.283632,
+        127.41,
+        14.84
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        0.927184,
+        -0.374607
+      ],
+      "screenUp": 0.927184,
+      "relativeDepth": 0.069648,
+      "camera": [
+        -90,
+        0
+      ],
+      "seenPixels": 3195,
+      "inkPixels": 3195,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "chest-b4-と-2",
+      "part": "chest-b4",
+      "group": "chest",
+      "id": "と",
+      "layer": 2,
+      "location": "舱门左侧壁",
+      "name": "白色上下箭头",
+      "width": 2.02,
+      "point": [
+        5.23,
+        127.41,
+        14.84
+      ],
+      "angles": [
+        0,
+        90,
+        -22
+      ],
+      "coverage": 1,
+      "faceCount": 136,
+      "range": [
+        -0.026294,
+        0.114977
+      ],
+      "baseColors": [
+        "blue"
+      ],
+      "height": 1.63032,
+      "center": [
+        5.283342,
+        127.41,
+        14.84
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        0.927184,
+        -0.374607
+      ],
+      "screenUp": 0.927184,
+      "relativeDepth": 0.069936,
+      "camera": [
+        90,
+        0
+      ],
+      "seenPixels": 3183,
+      "inkPixels": 3183,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "backpack-g10-の",
+      "part": "backpack-g10",
+      "group": "backpack",
+      "id": "の",
+      "layer": 2,
+      "location": "从背面看主盖右上铭牌",
+      "name": "背包铭牌",
+      "width": 3.33,
+      "point": [
+        -7.55,
+        143.68,
+        -21.85
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "depth": 0.43,
+      "coverage": 0.999999,
+      "faceCount": 485,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 1.9647,
+      "center": [
+        -7.55,
+        143.68,
+        -21.859
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        180,
+        0
+      ],
+      "seenPixels": 5843,
+      "inkPixels": 5843,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "backpack-g10-う",
+      "part": "backpack-g10",
+      "group": "backpack",
+      "id": "う",
+      "layer": 2,
+      "location": "右喷口外侧",
+      "name": "黄色横警示",
+      "width": 2.47,
+      "point": [
+        -12.11,
+        132.32,
+        -15.47
+      ],
+      "angles": [
+        0,
+        -90,
+        19
+      ],
+      "coverage": 1,
+      "faceCount": 92,
+      "range": [
+        -0.015,
+        -0.015
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 0.468667,
+      "center": [
+        -12.104,
+        132.32,
+        -15.47
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        0.945519,
+        -0.325568
+      ],
+      "screenUp": 0.945519,
+      "relativeDepth": 0,
+      "camera": [
+        -90,
+        0
+      ],
+      "seenPixels": 4189,
+      "inkPixels": 4189,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "backpack-g10-う-2",
+      "part": "backpack-g10",
+      "group": "backpack",
+      "id": "う",
+      "layer": 2,
+      "location": "左喷口外侧",
+      "name": "黄色横警示",
+      "width": 2.47,
+      "point": [
+        12.11,
+        132.32,
+        -15.47
+      ],
+      "angles": [
+        0,
+        90,
+        -19
+      ],
+      "coverage": 1,
+      "faceCount": 92,
+      "range": [
+        -0.015,
+        -0.015
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 0.468667,
+      "center": [
+        12.104,
+        132.32,
+        -15.47
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        0.945519,
+        -0.325568
+      ],
+      "screenUp": 0.945519,
+      "relativeDepth": 0,
+      "camera": [
+        90,
+        0
+      ],
+      "seenPixels": 4182,
+      "inkPixels": 4182,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "backpack-g11-1-か",
+      "part": "backpack-g11-1",
+      "group": "backpack",
+      "id": "か",
+      "layer": 2,
+      "location": "剑座外侧",
+      "name": "白色双行",
+      "width": 2.55,
+      "point": [
+        -3.37,
+        -3.09,
+        0.22
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 148,
+      "range": [
+        -0.02945,
+        -0.0242
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 0.426154,
+      "center": [
+        -17.308202,
+        151.19172,
+        -15.25926
+      ],
+      "normal": [
+        -0.965926,
+        -0.258189,
+        -0.018054
+      ],
+      "up": [
+        -0.258819,
+        0.963573,
+        0.06738
+      ],
+      "screenUp": 0.99739,
+      "relativeDepth": 0.002059,
+      "camera": [
+        -91.071,
+        -14.963
+      ],
+      "seenPixels": 1336,
+      "inkPixels": 1336,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "backpack-g11-2-か",
+      "part": "backpack-g11-2",
+      "group": "backpack",
+      "id": "か",
+      "layer": 2,
+      "location": "剑座外侧",
+      "name": "白色双行",
+      "width": 2.55,
+      "point": [
+        3.37,
+        -3.09,
+        0.22
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 148,
+      "range": [
+        -0.02945,
+        -0.0242
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 0.426154,
+      "center": [
+        17.308202,
+        151.19172,
+        -15.25926
+      ],
+      "normal": [
+        0.965926,
+        -0.258189,
+        -0.018054
+      ],
+      "up": [
+        0.258819,
+        0.963573,
+        0.06738
+      ],
+      "screenUp": 0.99739,
+      "relativeDepth": 0.002059,
+      "camera": [
+        91.071,
+        -14.963
+      ],
+      "seenPixels": 1354,
+      "inkPixels": 1354,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "waist-e15-し",
+      "part": "waist-e15",
+      "group": "waist",
+      "id": "し",
+      "layer": 2,
+      "location": "中央腰框左侧前角",
+      "name": "灰色三行",
+      "width": 2.72,
+      "point": [
+        4.675,
+        107.64,
+        19.71
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 262,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.554755,
+      "center": [
+        4.684,
+        107.64,
+        19.71
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        48,
+        0
+      ],
+      "seenPixels": 903,
+      "inkPixels": 903,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "waist-e14-ね",
+      "part": "waist-e14",
+      "group": "waist",
+      "id": "ね",
+      "layer": 2,
+      "location": "后腰挂孔正上方",
+      "name": "后腰环徽",
+      "width": 2.74,
+      "point": [
+        0,
+        8.93,
+        1.425
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 174,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 2.530357,
+      "center": [
+        0,
+        115.73,
+        -16.064
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        180,
+        0
+      ],
+      "seenPixels": 6246,
+      "inkPixels": 6246,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-arm-f13-i",
+      "part": "right-arm-f13",
+      "group": "right-arm",
+      "id": "I",
+      "layer": 3,
+      "location": "右肩前面",
+      "name": "RX-78-2 GUNDAM",
+      "width": 8.85,
+      "point": [
+        -1.74,
+        2.38,
+        8.88
+      ],
+      "angles": [
+        0,
+        0,
+        5.27
+      ],
+      "coverage": 1,
+      "faceCount": 388,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 4.117253,
+      "center": [
+        -1.74,
+        2.38,
+        8.889
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        -0.091849,
+        0.995773,
+        0
+      ],
+      "screenUp": 0.998955,
+      "relativeDepth": 0,
+      "camera": [
+        0,
+        0
+      ],
+      "seenPixels": 8371,
+      "inkPixels": 8371,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-arm-f13-h",
+      "part": "right-arm-f13",
+      "group": "right-arm",
+      "id": "H",
+      "layer": 3,
+      "location": "右肩背面",
+      "name": "锚徽 · WHITE BASE 102",
+      "width": 6.97,
+      "point": [
+        -2.84,
+        2.28,
+        -8.88
+      ],
+      "angles": [
+        0,
+        180,
+        -5.27
+      ],
+      "coverage": 1,
+      "faceCount": 209,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 2.598834,
+      "center": [
+        -2.84,
+        2.28,
+        -8.889
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        -0.091849,
+        0.995773,
+        0
+      ],
+      "screenUp": 0.998955,
+      "relativeDepth": 0,
+      "camera": [
+        180,
+        0
+      ],
+      "seenPixels": 6125,
+      "inkPixels": 6125,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-arm-f13-く",
+      "part": "right-arm-f13",
+      "group": "right-arm",
+      "id": "く",
+      "layer": 2,
+      "location": "右肩顶面",
+      "name": "下指框标",
+      "width": 2.72,
+      "point": [
+        -6.01,
+        7.095,
+        0.03
+      ],
+      "angles": [
+        -90,
+        0,
+        -90
+      ],
+      "depth": 0.25,
+      "base": [
+        "white"
+      ],
+      "coverage": 1,
+      "faceCount": 97,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.0506,
+      "center": [
+        -6.01,
+        7.104,
+        0.03
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "up": [
+        1,
+        0,
+        0
+      ],
+      "screenUp": 0.970758,
+      "relativeDepth": 0,
+      "camera": [
+        -90,
+        84
+      ],
+      "seenPixels": 3683,
+      "inkPixels": 3683,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-arm-f10-お",
+      "part": "right-arm-f10",
+      "group": "right-arm",
+      "id": "お",
+      "layer": 2,
+      "location": "上臂前下缘",
+      "name": "红色双行",
+      "width": 2.49,
+      "point": [
+        0,
+        -17.28,
+        5.95
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 168,
+      "range": [
+        -0.066269,
+        0.001698
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.416127,
+      "center": [
+        0,
+        -17.28,
+        5.926715
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.990533,
+      "relativeDepth": 0.027296,
+      "camera": [
+        0,
+        0
+      ],
+      "seenPixels": 1280,
+      "inkPixels": 1280,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-arm-f10-せ",
+      "part": "right-arm-f10",
+      "group": "right-arm",
+      "id": "せ",
+      "layer": 2,
+      "location": "上臂外侧",
+      "name": "CAUTION · 圆点在右",
+      "width": 3.72,
+      "point": [
+        -5.89,
+        -16.42,
+        0.34
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 418,
+      "range": [
+        -0.082708,
+        0.021371
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.847725,
+      "center": [
+        -5.868332,
+        -16.42,
+        0.34
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.027978,
+      "camera": [
+        -90,
+        7.89
+      ],
+      "seenPixels": 2874,
+      "inkPixels": 2874,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-arm-e1-い",
+      "part": "right-arm-e1",
+      "group": "right-arm",
+      "id": "い",
+      "layer": 2,
+      "location": "前臂肘盖下方",
+      "name": "左钩微标",
+      "width": 2.48,
+      "point": [
+        -6.24,
+        -29.24,
+        -1.77
+      ],
+      "angles": [
+        0,
+        -94,
+        -7
+      ],
+      "coverage": 1,
+      "faceCount": 288,
+      "range": [
+        -0.214477,
+        -0.029589
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.978844,
+      "center": [
+        -6.127242,
+        -29.24,
+        -1.762115
+      ],
+      "normal": [
+        -0.997564,
+        0,
+        -0.069756
+      ],
+      "up": [
+        -0.008501,
+        0.992546,
+        0.121572
+      ],
+      "screenUp": 0.996615,
+      "relativeDepth": 0.074552,
+      "camera": [
+        -93.954,
+        7.095
+      ],
+      "seenPixels": 2053,
+      "inkPixels": 2053,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-arm-e2-き",
+      "part": "right-arm-e2",
+      "group": "right-arm",
+      "id": "き",
+      "layer": 2,
+      "location": "前臂背面方孔下方",
+      "name": "上指框标",
+      "width": 2.98,
+      "point": [
+        0,
+        -40.69,
+        -6.79
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 89,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.151025,
+      "center": [
+        0,
+        -40.69,
+        -6.799
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.990168,
+      "relativeDepth": 0,
+      "camera": [
+        -178.443,
+        -11.093
+      ],
+      "seenPixels": 4518,
+      "inkPixels": 4518,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-arm-g3-す",
+      "part": "right-arm-g3",
+      "group": "right-arm",
+      "id": "す",
+      "layer": 2,
+      "location": "手背装甲外侧",
+      "name": "白色 CAUTION 三行",
+      "width": 3.19,
+      "point": [
+        -5.19,
+        -57.85,
+        0.68
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 282,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 0.729968,
+      "center": [
+        -5.199,
+        -57.85,
+        0.68
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.980955,
+      "relativeDepth": 0,
+      "camera": [
+        -90,
+        7.89
+      ],
+      "seenPixels": 2517,
+      "inkPixels": 2517,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-arm-f13-b",
+      "part": "left-arm-f13",
+      "group": "left-arm",
+      "id": "B",
+      "layer": 3,
+      "location": "左肩前面上缘",
+      "name": "深色 E.F.S.F.",
+      "width": 11.04,
+      "point": [
+        1.26,
+        4.67,
+        8.88
+      ],
+      "angles": [
+        0,
+        0,
+        -5.27
+      ],
+      "coverage": 1,
+      "faceCount": 76,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.78848,
+      "center": [
+        1.26,
+        4.67,
+        8.889
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0.091849,
+        0.995773,
+        0
+      ],
+      "screenUp": 0.998955,
+      "relativeDepth": 0,
+      "camera": [
+        0,
+        0
+      ],
+      "seenPixels": 3917,
+      "inkPixels": 3917,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-arm-f13-h",
+      "part": "left-arm-f13",
+      "group": "left-arm",
+      "id": "H",
+      "layer": 3,
+      "location": "左肩前面",
+      "name": "锚徽 · WHITE BASE 102",
+      "width": 6.97,
+      "point": [
+        3.1,
+        1.75,
+        8.88
+      ],
+      "angles": [
+        0,
+        0,
+        -5.27
+      ],
+      "coverage": 1,
+      "faceCount": 177,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 2.598834,
+      "center": [
+        3.1,
+        1.75,
+        8.889
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0.091849,
+        0.995773,
+        0
+      ],
+      "screenUp": 0.998955,
+      "relativeDepth": 0,
+      "camera": [
+        0,
+        0
+      ],
+      "seenPixels": 6125,
+      "inkPixels": 6125,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-arm-f13-i",
+      "part": "left-arm-f13",
+      "group": "left-arm",
+      "id": "I",
+      "layer": 3,
+      "location": "左肩背面",
+      "name": "RX-78-2 GUNDAM",
+      "width": 8.85,
+      "point": [
+        1.74,
+        2.38,
+        -8.88
+      ],
+      "angles": [
+        0,
+        180,
+        5.27
+      ],
+      "coverage": 1,
+      "faceCount": 370,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 4.117253,
+      "center": [
+        1.74,
+        2.38,
+        -8.889
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0.091849,
+        0.995773,
+        0
+      ],
+      "screenUp": 0.998955,
+      "relativeDepth": 0,
+      "camera": [
+        180,
+        0
+      ],
+      "seenPixels": 8371,
+      "inkPixels": 8371,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-arm-f13-く",
+      "part": "left-arm-f13",
+      "group": "left-arm",
+      "id": "く",
+      "layer": 2,
+      "location": "左肩顶面",
+      "name": "下指框标",
+      "width": 2.72,
+      "point": [
+        6.01,
+        7.095,
+        0.03
+      ],
+      "angles": [
+        -90,
+        0,
+        90
+      ],
+      "depth": 0.25,
+      "base": [
+        "white"
+      ],
+      "coverage": 1,
+      "faceCount": 89,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.0506,
+      "center": [
+        6.01,
+        7.104,
+        0.03
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "up": [
+        -1,
+        0,
+        0
+      ],
+      "screenUp": 0.970758,
+      "relativeDepth": 0,
+      "camera": [
+        90,
+        84
+      ],
+      "seenPixels": 3683,
+      "inkPixels": 3683,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-arm-f10-お",
+      "part": "left-arm-f10",
+      "group": "left-arm",
+      "id": "お",
+      "layer": 2,
+      "location": "上臂前下缘",
+      "name": "红色双行",
+      "width": 2.49,
+      "point": [
+        0,
+        -17.28,
+        5.95
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 168,
+      "range": [
+        -0.066269,
+        0.001698
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.416127,
+      "center": [
+        0,
+        -17.28,
+        5.926715
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.990533,
+      "relativeDepth": 0.027296,
+      "camera": [
+        0,
+        0
+      ],
+      "seenPixels": 1273,
+      "inkPixels": 1273,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-arm-f10-そ",
+      "part": "left-arm-f10",
+      "group": "left-arm",
+      "id": "そ",
+      "layer": 2,
+      "location": "上臂外侧",
+      "name": "CAUTION · 圆点在左",
+      "width": 3.72,
+      "point": [
+        5.89,
+        -16.42,
+        0.34
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 378,
+      "range": [
+        -0.079028,
+        0.021371
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.847725,
+      "center": [
+        5.870172,
+        -16.42,
+        0.34
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.026989,
+      "camera": [
+        90,
+        7.89
+      ],
+      "seenPixels": 2861,
+      "inkPixels": 2861,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-arm-e1-あ",
+      "part": "left-arm-e1",
+      "group": "left-arm",
+      "id": "あ",
+      "layer": 2,
+      "location": "前臂肘盖下方",
+      "name": "右钩微标",
+      "width": 2.48,
+      "point": [
+        6.24,
+        -29.24,
+        -1.77
+      ],
+      "angles": [
+        0,
+        94,
+        7
+      ],
+      "coverage": 1,
+      "faceCount": 292,
+      "range": [
+        -0.212815,
+        -0.029445
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.978844,
+      "center": [
+        6.128143,
+        -29.24,
+        -1.762178
+      ],
+      "normal": [
+        0.997564,
+        0,
+        -0.069756
+      ],
+      "up": [
+        0.008501,
+        0.992546,
+        0.121572
+      ],
+      "screenUp": 0.996615,
+      "relativeDepth": 0.07394,
+      "camera": [
+        93.954,
+        7.095
+      ],
+      "seenPixels": 2055,
+      "inkPixels": 2055,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-arm-e2-き",
+      "part": "left-arm-e2",
+      "group": "left-arm",
+      "id": "き",
+      "layer": 2,
+      "location": "前臂背面方孔下方",
+      "name": "上指框标",
+      "width": 2.98,
+      "point": [
+        0,
+        -40.69,
+        -6.79
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 89,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.151025,
+      "center": [
+        0,
+        -40.69,
+        -6.799
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.990168,
+      "relativeDepth": 0,
+      "camera": [
+        178.443,
+        -11.093
+      ],
+      "seenPixels": 4517,
+      "inkPixels": 4517,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-arm-g4-す",
+      "part": "left-arm-g4",
+      "group": "left-arm",
+      "id": "す",
+      "layer": 2,
+      "location": "手背装甲外侧",
+      "name": "白色 CAUTION 三行",
+      "width": 3.19,
+      "point": [
+        5.19,
+        -57.85,
+        0.68
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 282,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 0.729968,
+      "center": [
+        5.199,
+        -57.85,
+        0.68
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.980955,
+      "relativeDepth": 0,
+      "camera": [
+        90,
+        7.89
+      ],
+      "seenPixels": 2505,
+      "inkPixels": 2505,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-leg-f6-し",
+      "part": "right-leg-f6",
+      "group": "right-leg",
+      "id": "し",
+      "layer": 2,
+      "location": "大腿背面",
+      "name": "灰色三行",
+      "width": 3.36,
+      "point": [
+        0,
+        23.51,
+        -8.92
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 274,
+      "range": [
+        -0.06727,
+        -0.029477
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.685286,
+      "center": [
+        0,
+        23.51,
+        -8.880626
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.985507,
+      "relativeDepth": 0.011248,
+      "camera": [
+        173.584,
+        1.953
+      ],
+      "seenPixels": 1751,
+      "inkPixels": 1751,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-leg-f5-え",
+      "part": "right-leg-f5",
+      "group": "right-leg",
+      "id": "え",
+      "layer": 2,
+      "location": "大腿前甲膝盖上方",
+      "name": "灰色双行",
+      "width": 2.38,
+      "point": [
+        0,
+        9.4,
+        8.9
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 164,
+      "range": [
+        -0.038627,
+        -0.010283
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.397744,
+      "center": [
+        0,
+        9.4,
+        8.884545
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.985507,
+      "relativeDepth": 0.011909,
+      "camera": [
+        -6.416,
+        -1.953
+      ],
+      "seenPixels": 1160,
+      "inkPixels": 1160,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-leg-f5-そ",
+      "part": "right-leg-f5",
+      "group": "right-leg",
+      "id": "そ",
+      "layer": 2,
+      "location": "大腿外侧",
+      "name": "CAUTION · 圆点在左",
+      "width": 3.57,
+      "point": [
+        -8.2,
+        7.41,
+        2.63
+      ],
+      "angles": [
+        0,
+        -87,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 426,
+      "range": [
+        -0.126543,
+        -0.006393
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.813543,
+      "center": [
+        -8.142611,
+        7.41,
+        2.626992
+      ],
+      "normal": [
+        -0.99863,
+        0,
+        0.052336
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.999052,
+      "relativeDepth": 0.033656,
+      "camera": [
+        -93.039,
+        9.644
+      ],
+      "seenPixels": 2918,
+      "inkPixels": 2918,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-leg-f9-に",
+      "part": "right-leg-f9",
+      "group": "right-leg",
+      "id": "に",
+      "layer": 2,
+      "location": "小腿背面近踝口",
+      "name": "红色方框",
+      "width": 1.72,
+      "point": [
+        2.29,
+        -48.3,
+        -9.18
+      ],
+      "angles": [
+        -2.75,
+        179,
+        0,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 162,
+      "range": [
+        -0.193742,
+        -0.193122
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.11883,
+      "center": [
+        2.286785,
+        -48.308849,
+        -8.995808
+      ],
+      "normal": [
+        0.017432,
+        0.047978,
+        -0.998696
+      ],
+      "up": [
+        -0.000837,
+        0.998848,
+        0.047971
+      ],
+      "screenUp": 0.985335,
+      "relativeDepth": 0.00036,
+      "camera": [
+        172.128,
+        4.493
+      ],
+      "seenPixels": 3970,
+      "inkPixels": 3970,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-leg-f12-き",
+      "part": "right-leg-f12",
+      "group": "right-leg",
+      "id": "き",
+      "layer": 2,
+      "location": "膝甲尖端下方",
+      "name": "上指框标",
+      "width": 3.03,
+      "point": [
+        0,
+        -27.46,
+        8.39
+      ],
+      "angles": [
+        10,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 108,
+      "range": [
+        -0.196053,
+        0.036349
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.170338,
+      "center": [
+        0,
+        -27.447697,
+        8.320224
+      ],
+      "normal": [
+        0,
+        -0.173648,
+        0.984808
+      ],
+      "up": [
+        0,
+        0.984808,
+        0.173648
+      ],
+      "screenUp": 0.984886,
+      "relativeDepth": 0.076701,
+      "camera": [
+        -8.141,
+        -11.806
+      ],
+      "seenPixels": 4681,
+      "inkPixels": 4681,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-leg-f12-そ",
+      "part": "right-leg-f12",
+      "group": "right-leg",
+      "id": "そ",
+      "layer": 2,
+      "location": "胫甲下缘外侧",
+      "name": "CAUTION · 圆点在左",
+      "width": 3.69,
+      "point": [
+        -8.51,
+        -48.8,
+        4.28
+      ],
+      "angles": [
+        0,
+        -81,
+        -12
+      ],
+      "coverage": 1,
+      "faceCount": 466,
+      "range": [
+        -0.150822,
+        0.130886
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.840889,
+      "center": [
+        -8.509044,
+        -48.8,
+        4.279849
+      ],
+      "normal": [
+        -0.987688,
+        0,
+        0.156434
+      ],
+      "up": [
+        0.032525,
+        0.978148,
+        0.205352
+      ],
+      "screenUp": 0.963646,
+      "relativeDepth": 0.076344,
+      "camera": [
+        -86.964,
+        9.33
+      ],
+      "seenPixels": 2881,
+      "inkPixels": 2881,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-leg-e6-い",
+      "part": "right-leg-e6",
+      "group": "right-leg",
+      "id": "い",
+      "layer": 2,
+      "location": "外侧小腿肚上缘",
+      "name": "左钩微标",
+      "width": 2.84,
+      "point": [
+        -6.73,
+        -8.98,
+        -9.86
+      ],
+      "angles": [
+        -25,
+        206,
+        5,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 294,
+      "range": [
+        -0.185255,
+        0.180268
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.120934,
+      "center": [
+        -6.732585,
+        -8.97725,
+        -9.8653
+      ],
+      "normal": [
+        -0.397299,
+        0.422618,
+        -0.814584
+      ],
+      "up": [
+        0.262894,
+        0.902859,
+        0.340195
+      ],
+      "screenUp": 0.969433,
+      "relativeDepth": 0.128705,
+      "camera": [
+        -164.565,
+        30.755
+      ],
+      "seenPixels": 2715,
+      "inkPixels": 2715,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-leg-f8-し",
+      "part": "left-leg-f8",
+      "group": "left-leg",
+      "id": "し",
+      "layer": 2,
+      "location": "大腿背面",
+      "name": "灰色三行",
+      "width": 3.36,
+      "point": [
+        0,
+        23.51,
+        -8.92
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 274,
+      "range": [
+        -0.06727,
+        -0.029477
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.685286,
+      "center": [
+        0,
+        23.51,
+        -8.880626
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.985507,
+      "relativeDepth": 0.011248,
+      "camera": [
+        -173.584,
+        1.953
+      ],
+      "seenPixels": 1748,
+      "inkPixels": 1748,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-leg-f7-え",
+      "part": "left-leg-f7",
+      "group": "left-leg",
+      "id": "え",
+      "layer": 2,
+      "location": "大腿前甲膝盖上方",
+      "name": "灰色双行",
+      "width": 2.38,
+      "point": [
+        0,
+        9.4,
+        8.9
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 164,
+      "range": [
+        -0.038627,
+        -0.010283
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.397744,
+      "center": [
+        0,
+        9.4,
+        8.884545
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.985507,
+      "relativeDepth": 0.011909,
+      "camera": [
+        6.416,
+        -1.953
+      ],
+      "seenPixels": 1170,
+      "inkPixels": 1170,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-leg-f7-せ",
+      "part": "left-leg-f7",
+      "group": "left-leg",
+      "id": "せ",
+      "layer": 2,
+      "location": "大腿外侧",
+      "name": "CAUTION · 圆点在右",
+      "width": 3.57,
+      "point": [
+        8.2,
+        7.41,
+        2.63
+      ],
+      "angles": [
+        0,
+        87,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 420,
+      "range": [
+        -0.125601,
+        -0.006703
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.813543,
+      "center": [
+        8.142926,
+        7.41,
+        2.627009
+      ],
+      "normal": [
+        0.99863,
+        0,
+        0.052336
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 0.999052,
+      "relativeDepth": 0.033305,
+      "camera": [
+        93.039,
+        9.644
+      ],
+      "seenPixels": 2895,
+      "inkPixels": 2895,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-leg-f9-に",
+      "part": "left-leg-f9",
+      "group": "left-leg",
+      "id": "に",
+      "layer": 2,
+      "location": "小腿背面近踝口",
+      "name": "红色方框",
+      "width": 1.72,
+      "point": [
+        -2.29,
+        -48.3,
+        -9.18
+      ],
+      "angles": [
+        -2.75,
+        181,
+        0,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 156,
+      "range": [
+        -0.194245,
+        -0.193345
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.11883,
+      "center": [
+        -2.286779,
+        -48.308866,
+        -8.995446
+      ],
+      "normal": [
+        -0.017432,
+        0.047978,
+        -0.998696
+      ],
+      "up": [
+        0.000837,
+        0.998848,
+        0.047971
+      ],
+      "screenUp": 0.985335,
+      "relativeDepth": 0.000523,
+      "camera": [
+        -172.128,
+        4.493
+      ],
+      "seenPixels": 3961,
+      "inkPixels": 3961,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-leg-f12-き",
+      "part": "left-leg-f12",
+      "group": "left-leg",
+      "id": "き",
+      "layer": 2,
+      "location": "膝甲尖端下方",
+      "name": "上指框标",
+      "width": 3.03,
+      "point": [
+        0,
+        -27.46,
+        8.39
+      ],
+      "angles": [
+        10,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 108,
+      "range": [
+        -0.196053,
+        0.036349
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.170338,
+      "center": [
+        0,
+        -27.447697,
+        8.320224
+      ],
+      "normal": [
+        0,
+        -0.173648,
+        0.984808
+      ],
+      "up": [
+        0,
+        0.984808,
+        0.173648
+      ],
+      "screenUp": 0.984886,
+      "relativeDepth": 0.076701,
+      "camera": [
+        8.141,
+        -11.806
+      ],
+      "seenPixels": 4675,
+      "inkPixels": 4675,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-leg-f12-せ",
+      "part": "left-leg-f12",
+      "group": "left-leg",
+      "id": "せ",
+      "layer": 2,
+      "location": "胫甲下缘外侧",
+      "name": "CAUTION · 圆点在右",
+      "width": 3.69,
+      "point": [
+        8.51,
+        -48.8,
+        4.28
+      ],
+      "angles": [
+        0,
+        81,
+        12
+      ],
+      "coverage": 1,
+      "faceCount": 479,
+      "range": [
+        -0.14369,
+        0.132008
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.840889,
+      "center": [
+        8.51312,
+        -48.8,
+        4.280494
+      ],
+      "normal": [
+        0.987688,
+        0,
+        0.156434
+      ],
+      "up": [
+        -0.032525,
+        0.978148,
+        0.205352
+      ],
+      "screenUp": 0.963646,
+      "relativeDepth": 0.074715,
+      "camera": [
+        86.964,
+        9.33
+      ],
+      "seenPixels": 2876,
+      "inkPixels": 2876,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-leg-e5-あ",
+      "part": "left-leg-e5",
+      "group": "left-leg",
+      "id": "あ",
+      "layer": 2,
+      "location": "外侧小腿肚上缘",
+      "name": "右钩微标",
+      "width": 2.84,
+      "point": [
+        6.73,
+        -8.98,
+        -9.86
+      ],
+      "angles": [
+        -25,
+        154,
+        -5,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 336,
+      "range": [
+        -0.18076,
+        0.193037
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.120934,
+      "center": [
+        6.736014,
+        -8.973602,
+        -9.872332
+      ],
+      "normal": [
+        0.397299,
+        0.422618,
+        -0.814584
+      ],
+      "up": [
+        -0.262894,
+        0.902859,
+        0.340195
+      ],
+      "screenUp": 0.969433,
+      "relativeDepth": 0.131619,
+      "camera": [
+        164.565,
+        30.755
+      ],
+      "seenPixels": 2716,
+      "inkPixels": 2716,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-foot-a16-う",
+      "part": "right-foot-a16",
+      "group": "right-foot",
+      "id": "う",
+      "layer": 2,
+      "location": "红色后跟正后方",
+      "name": "黄色横警示",
+      "width": 2.47,
+      "point": [
+        0,
+        1.96,
+        -9.48
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 124,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 0.468667,
+      "center": [
+        0,
+        1.96,
+        -9.489
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        171.8,
+        0
+      ],
+      "seenPixels": 4074,
+      "inkPixels": 4074,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-foot-a16-さ",
+      "part": "right-foot-a16",
+      "group": "right-foot",
+      "id": "さ",
+      "layer": 2,
+      "location": "红色后跟外侧",
+      "name": "右侧成对边标",
+      "width": 3.81,
+      "point": [
+        -9.99,
+        1.79,
+        -1.91
+      ],
+      "angles": [
+        -6,
+        -90,
+        0,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 186,
+      "range": [
+        -0.177974,
+        0.025004
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 0.9525,
+      "center": [
+        -9.922884,
+        1.782946,
+        -1.91
+      ],
+      "normal": [
+        -0.994522,
+        0.104528,
+        0
+      ],
+      "up": [
+        0.104528,
+        0.994522,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.053275,
+      "camera": [
+        -98.2,
+        6
+      ],
+      "seenPixels": 2149,
+      "inkPixels": 2149,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-foot-a14-つ",
+      "part": "right-foot-a14",
+      "group": "right-foot",
+      "id": "つ",
+      "layer": 2,
+      "location": "红色脚尖外侧",
+      "name": "白色横标",
+      "width": 4.33,
+      "point": [
+        -10.76,
+        1.81,
+        23.96
+      ],
+      "angles": [
+        -19,
+        -89,
+        -1.5,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 170,
+      "range": [
+        -0.279687,
+        -0.170634
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 0.607192,
+      "center": [
+        -10.555648,
+        1.739625,
+        23.956433
+      ],
+      "normal": [
+        -0.945375,
+        0.325568,
+        0.016502
+      ],
+      "up": [
+        0.325864,
+        0.945195,
+        0.020493
+      ],
+      "screenUp": 0.999657,
+      "relativeDepth": 0.025185,
+      "camera": [
+        -97.2,
+        19
+      ],
+      "seenPixels": 1929,
+      "inkPixels": 1929,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-foot-a15-さ",
+      "part": "right-foot-a15",
+      "group": "right-foot",
+      "id": "さ",
+      "layer": 2,
+      "location": "前掌外侧",
+      "name": "右侧成对边标",
+      "width": 3.86,
+      "point": [
+        -10.93,
+        1.89,
+        17.98
+      ],
+      "angles": [
+        -12,
+        -90,
+        0,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 184,
+      "range": [
+        -0.277113,
+        -0.137822
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 0.965,
+      "center": [
+        -10.73587,
+        1.848736,
+        17.98
+      ],
+      "normal": [
+        -0.978148,
+        0.207912,
+        0
+      ],
+      "up": [
+        0.207912,
+        0.978148,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.036086,
+      "camera": [
+        -98.2,
+        12
+      ],
+      "seenPixels": 2149,
+      "inkPixels": 2149,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-foot-a15-ぬ",
+      "part": "right-foot-a15",
+      "group": "right-foot",
+      "id": "ぬ",
+      "layer": 2,
+      "location": "右前掌内侧靠脚尖",
+      "name": "黄色 E 形标",
+      "width": 1.92,
+      "point": [
+        10.81,
+        2.19,
+        12.26
+      ],
+      "angles": [
+        -8,
+        91,
+        0,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 174,
+      "range": [
+        -0.1367,
+        -0.120802
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 1.477814,
+      "center": [
+        10.691432,
+        2.173334,
+        12.26207
+      ],
+      "normal": [
+        0.990117,
+        0.139173,
+        -0.017283
+      ],
+      "up": [
+        -0.139152,
+        0.990268,
+        0.002429
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.00828,
+      "camera": [
+        82.8,
+        8
+      ],
+      "seenPixels": 4243,
+      "inkPixels": 4243,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-foot-a15-な",
+      "part": "right-foot-a15",
+      "group": "right-foot",
+      "id": "な",
+      "layer": 2,
+      "location": "右前掌内侧靠脚跟",
+      "name": "黄色箭头",
+      "width": 1.93,
+      "point": [
+        10.61,
+        2.19,
+        8.97
+      ],
+      "angles": [
+        -8,
+        91,
+        0,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 123,
+      "range": [
+        -0.028906,
+        -0.010339
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 1.852972,
+      "center": [
+        10.599483,
+        2.188522,
+        8.970184
+      ],
+      "normal": [
+        0.990117,
+        0.139173,
+        -0.017283
+      ],
+      "up": [
+        -0.139152,
+        0.990268,
+        0.002429
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.00962,
+      "camera": [
+        82.8,
+        8
+      ],
+      "seenPixels": 4361,
+      "inkPixels": 4361,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-foot-e3-お",
+      "part": "right-foot-e3",
+      "group": "right-foot",
+      "id": "お",
+      "layer": 2,
+      "location": "踝甲前缘",
+      "name": "红色双行",
+      "width": 2.41,
+      "point": [
+        -1.54,
+        11.6,
+        15.09
+      ],
+      "angles": [
+        -17,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 148,
+      "range": [
+        -0.084911,
+        -0.078933
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.402757,
+      "center": [
+        -1.54,
+        12.74868,
+        15.530264
+      ],
+      "normal": [
+        0,
+        0.292372,
+        0.956305
+      ],
+      "up": [
+        0,
+        0.956305,
+        -0.292372
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.00248,
+      "camera": [
+        -8.2,
+        17
+      ],
+      "seenPixels": 1166,
+      "inkPixels": 1166,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "right-foot-f2-い",
+      "part": "right-foot-f2",
+      "group": "right-foot",
+      "id": "い",
+      "layer": 2,
+      "location": "后踝护甲下缘",
+      "name": "左钩微标",
+      "width": 2.58,
+      "point": [
+        -2.88,
+        13.46,
+        -7.69
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 248,
+      "range": [
+        -0.005,
+        -0.005
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.018313,
+      "center": [
+        -2.88,
+        13.46,
+        -7.694
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        171.8,
+        0
+      ],
+      "seenPixels": 2154,
+      "inkPixels": 2154,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-foot-a16-う",
+      "part": "left-foot-a16",
+      "group": "left-foot",
+      "id": "う",
+      "layer": 2,
+      "location": "红色后跟正后方",
+      "name": "黄色横警示",
+      "width": 2.47,
+      "point": [
+        0,
+        1.96,
+        -9.48
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 124,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 0.468667,
+      "center": [
+        0,
+        1.96,
+        -9.489
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        -171.8,
+        0
+      ],
+      "seenPixels": 4074,
+      "inkPixels": 4074,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-foot-a16-け",
+      "part": "left-foot-a16",
+      "group": "left-foot",
+      "id": "け",
+      "layer": 2,
+      "location": "红色后跟外侧",
+      "name": "左侧成对边标",
+      "width": 3.81,
+      "point": [
+        9.99,
+        1.79,
+        -1.91
+      ],
+      "angles": [
+        -6,
+        90,
+        0,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 196,
+      "range": [
+        -0.226392,
+        0.009217
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 0.9525,
+      "center": [
+        9.890958,
+        1.77959,
+        -1.91
+      ],
+      "normal": [
+        0.994522,
+        0.104528,
+        0
+      ],
+      "up": [
+        -0.104528,
+        0.994522,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.061839,
+      "camera": [
+        98.2,
+        6
+      ],
+      "seenPixels": 2149,
+      "inkPixels": 2149,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-foot-a14-つ",
+      "part": "left-foot-a14",
+      "group": "left-foot",
+      "id": "つ",
+      "layer": 2,
+      "location": "红色脚尖外侧",
+      "name": "白色横标",
+      "width": 4.33,
+      "point": [
+        10.76,
+        1.81,
+        23.96
+      ],
+      "angles": [
+        -19,
+        89,
+        1.5,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 172,
+      "range": [
+        -0.083325,
+        0.023434
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 0.607192,
+      "center": [
+        10.740199,
+        1.803181,
+        23.959654
+      ],
+      "normal": [
+        0.945375,
+        0.325568,
+        0.016502
+      ],
+      "up": [
+        -0.325864,
+        0.945195,
+        0.020493
+      ],
+      "screenUp": 0.999657,
+      "relativeDepth": 0.024656,
+      "camera": [
+        97.2,
+        19
+      ],
+      "seenPixels": 1870,
+      "inkPixels": 1870,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-foot-a15-け",
+      "part": "left-foot-a15",
+      "group": "left-foot",
+      "id": "け",
+      "layer": 2,
+      "location": "前掌外侧",
+      "name": "左侧成对边标",
+      "width": 3.86,
+      "point": [
+        10.93,
+        1.89,
+        17.98
+      ],
+      "angles": [
+        -12,
+        90,
+        0,
+        "YXZ"
+      ],
+      "coverage": 1,
+      "faceCount": 186,
+      "range": [
+        -0.101959,
+        0.001415
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 0.965,
+      "center": [
+        10.88963,
+        1.881419,
+        17.98
+      ],
+      "normal": [
+        0.978148,
+        0.207912,
+        0
+      ],
+      "up": [
+        -0.207912,
+        0.978148,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.026781,
+      "camera": [
+        98.2,
+        12
+      ],
+      "seenPixels": 2149,
+      "inkPixels": 2149,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-foot-e3-お",
+      "part": "left-foot-e3",
+      "group": "left-foot",
+      "id": "お",
+      "layer": 2,
+      "location": "踝甲前缘",
+      "name": "红色双行",
+      "width": 2.41,
+      "point": [
+        1.54,
+        11.6,
+        15.09
+      ],
+      "angles": [
+        -17,
+        0,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 148,
+      "range": [
+        -0.084911,
+        -0.078933
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.402757,
+      "center": [
+        1.54,
+        12.74868,
+        15.530264
+      ],
+      "normal": [
+        0,
+        0.292372,
+        0.956305
+      ],
+      "up": [
+        0,
+        0.956305,
+        -0.292372
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.00248,
+      "camera": [
+        8.2,
+        17
+      ],
+      "seenPixels": 1166,
+      "inkPixels": 1166,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "left-foot-f2-あ",
+      "part": "left-foot-f2",
+      "group": "left-foot",
+      "id": "あ",
+      "layer": 2,
+      "location": "后踝护甲下缘",
+      "name": "右钩微标",
+      "width": 2.58,
+      "point": [
+        2.88,
+        13.46,
+        -7.69
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 268,
+      "range": [
+        -0.005,
+        -0.005
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.018313,
+      "center": [
+        2.88,
+        13.46,
+        -7.694
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        -171.8,
+        0
+      ],
+      "seenPixels": 2165,
+      "inkPixels": 2165,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "core-a12-た",
+      "part": "core-a12",
+      "group": "core",
+      "id": "た",
+      "layer": 2,
+      "location": "外翼上表面",
+      "name": "NO STEP",
+      "width": 4.32,
+      "point": [
+        -19.51,
+        -3.14,
+        -6.34
+      ],
+      "angles": [
+        -90,
+        0,
+        180
+      ],
+      "coverage": 1,
+      "faceCount": 304,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 1.08337,
+      "center": [
+        -19.51,
+        -3.131,
+        -6.34
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "screenUp": 0.994522,
+      "relativeDepth": 0,
+      "camera": [
+        180,
+        84
+      ],
+      "seenPixels": 2794,
+      "inkPixels": 2794,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "core-d12-く",
+      "part": "core-d12",
+      "group": "core",
+      "id": "く",
+      "layer": 2,
+      "location": "发射舱盖上表面",
+      "name": "下指框标",
+      "width": 2.9,
+      "point": [
+        -6.645,
+        3.645,
+        -2.31
+      ],
+      "angles": [
+        -90,
+        0,
+        -90
+      ],
+      "coverage": 1,
+      "faceCount": 109,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.120125,
+      "center": [
+        -6.645,
+        3.654,
+        -2.31
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "up": [
+        1,
+        0,
+        0
+      ],
+      "screenUp": 0.994522,
+      "relativeDepth": 0,
+      "camera": [
+        -90,
+        84
+      ],
+      "seenPixels": 4375,
+      "inkPixels": 4375,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "core-a11-た",
+      "part": "core-a11",
+      "group": "core",
+      "id": "た",
+      "layer": 2,
+      "location": "外翼上表面",
+      "name": "NO STEP",
+      "width": 4.32,
+      "point": [
+        19.51,
+        -3.14,
+        -6.34
+      ],
+      "angles": [
+        -90,
+        0,
+        180
+      ],
+      "coverage": 1,
+      "faceCount": 292,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 1.08337,
+      "center": [
+        19.51,
+        -3.131,
+        -6.34
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "screenUp": 0.994522,
+      "relativeDepth": 0,
+      "camera": [
+        180,
+        84
+      ],
+      "seenPixels": 2794,
+      "inkPixels": 2794,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "core-d13-く",
+      "part": "core-d13",
+      "group": "core",
+      "id": "く",
+      "layer": 2,
+      "location": "发射舱盖上表面",
+      "name": "下指框标",
+      "width": 2.9,
+      "point": [
+        6.645,
+        3.645,
+        -2.31
+      ],
+      "angles": [
+        -90,
+        0,
+        90
+      ],
+      "coverage": 1,
+      "faceCount": 101,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.120125,
+      "center": [
+        6.645,
+        3.654,
+        -2.31
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "up": [
+        -1,
+        0,
+        0
+      ],
+      "screenUp": 0.994522,
+      "relativeDepth": 0,
+      "camera": [
+        90,
+        84
+      ],
+      "seenPixels": 4375,
+      "inkPixels": 4375,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "core-a8-m",
+      "part": "core-a8",
+      "group": "core",
+      "id": "M",
+      "layer": 3,
+      "location": "机鼻朝右的一面",
+      "name": "垂尾锚徽居左 · WB",
+      "width": 3.59,
+      "point": [
+        -0.515,
+        7.87,
+        -7.18
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 116,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 3.073399,
+      "center": [
+        -0.524,
+        7.87,
+        -7.18
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        -90,
+        0
+      ],
+      "seenPixels": 7549,
+      "inkPixels": 7549,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "core-a8-n",
+      "part": "core-a8",
+      "group": "core",
+      "id": "N",
+      "layer": 3,
+      "location": "机鼻朝左的一面",
+      "name": "垂尾锚徽居右 · WB",
+      "width": 3.59,
+      "point": [
+        0.515,
+        7.87,
+        -7.18
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 102,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "red"
+      ],
+      "height": 3.073399,
+      "center": [
+        0.524,
+        7.87,
+        -7.18
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        90,
+        0
+      ],
+      "seenPixels": 7551,
+      "inkPixels": 7551,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "core-b1-こ",
+      "part": "core-b1",
+      "group": "core",
+      "id": "こ",
+      "layer": 2,
+      "location": "机鼻朝左可见的座舱侧面",
+      "name": "斜黄条",
+      "width": 3.14,
+      "point": [
+        3.905,
+        2.47,
+        19.06
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 14,
+      "range": [
+        0.005,
+        0.005
+      ],
+      "baseColors": [
+        "blue"
+      ],
+      "height": 1.2403,
+      "center": [
+        3.919,
+        2.47,
+        19.06
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        90,
+        0
+      ],
+      "seenPixels": 4934,
+      "inkPixels": 4934,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "shield-d22-ふ",
+      "part": "shield-d22",
+      "group": "shield",
+      "id": "ふ",
+      "layer": 2,
+      "location": "从盾背看右挂钩下方",
+      "name": "红箭头朝右上",
+      "width": 2.43,
+      "point": [
+        -6.27,
+        28.09,
+        -1.235
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 149,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.381392,
+      "center": [
+        -6.27,
+        28.09,
+        -1.244
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        180,
+        0
+      ],
+      "seenPixels": 4751,
+      "inkPixels": 4751,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "shield-d22-ひ",
+      "part": "shield-d22",
+      "group": "shield",
+      "id": "ひ",
+      "layer": 2,
+      "location": "从盾背看左挂钩下方",
+      "name": "红箭头朝左上",
+      "width": 2.43,
+      "point": [
+        6.27,
+        28.09,
+        -1.235
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 149,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.381392,
+      "center": [
+        6.27,
+        28.09,
+        -1.244
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        180,
+        0
+      ],
+      "seenPixels": 4784,
+      "inkPixels": 4784,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "shield-d22-ち",
+      "part": "shield-d22",
+      "group": "shield",
+      "id": "ち",
+      "layer": 2,
+      "location": "盾背观察窗下方",
+      "name": "WINDOW 与上下箭头",
+      "width": 4.36,
+      "point": [
+        0,
+        37.82,
+        -1.235
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 146,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.1772,
+      "center": [
+        0,
+        37.82,
+        -1.244
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        180,
+        0
+      ],
+      "seenPixels": 3479,
+      "inkPixels": 3479,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "shield-d22-て",
+      "part": "shield-d22",
+      "group": "shield",
+      "id": "て",
+      "layer": 2,
+      "location": "从盾背看滑轨右侧，仅一处",
+      "name": "深色上下箭头",
+      "width": 2.24,
+      "point": [
+        -5.94,
+        6.09,
+        -1.235
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 120,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.807879,
+      "center": [
+        -5.94,
+        6.09,
+        -1.244
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        180,
+        0
+      ],
+      "seenPixels": 3930,
+      "inkPixels": 3930,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "rifle-k20-a",
+      "part": "rifle-k20",
+      "group": "rifle",
+      "id": "A",
+      "layer": 3,
+      "location": "枪口朝右的一面",
+      "name": "白色 E.F.S.F.",
+      "width": 11.52,
+      "point": [
+        -3.945,
+        9.91,
+        -5.04
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 170,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 1.86624,
+      "center": [
+        -3.954,
+        9.91,
+        -5.04
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        -90,
+        0
+      ],
+      "seenPixels": 3857,
+      "inkPixels": 3857,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "rifle-k20-f",
+      "part": "rifle-k20",
+      "group": "rifle",
+      "id": "F",
+      "layer": 3,
+      "location": "枪口朝左的一面",
+      "name": "BEAM RIFLE 与框线",
+      "width": 16.41,
+      "point": [
+        3.945,
+        9.91,
+        -5.04
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 336,
+      "range": [
+        0,
+        0
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 1.122444,
+      "center": [
+        3.954,
+        9.91,
+        -5.04
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        90,
+        0
+      ],
+      "seenPixels": 1908,
+      "inkPixels": 1908,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "napalm-g14-e",
+      "part": "napalm-g14",
+      "group": "napalm",
+      "id": "E",
+      "layer": 3,
+      "location": "四孔筒口朝左的一面",
+      "name": "锚徽与 SUPER NAPALM X4",
+      "width": 10.96,
+      "point": [
+        7.37,
+        -2.97,
+        32.36
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 545,
+      "range": [
+        -0.183672,
+        0
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 3.047976,
+      "center": [
+        7.287164,
+        -2.97,
+        32.36
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.016758,
+      "camera": [
+        90,
+        0
+      ],
+      "seenPixels": 3952,
+      "inkPixels": 3952,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "bazooka-d1-b",
+      "part": "bazooka-d1",
+      "group": "bazooka",
+      "id": "B",
+      "layer": 3,
+      "location": "筒口朝右的一面",
+      "name": "深色 E.F.S.F.",
+      "width": 10.97,
+      "point": [
+        -4.6,
+        10.55,
+        -23.68
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 230,
+      "range": [
+        -0.088738,
+        0
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 1.77714,
+      "center": [
+        -4.564631,
+        10.55,
+        -23.68
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.008089,
+      "camera": [
+        -90,
+        0
+      ],
+      "seenPixels": 3857,
+      "inkPixels": 3857,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "bazooka-d1-g",
+      "part": "bazooka-d1",
+      "group": "bazooka",
+      "id": "G",
+      "layer": 3,
+      "location": "筒口朝左的一面",
+      "name": "HYPER BAZOOKA 与下标",
+      "width": 15.57,
+      "point": [
+        4.6,
+        10.55,
+        -23.68
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 1014,
+      "range": [
+        -0.186179,
+        -0.00568
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 2.154888,
+      "center": [
+        4.513071,
+        10.55,
+        -23.68
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.011593,
+      "camera": [
+        90,
+        0
+      ],
+      "seenPixels": 2579,
+      "inkPixels": 2579,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "bazooka-k19-c",
+      "part": "bazooka-k19",
+      "group": "bazooka",
+      "id": "C",
+      "layer": 3,
+      "location": "前后筒连接箍",
+      "name": "白色锚徽",
+      "width": 3.82,
+      "point": [
+        5.57,
+        10.54,
+        2.36
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 62,
+      "range": [
+        -0.485866,
+        0
+      ],
+      "baseColors": [
+        "gun"
+      ],
+      "height": 4.367406,
+      "center": [
+        5.336067,
+        10.54,
+        2.36
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0.12719,
+      "camera": [
+        90,
+        0
+      ],
+      "seenPixels": 3698,
+      "inkPixels": 3698,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "bazooka-k8-d",
+      "part": "bazooka-k8",
+      "group": "bazooka",
+      "id": "D",
+      "layer": 3,
+      "location": "弹仓左侧下缘",
+      "name": "弹仓 X4",
+      "width": 8.33,
+      "point": [
+        5.49,
+        -11.82,
+        -47.87
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "coverage": 1,
+      "faceCount": 348,
+      "range": [
+        -0.005,
+        -0.005
+      ],
+      "baseColors": [
+        "graphite"
+      ],
+      "height": 1.29948,
+      "center": [
+        5.494,
+        -11.82,
+        -47.87
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "screenUp": 1,
+      "relativeDepth": 0,
+      "camera": [
+        90,
+        0
+      ],
+      "seenPixels": 2059,
+      "inkPixels": 2059,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "sabers-d3-1-お",
+      "part": "sabers-d3-1",
+      "group": "sabers",
+      "id": "お",
+      "layer": 2,
+      "location": "收纳时朝前的剑柄末端",
+      "name": "红色双行",
+      "width": 1.93,
+      "point": [
+        0,
+        2.47,
+        -2.07
+      ],
+      "angles": [
+        0,
+        180,
+        180
+      ],
+      "coverage": 1,
+      "faceCount": 192,
+      "range": [
+        -0.246916,
+        -0.009389
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.32254,
+      "center": [
+        0,
+        2.47,
+        -1.950847
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "screenUp": 0.99863,
+      "relativeDepth": 0.123071,
+      "camera": [
+        0,
+        0
+      ],
+      "seenPixels": 754,
+      "inkPixels": 754,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    },
+    {
+      "key": "sabers-d3-2-お",
+      "part": "sabers-d3-2",
+      "group": "sabers",
+      "id": "お",
+      "layer": 2,
+      "location": "收纳时朝前的剑柄末端",
+      "name": "红色双行",
+      "width": 1.93,
+      "point": [
+        0,
+        2.47,
+        -2.07
+      ],
+      "angles": [
+        0,
+        180,
+        180
+      ],
+      "coverage": 1,
+      "faceCount": 192,
+      "range": [
+        -0.246916,
+        -0.009389
+      ],
+      "baseColors": [
+        "white"
+      ],
+      "height": 0.32254,
+      "center": [
+        0,
+        2.47,
+        -1.950847
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "screenUp": 0.99863,
+      "relativeDepth": 0.123071,
+      "camera": [
+        0,
+        0
+      ],
+      "seenPixels": 768,
+      "inkPixels": 768,
+      "exposedRatio": 1,
+      "reversePixels": 0
+    }
+  ]
+}

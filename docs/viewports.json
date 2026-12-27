@@ -1,0 +1,249 @@
+[
+  {
+    "id": "desktop",
+    "w": 1102,
+    "h": 811,
+    "margin": [
+      319,
+      40,
+      345,
+      156
+    ],
+    "pixels": 277400,
+    "closeup": false
+  },
+  {
+    "id": "open-gear",
+    "w": 1102,
+    "h": 811,
+    "margin": [
+      169,
+      40,
+      494,
+      156
+    ],
+    "pixels": 277433,
+    "closeup": false
+  },
+  {
+    "id": "medium",
+    "w": 722,
+    "h": 689,
+    "margin": [
+      187,
+      88,
+      215,
+      151
+    ],
+    "pixels": 148394,
+    "closeup": false
+  },
+  {
+    "id": "small-laptop",
+    "w": 557,
+    "h": 646,
+    "margin": [
+      110,
+      77,
+      145,
+      144
+    ],
+    "pixels": 132022,
+    "closeup": false
+  },
+  {
+    "id": "phone",
+    "w": 390,
+    "h": 790,
+    "margin": [
+      23,
+      108,
+      24,
+      199
+    ],
+    "pixels": 170839,
+    "closeup": false
+  },
+  {
+    "id": "phone-head",
+    "w": 390,
+    "h": 790,
+    "margin": [
+      46,
+      174,
+      46,
+      241
+    ],
+    "pixels": 90556,
+    "closeup": false
+  },
+  {
+    "id": "phone-compact",
+    "w": 320,
+    "h": 514,
+    "margin": [
+      65,
+      78,
+      66,
+      169
+    ],
+    "pixels": 51803,
+    "closeup": false
+  },
+  {
+    "id": "landscape",
+    "w": 744,
+    "h": 348,
+    "margin": [
+      271,
+      21,
+      282,
+      58
+    ],
+    "pixels": 52871,
+    "closeup": false
+  },
+  {
+    "id": "wide-landscape",
+    "w": 571,
+    "h": 345,
+    "margin": [
+      204,
+      20,
+      198,
+      88
+    ],
+    "pixels": 41280,
+    "closeup": false
+  },
+  {
+    "id": "tablet",
+    "w": 577,
+    "h": 965,
+    "margin": [
+      26,
+      116,
+      61,
+      160
+    ],
+    "pixels": 347027,
+    "closeup": false
+  },
+  {
+    "id": "study",
+    "w": 1102,
+    "h": 811,
+    "margin": [
+      437,
+      40,
+      374,
+      156
+    ],
+    "pixels": 202431,
+    "closeup": false
+  },
+  {
+    "id": "fighter",
+    "w": 1102,
+    "h": 811,
+    "margin": [
+      125,
+      124,
+      151,
+      173
+    ],
+    "pixels": 412263,
+    "closeup": false
+  },
+  {
+    "id": "check-shoulder",
+    "w": 1102,
+    "h": 811,
+    "margin": [
+      187,
+      92,
+      228,
+      1
+    ],
+    "pixels": 891739,
+    "closeup": true
+  },
+  {
+    "id": "spot-shoulder",
+    "w": 1102,
+    "h": 811,
+    "margin": [
+      463,
+      124,
+      490,
+      173
+    ],
+    "pixels": 100369,
+    "closeup": false
+  },
+  {
+    "id": "macro-shoulder",
+    "w": 1102,
+    "h": 811,
+    "margin": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "pixels": 1853206,
+    "closeup": true
+  },
+  {
+    "id": "phone-lettering",
+    "w": 390,
+    "h": 790,
+    "margin": [
+      0,
+      281,
+      1,
+      233
+    ],
+    "pixels": 112618,
+    "closeup": true
+  },
+  {
+    "id": "phone-rifle",
+    "w": 390,
+    "h": 790,
+    "margin": [
+      46,
+      303,
+      46,
+      370
+    ],
+    "pixels": 22339,
+    "closeup": false
+  },
+  {
+    "id": "compact-shield",
+    "w": 320,
+    "h": 514,
+    "margin": [
+      114,
+      110,
+      115,
+      177
+    ],
+    "pixels": 34073,
+    "closeup": false
+  },
+  {
+    "id": "compact-window",
+    "w": 320,
+    "h": 514,
+    "margin": [
+      0,
+      94,
+      1,
+      1
+    ],
+    "pixels": 278905,
+    "closeup": true
+  }
+]

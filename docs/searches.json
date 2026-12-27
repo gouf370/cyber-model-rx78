@@ -1,0 +1,260 @@
+[
+  {
+    "id": "catalog",
+    "service": "manual.bandai-hobby.net",
+    "query": "2028924",
+    "role": "确认同一手册 557"
+  },
+  {
+    "id": "official",
+    "service": "bandai-hobby.net",
+    "query": "MG 1/100 RX-78-2 ガンダム Ver.2.0",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "ganpura",
+    "service": "ganpura-t.com",
+    "query": "MG ガンダム Ver.2.0",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "search-ja",
+    "service": "www.google.com",
+    "query": "MG 1/100 RX-78-2 ガンダム Ver.2.0 2028924 バンダイ 公式",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "search-en",
+    "service": "html.duckduckgo.com",
+    "query": "MG 1/100 RX-78-2 Gundam Ver.2.0 straight build side rear close-up size height measurement",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "search-photo",
+    "service": "www.bing.com",
+    "query": "MG 1/100 RX-78-2 ガンダム Ver.2.0 素組み レビュー 背面 可動",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "search-zh",
+    "service": "www.google.com",
+    "query": "MG 1/100 RX-78-2 高达 2.0 素组 正面 侧面 背面 特写",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "gbase",
+    "service": "gundamsblog.net",
+    "query": "MG ガンダム Ver.2.0",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "gunpla",
+    "service": "gunplapocchi.com",
+    "query": "MG ガンダム Ver.2.0",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "bsearch",
+    "service": "bandai-hobby.net",
+    "query": "ガンダム Ver.2.0",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "q0",
+    "service": "www.bing.com",
+    "query": "\"MG\" \"ガンダム Ver.2.0\" 全高 実測 サイズ",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "q1",
+    "service": "www.bing.com",
+    "query": "\"RX-78-2\" \"Ver.2.0\" site:bandai-hobby.net/item",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "q2",
+    "service": "www.bing.com",
+    "query": "MG ガンダム Ver.2.0 コアファイター 展開 コクピット 収納",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "q3",
+    "service": "www.bing.com",
+    "query": "MG ガンダム Ver.2.0 2028924 JAN ランナー",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "q4",
+    "service": "www.bing.com",
+    "query": "MG ガンダム Ver.2.0 素組み レビュー",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "q5",
+    "service": "www.bing.com",
+    "query": "\"MG Gundam 2.0\" height measured 18cm",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "yasearch",
+    "service": "search.yahoo.co.jp",
+    "query": "MG 1/100 ガンダム ver.2.0 全高 実測",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "ya0",
+    "service": "search.yahoo.co.jp",
+    "query": "\"MG\" \"RX-78-2\" \"Ver.2.0\" site:bandaispirits.co.jp",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "ya1",
+    "service": "search.yahoo.co.jp",
+    "query": "\"MG 1/100 RX-78-2ガンダム Ver2.0\" JAN 457310",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "ya2",
+    "service": "search.yahoo.co.jp",
+    "query": "ガンダム Ver2.0 MG コックピット ハッチ 可動 コアファイター",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "ya3",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ガンダム Ver2.0 0155520 2008年 JAN",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "ya4",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ガンダム Ver2.0 組み立て パーツ数 ランナー",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "ya5",
+    "service": "search.yahoo.co.jp",
+    "query": "\"MG\" \"ガンダム Ver.2.0\" 実測 何センチ 頭頂高 cm",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "ya6",
+    "service": "search.yahoo.co.jp",
+    "query": "ガンダム 18m 頭頂高 RX-78-2 site:gundam.info",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "ya7",
+    "service": "search.yahoo.co.jp",
+    "query": "MG ガンダム Ver.2.0 素組み 可動 ひざ 腕 シールド 裏側 開閉",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "bsss",
+    "service": "www.bandaispirits.co.jp",
+    "query": "RX-78-2",
+    "role": "检索尝试，不以摘要定型"
+  },
+  {
+    "id": "janold",
+    "service": "manual.bandai-hobby.net",
+    "query": "4543112555205",
+    "role": "确认同一手册 557"
+  },
+  {
+    "id": "jannew",
+    "service": "manual.bandai-hobby.net",
+    "query": "4573102615831",
+    "role": "确认同一手册 557"
+  },
+  {
+    "id": "yagen",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ver.2.0 \"18cm\" \"全高\"",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "yaactual",
+    "service": "search.yahoo.co.jp",
+    "query": "\"ガンダム Ver.2.0\" \"大きさ\" 18cm MG 高さ 測る",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "yg1",
+    "service": "search.yahoo.co.jp",
+    "query": "MG ガンダムver2.0 F13 肩アーマー コクピット B4 B6 組立",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "yg0",
+    "service": "search.yahoo.co.jp",
+    "query": "\"MG 1/100\" \"RX-78-2\" Ver.2.0 パーツ数 364 367",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "yg2",
+    "service": "search.yahoo.co.jp",
+    "query": "MG ガンダム Ver.2.0 D15 V字アンテナ A18 バルカン",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "yg3",
+    "service": "search.yahoo.co.jp",
+    "query": "MG ver2.0 Gundam RX-78-2 1/100 2008 shield reverse view hand grip beam rifle close up",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "target3",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ガンダム Ver.2.0 脚部 E12 足首 ピストン 足裏 つま先 可動",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "target1",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ガンダム Ver.2.0 胸部 B4 B6 コックピット 開閉 写真 ルーバー",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "target2",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ガンダム Ver.2.0 肩 F13 腕 可動 手首 ライフル 接続",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "target0",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ガンダム Ver.2.0 頭部 D17 フェイス ダクト 側面 バルカン",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "target4",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ガンダム Ver.2.0 腰 E13 スカート 可動 裏",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "target6",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ガンダム Ver.2.0 シールド D22 裏側 ガンダムハンマー ビームジャベリン",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "target5",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ガンダム Ver.2.0 コアファイター コアブロック 折りたたみ 主翼 変形",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "target7",
+    "service": "search.yahoo.co.jp",
+    "query": "MG RX-78-2 ガンダム Ver.2.0 ビームライフル スーパーナパーム ハイパーバズーカ 構造",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  },
+  {
+    "id": "target8",
+    "service": "search.yahoo.co.jp",
+    "query": "MG ガンダム Ver.2.0 シールド裏 ビームライフル 収納 向き ガンプラ",
+    "role": "定位原文与照片，过滤 RG、MG 3.0、其他版本及改件"
+  }
+]
