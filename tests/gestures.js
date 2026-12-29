@@ -1,11 +1,13 @@
-// Run the production standalone script and the production model canvas in a simulated DOM.
+// Run the production hosted or standalone script and the production model canvas in a simulated DOM.
 // This test has no layout engine. Screen sizes are explicitly supplied to its viewport.
 import assert from 'node:assert/strict';
+import {markPairs} from '../src/mark-panel.js';
 import {parseHTML} from 'linkedom';
 import {createCanvas,ImageData} from '@napi-rs/canvas';
 import fs from 'node:fs';
 import vm from 'node:vm';
-const standalone=fs.readFileSync('artifacts/viewer.html','utf8');
+const hosted=process.argv.includes('--hosted');
+const standalone=fs.readFileSync(hosted?'dist/index.html':'artifacts/viewer.html','utf8');
 const {window,document}=parseHTML(standalone);
 const lookup=s=>document.getElementById(s),btn=id=>document.querySelector('[data-action="'+id+'"]');
 lookup('modal').showModal=()=>lookup('modal').open=true;
@@ -34,12 +36,41 @@ const context={document,window,ImageData,
  setTimeout(fn){pending.push(fn);return pending.length},clearTimeout(id){pending[id-1]=null}
 };
 const paint=()=>{let turns=0;while(animations.length){animations.shift()(performance.now());assert(++turns<8)}};
-let js=document.querySelector('script').textContent;
-assert(js.length>1500000);
-assert(!document.querySelector('script[src]'));
-for(let el of document.querySelectorAll('img'))assert(el.getAttribute('src').startsWith('data:image/png;base64,'));
+function validImage(el){
+ const src=el.getAttribute('src');
+ if(hosted){
+   assert(/^(review|compare|assets)\/[-_a-z0-9]+\.png$/i.test(src),src);
+   assert(fs.existsSync('dist/'+src),src)
+ }else assert(src.startsWith('data:image/png;base64,'))
+}
+for(let el of document.querySelectorAll('img'))validImage(el);
+let js,blobs=0,decoded=0;
+const Decoder=globalThis.DecompressionStream;
+globalThis.DecompressionStream=class extends Decoder{
+ constructor(format){super(format);decoded++}
+};
+if(hosted){
+ assert.equal(document.querySelector('script[src]').getAttribute('src'),'viewer.js');
+ js=fs.readFileSync('dist/viewer.js','utf8');
+ globalThis.fetch=async (path,config)=>{
+   assert.match(path,/^mesh\/part-\d+\.bin\?v=[a-f0-9]{16}$/);
+   assert(!config.signal.aborted);blobs++;
+   return new Response(fs.readFileSync('dist/'+path.split('?')[0]))
+ }
+}else{
+ globalThis.fetch=async ()=>{blobs++;throw Error('No network in standalone edition')};
+ js=document.querySelector('script').textContent;
+ assert(js.length>1500000);
+ assert(!document.querySelector('script[src]'))
+}
 Object.assign(globalThis,context);
 vm.runInThisContext(js,{timeout:90000});
+{
+ const deadline=performance.now()+90000;
+ while(!animations.length&&!lookup('startup').hidden&&performance.now()<deadline)
+   await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(blobs,hosted?8:0);assert.equal(decoded,1);assert.equal(globalThis.__kitMesh,undefined);
+}
 paint();
 assert(lookup('startup').hidden,'boot did not finish in the simulated DOM');
 assert.equal(stage.dataset.engine,'software');
@@ -116,7 +147,20 @@ size(1102,811,1415,879);paint();
 btn('tab:flow').click();btn('visit:3').click();paint();save('study');
 btn('visit:7').click();paint();save('fighter');
 btn('visit:6').click();btn('demo:compare').click();
-for(let el of document.querySelectorAll('.paired img'))assert(el.getAttribute('src').startsWith('data:image/png;base64,'));
+for(let el of document.querySelectorAll('.paired img'))validImage(el);
+for(const [name,angles] of [['head',4],['body',4],['shin',8],['surface',4],['light',8],['leg',4],['foot',5],['chest',4]]){
+  btn('compare-part:'+name).click();
+  for(let i=0;i<angles;i++){
+    btn('compare-angle:'+i).click();
+    const imgs=document.querySelectorAll('.paired img');
+    assert.equal(imgs.length,2);for(const image of imgs)validImage(image);
+    assert.equal(href.searchParams.get('zone')||'head',name);
+    assert.equal(+(href.searchParams.get('shot')||0),i)
+  }
+}
+btn('comparison:1').click();
+for(const el of document.querySelectorAll('#wipe-box img'))validImage(el);
+assert(lookup('wipe-range'));btn('comparison:0').click();
 const click=id=>{let el=btn(id);assert(el,id+' missing');el.click();paint()};
 click('close-modal');click('home');click('tab:marks');
 assert.equal(href.searchParams.get('mark'),'left-arm-f13-h');
@@ -130,22 +174,30 @@ save('spot-shoulder');
 click('ink-toggle:macro');assert(spot.hidden);assert(!href.searchParams.has('context'));save('macro-shoulder',true);
 click('ink-step:next');assert.equal(href.searchParams.get('mark'),'left-arm-f13-i');
 click('modal:recheck');assert(lookup('modal').open);let choices=document.querySelectorAll('.pair-index button[data-action^="ink-pair:"]');
-assert.equal(choices.length,30);
+assert.equal(choices.length,markPairs.length);
 for(let i=0;i<choices.length;i++){
  click('ink-pair:'+i);let imgs=document.querySelectorAll('.pair-images img');assert.equal(imgs.length,2);
  assert(imgs[0].src!==imgs[1].src,'identical pair '+i);
- for(let img of imgs)assert(img.getAttribute('src').startsWith('data:image/png;base64,'));
+ for(let img of imgs)validImage(img);
 }
 click('close-modal');click('home');
 size(390,790,390,844);paint();click('tab:marks');click('mark:rifle-k20-f');save('phone-lettering',true);
 assert(lookup('workbench').classList.contains('closed'));
-let ink=artHash();click('ink-toggle:peel');assert.notEqual(ink,artHash());click('ink-toggle:peel');assert.equal(artHash(),ink);
+let ink=artHash();
+click('modal:prints');assert.equal(href.searchParams.get('print'),'F');
+assert.equal(document.querySelectorAll('.sheet-keys button').length,46);
+click('proof-zoom:4');assert.equal(href.searchParams.get('inkZoom'),'4');
+click('proof:J');assert.equal(document.querySelectorAll('.proof-sites button').length,0);
+click('proof:う');assert(document.querySelector('.proof-film'));
+click('proof-step:prev');assert.equal(href.searchParams.get('print'),'い');
+click('close-modal');assert.equal(ink,artHash());
+click('ink-toggle:peel');assert.notEqual(ink,artHash());click('ink-toggle:peel');assert.equal(artHash(),ink);
 pinch();assert.notEqual(ink,artHash());reset();assert.equal(ink,artHash());
 click('ink-toggle:context');assert(!spot.hidden);save('phone-rifle');
 const beforeDrag=artHash();drag();assert.notEqual(beforeDrag,artHash());reset();
 size(320,514,320,568);paint();
 const entries=[...document.querySelectorAll('.mark-row')].map(btn=>btn.dataset.action);
-assert.equal(entries.length,91);click('ink-toggle:context');
+assert.equal(entries.length,92);click('ink-toggle:context');
 for(const entry of entries){
  click(entry);assert(!spot.hidden,'occluded locator '+entry);
  assert.equal(href.searchParams.get('mark'),entry.slice(5));
@@ -155,6 +207,6 @@ for(const entry of entries){
 click('mark:shield-d22-ち');save('compact-shield');
 click('ink-toggle:macro');assert(spot.hidden);save('compact-window',true);
 click('home');assert(spot.hidden);
-console.log('Offline markings',entries.length,'locators,',choices.length,'comparisons, mouse and phone peel, macro and restore passed.');
+console.log(hosted?'Hosted markings':'Offline markings',entries.length,'locators,',choices.length,'comparisons, mouse and phone peel, macro and restore passed.');
 fs.writeFileSync('artifacts/viewports.json',JSON.stringify(results,null,2)+'\n');
-console.log('Offline bundle boot, wheel, mouse rotation, click, touch rotation, pinch, tap, reset and viewport renders passed.')
+console.log((hosted?'Hosted':'Offline')+' bundle boot, wheel, mouse rotation, click, touch rotation, pinch, tap, reset and viewport renders passed.')

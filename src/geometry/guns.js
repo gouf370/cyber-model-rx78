@@ -1,309 +1,131 @@
-import {pocket} from './pocket.js';
+import {bazooka} from './launcher.js';
+import {rifle,lug} from './rifle.js';
 import {stamp} from './marks.js';
-import {factory,sub,box,shell,loft,shape,side,flat,rings,rod,cyl,tube,disk,ball,strut,sides,motion,slide,polyhedron} from './tools.js';
+import {factory,sub,box,loft,shape,side,flat,cyl,tube,sides,at,D} from './tools.js';
+import {panel,span} from './panels.js';
 
-// pp.18–19. Right-hand grip is local (0,0,0). The barrel points along local +Z.
 export function guns(){rifle();napalm();bazooka()}
-function rifle(){
-  const P=factory('rifle');
-  let p=P('K18',[0,-8,-3],{inside:true,joint:'主握把侧槽接手掌凸榫，上缘与 K17 咬合'});
-  side(p,'gun',[[-15.42,6.91],[-14.94,10.44],[11.49,10.44],[12.84,9.86],[12.64,7.05],[2.81,6.26],[.7,-5.84],[-.09,-6.78],[-4.82,-6.78],[-4.04,-5.51],[-2.41,5.76],[-4.21,6.97]],0,4.28,.17,[[[-1.31,-.396],[.012,-.396],[.52,3.021],[-.79,3.021]]]);
-  box(p,'graphite',0,-6.52,-2.04,4.66,1.18,5.61,.21);
-  box(p,'slot',0,1.32,-.42,.76,3.54,1.47,.09,[8.23,0,0]);
-  p=P('K16',[0,-14,4],{inside:false,joint:'扳机护圈接入 K18 前缘'});
-  side(p,'graphite',[[1.71,1.99],[6.15,1.99],[7.32,2.84],[7.32,7.81],[6.58,7.81],[6.53,3.54],[5.67,2.81],[1.72,2.81]],0,2.73,.07);
-  side(p,'iron',[[3.96,6.68],[4.18,5.13],[3.53,3.52],[4.47,3.8],[5.08,5.11],[4.94,6.68]],0,1.89,.12);
-  box(p,'alloy',0,7.71,9.95,4.11,1.91,5.24,.24);
-  const handle=motion('grip',[0,9.36,17.86],'z',-84);
-  p=P('K14',[6,-11,2],{motion:[handle],inside:true,joint:'前握把内芯绕枪身纵轴转动'});
-  tube(p,'graphite',0,9.36,17.86,4.89,3.65,5.27,'z');
-  box(p,'iron',0,-.64,14.51,3.51,14.35,4.64,.34,[-6,0,0]);
-  p=P('K13',[-6,-18,6],{motion:[handle],inside:false,joint:'外壳与 K14 一起转动'});
-  side(p,'gun',[[10.69,7.28],[15.42,7.28],[16.69,-6.47],[18.21,-8],[18.16,-8.68],[11.42,-8.68]],0,4.55,.28);
-  for(let s of sides)for(let i=0;i<4;i++) {
-    box(p,'alloy',s*2.34,3.82-i*2.63,13.61+i*.13,.44,.55,4.94,.073);
-    box(p,'carbon',s*2.29,3.48-i*2.63,13.61+i*.13,.32,.21,4.97,.041);
-  }
-  p=P('K17',[0,7,0],{inside:true,joint:'枪身上部机械内构，透过 K20 侧窗可见'});
-  // Rounded tubular relief visible through K20. Keep the strip of daylight
-  // above the two cylinders and the three separate locking teeth below.
-  cyl(p,'iron',0,11.67,-4.32,2.49,32.27,'z');
-  for(let z of [-16.61,-13.48,6.36,12.43])cyl(p,'steel',0,11.67,z,2.67,.64,'z');
-  cyl(p,'graphite',0,12.56,-2.01,2.56,9.23,'z',2.41,32);
-  cyl(p,'gun',0,12.58,-9.65,2.58,5.39,'z',2.66,32);
-  cyl(p,'iron',0,12.58,-6.791,2.14,.47,'z');
-  for(let z of [-12.22,-10.64,-7.34,-6.43,-.32,1.41])tube(p,'alloy',0,12.56,z,2.627,2.29,.289,'z');
-  for(let s of sides){
-    for(let j=0;j<3;j++){
-      box(p,'iron',2.12*s,12.01+.7*j,1.14,.855,.529,2.18,.068);
-      box(p,'gun',2.33*s,11.74,-2.41-j*1.715,.79,1.86,.79,.134);
-    }
-    box(p,'iron',s*2.086,11.31,-9.54,1.07,1.59,3.68,.171);
-    box(p,'graphite',s*2.282,11.53,-9.31,.78,1.67,2.15,.083);
-    box(p,'iron',s*2.15,12.46,-.624,1.06,1.73,1.79,.113,[25,0,0]);
-    tube(p,'alloy',2.702*s,12.279,-.648,.467,.223,.15,'x',16);
-    cyl(p,'carbon',2.715*s,12.279,-.648,.24,.105,'x');
-  }
-  cyl(p,'graphite',0,10.94,14.93,3.24,11.44,'z');
-  cyl(p,'iron',0,10.79,23.32,1.62,6.94,'z');
-  p=P('K12',[8,3,-7],{inside:false,joint:'可翻出的枪身挂扣，用于后腰或盾牌背面收纳',motion:[motion('rackClip',[-2.76,7.43,-8.64],'y',-90)]});
-  box(p,'graphite',-2.76,7.43,-5.04,1.84,2.49,8.18,.39);
-  box(p,'steel',-2.76,7.41,-2.09,2.31,2.01,3.32,.23);
-  cyl(p,'iron',-2.76,7.43,-8.64,1.14,2.73,'y');
-  p=P('K4',[0,-9,16],{inside:false,joint:'枪管下方固定点，可连接 G13'});
-  box(p,'gun',0,7.22,18.37,8.44,5.31,5.12,.91);
-  cyl(p,'graphite',0,5.97,24.53,1.27,9.06,'z');
-  tube(p,'gun',0,5.97,25.28,1.31,1.065,7.28,'z');
-  tube(p,'graphite',0,5.97,29.25,1.31,.75,1.14,'z');
-  p=P('K20',[0,15,-3],{inside:false,joint:'从上方罩住枪机，两侧保留观察口'});
-  const outer=[[-20.67,6.13],[-20.67,14.38],[-14.61,17.55],[5.87,17.55],[5.92,11.93],[15.78,11.93],[15.78,8.19],[9.06,8.19],[9.05,5.97],[4.15,5.97],[2.75,8.46],[-11.47,8.46],[-12.58,6.13]];
-  const opening=[[-14.16,11.45],[-14.16,13.81],[-11.39,15.79],[2.23,15.79],[2.23,11.45]];
-  for(let s of sides){
-    // The three cooling apertures are cut into the receiver, not raised ribs.
-    const vents=Array.from({length:3},(_,i)=>{
-      const z=-19.14+i*1.34;
-      return [[z-.36,11.02],[z-.27,13.99],[z-.16,14.06],[z+.29,14.06],[z+.37,13.92],[z+.28,11.02],[z+.19,10.91],[z-.23,10.91]]
-    });
-    side(p,'gun',outer,s*3.31,1.27,.095,[opening,...vents]);
-    box(p,'rubber',s*2.73,12.44,-17.77,.36,3.89,4.1,.065);
-    for(let i=0;i<3;i++)box(p,'graphite',s*3.03,12.48,-19.14+i*1.34,.34,2.89,.38,.081);
-    // Facing the side where the muzzle is on the left is +X.
-    stamp(p,s>0?'F':'A',s>0?'枪口朝左的一面':'枪口朝右的一面',[s*3.945,9.91,-5.04],s>0?16.41:11.52,[0,90*s,0]);
-  }
-  side(p,'gun',[[-20.59,14.35],[-14.61,17.59],[5.87,17.59],[5.87,16.11],[-14.26,16.11],[-20.59,13.01]],0,6.36,.1);
-  box(p,'iron',0,9.62,-6.26,6.61,2.55,26.82,.33);
-  box(p,'graphite',0,7.59,-16.51,6.92,3.05,8.12,.19);
-  cyl(p,'gun',0,10.76,15.19,3.41,7.82,'z');
-  side(p,'gun',[[5.56,15.92],[14.84,11.91],[5.69,11.33]],0,6.21,.17);
-  p=P('K11',[0,0,-15],{inside:false,joint:'压入 K17 后端'});
-  cyl(p,'carbon',0,10.85,-21.36,3.23,3.58,'z');
-  tube(p,'gun',0,10.85,-24.11,3.54,2.86,6.31,'z');
-  cyl(p,'graphite',0,10.85,-26.69,2.81,.41,'z');
-  for(let i=0;i<10;i++){
-    const q=sub(p,[0,10.85,-24.14],[0,0,i*36]);
-    box(q,'alloy',0,3.43,0,.46,.26,5.31,.09);
-  }
-  p=P('K1',[0,0,20],{inside:false,joint:'阶梯枪管插进枪机前端，枪口开槽'});
-  const body=sub(p,[0,10.79,0],[90,0,0]);
-  // The short, small-diameter rear spigot passes through the G13 eye.
-  const barrel=loft(body,'gun',[[22.73,6.82,6.82],[23.19,7.08,7.08],[24.05,7.08,7.08],[32.25,6.53,6.53],[35.91,6.26,6.26],[36.05,5.97,5.97],[39.13,5.83,5.83],[39.59,4.29,4.29],[43.18,4.29,4.29],[43.34,4.93,4.93],[47.58,5.24,5.24],[47.82,5.58,5.58],[52.77,5.56,5.56]],{n:40,wall:.76});
-  for(let s of sides)for(let z of [25.93,30.02]){
-    const x=3.531-(z-24.05)*.033;
-    pocket(barrel,[s*x,z,0],[0,90*s,90],2.99,.531,.163,{radius:.238,wall:'carbon',floor:'graphite'});
-  }
-  for(let z of [40.03,41.42,42.58])tube(p,'alloy',0,10.79,z,2.38,1.66,.49,'z',32);
-  // Split the end into four curved sectors so each longitudinal slit is
-  // open to the bore. A small return softens each slot end.
-  const end=[[52.77,5.56,5.56],[52.924,5.56,5.56],[53.235,5.56,5.56],[54.11,5.56,5.56],[60.96,5.09,5.09],[61.57,4.96,4.96],[61.89,4.63,4.63]];
-  for(let i=0;i<4;i++){
-    const sector=shell(body,'gun',end,90*i+.009,90*i+89.991,.745,14,35);
-    const pos=sector.geometry.attributes.position;
-    for(let k=0;k<pos.count;k++){
-      let x=pos.getX(k),z=pos.getZ(k),y=pos.getY(k),a=Math.atan2(z,x),r=Math.hypot(x,z);
-      const range=Math.max(0,Math.min(1,(y-52.77)/.465)),flare=y>61.48?(y-61.48)*.188:0;
-      // Normalise the polar angle to this quadrant before applying the end relief.
-      const u=((a/(Math.PI/2)-i+4)+4)%4;
-      const v=a+(Math.sqrt(1-(1-range)**2)*.175+flare)*(1-2*u);
-      pos.setXYZ(k,Math.cos(v)*r,y,Math.sin(v)*r);
-    }
-    sector.geometry.computeVertexNormals()
-  }
-  const scope=motion('scope',[0,10.79,18.63],'z',89);
-  p=P('K15',[0,13,5],{inside:false,motion:[scope],joint:'瞄准镜框绕枪管旋转'});
-  tube(p,'gun',0,10.79,18.63,4.66,3.51,4.89,'z');
-  box(p,'graphite',0,15.83,18.63,3.34,4.02,3.46,.41);
-  tube(p,'gun',0,20.83,18.63,5.03,4.36,4.56,'z',34);
-  cyl(p,'graphite',0,20.83,16.74,4.54,1.86,'z',4.51,28);
-  tube(p,'steel',0,20.83,20.73,5.07,4.41,.56,'z',32);
-  cyl(p,'iron',0,20.83,15.18,1.88,1.61,'z');
-  p=P('A23',[0,14,13],{inside:false,motion:[scope],joint:'黄色瞄准镜片插在 K15 前面'});
-  cyl(p,'amber',0,20.83,19.02,4.44,3.49,'z',4.42,32);
-  cyl(p,'yellow',0,20.83,20.82,4.16,.34,'z',4,32);
-  tube(p,'amber',0,20.83,21.024,4.085,3.862,.16,'z',36);
-  // The moulded sight is a single yellow part. Use a thin recessed key
-  // around the hub, no painted reticle on an unlined build.
-  for(let i=0;i<3;i++){
-    const vane=sub(p,[0,20.83,21],[0,0,60+120*i]);
-    box(vane,'amber',0,2.39,.013,.213,2.96,.105,.044);
-    box(vane,'gold',0,2.39,.048,.11,2.96,.062,.028);
-  }
-  tube(p,'amber',0,20.83,21.08,1.237,1.105,.242,'z',32);
-  cyl(p,'gold',0,20.83,21.149,1.112,.29,'z',1.043,32);
-  ball(p,'yellow',0,20.83,21.25,1.054,1.054,.347,28);
-}
+// P.19 step 14. The jigsaw joint and the slotted top of the two shells
+// are visible in mg_gundamver2 100/128, Robot Watch pt35 and m111_24.
+// Cylinder offsets are in the K1 support frame, not weapon world space.
+export const caseAxis=-1.34,caseRadius=6.145;
+const cy=caseAxis,R=caseRadius,offset=2.39;
+const circle=(x,y,r,n,roll=0)=>Array.from({length:n},(_,j)=>{
+  const a=roll+j*Math.PI*2/n;
+  return [x+Math.cos(a)*r,y+Math.sin(a)*r]
+});
 function napalm(){
-  const P=factory('napalm'),cy=-2.97;
-  // P.19 step 14. Two moulded pairs, their tails, and the short bridges.
-  // The G15 sleeve covers the front third of the canister. Its four
-  // openings reveal the tips of the G12 inserts, not printed black dots.
-  for(let s of sides){
-    let p=P('G12',[s*8,0,11],{inside:true,joint:'两件双联件并排装入 G14，细端朝四孔盖'});
-    for(let j of sides){
-      const x=s*2.91,y=j*2.91+cy;
-      const q=sub(p,[x,y,0],[90,0,0]);
-      loft(q,'graphite',[[22.97,1.57,1.57],[26.68,1.57,1.57],[26.88,1.37,1.37],[28.61,1.41,1.41],[28.86,1.8,1.8],[36.09,2.99,2.99],[41.88,3.13,3.13],[43.97,3.11,3.11],[44.09,2.94,2.94],[45.14,2.94,2.94],[48.79,1.65,1.65],[50.47,.83,.83],[50.71,.48,.48]],{n:20});
-      for(let z of [28.77,41.71,44.04])tube(p,'carbon',x,y,z,z<30?.94:1.59,z<30?.66:1.45,.087,'z',20);
-      for(let n=0;n<4;n++){
-        let vane=sub(p,[x,y,24.87],[0,0,n*90]);
-        box(vane,'gun',1.03,0,0,.81,.255,3.73,.048);
-      }
+  const P=factory('napalm',at(...lug));
+  for(let s of sides)inserts(P,s);
+  carrier(P);
+  saddle(P);
+  cover(P);
+}
+function inserts(P,s){
+  const p=P('G12',[s*8.42,0,10.42],{inside:true,joint:'两件双联件并排装入 G14，细端朝四孔盖。先退出筒身再向两侧分开'});
+  const x=s*offset;
+  for(let j of sides){
+    const y=j*offset+cy;
+    const q=sub(p,[x,y,0],[90,0,0]);
+    loft(q,'graphite',[[22.79,1.49,1.49],[27.82,1.49,1.49],[28.03,1.74,1.74],
+      [29.53,1.77,1.77],[29.66,1.63,1.63],[29.76,1.84,1.84],[35.12,2.58,2.58],
+      [40.7,3.076,3.076],[42.18,3.116,3.116],[42.3,2.93,2.93],[42.44,3.11,3.11],
+      [44.67,3.06,3.06],[44.79,2.91,2.91],[44.93,3.045,3.045],[47.23,2.714,2.714],
+      [49.93,1.928,1.928],[51.68,1.245,1.245],[52.19,.907,.907],[52.33,.682,.682]],{n:28});
+    for(let n=0;n<6;n++){
+      const vane=sub(p,[x,y,0],[0,0,n*60]);
+      side(vane,'gun',[[22.811,.48],[22.811,1.123],[22.963,1.247],[27.318,1.247],[27.81,.754],[27.81,.48]],0,.334,.046)
     }
-    box(p,'gun',s*2.91,cy,39.51,1.04,4.78,4.02,.11);
   }
-  let p=P('G14',[0,0,-16],{inside:false,joint:'后筒十字限位与 G12 配合，前端台阶对准 G15'});
-  tube(p,'gun',0,cy,31.86,7.37,6.63,21.00,'z',48);
-  cyl(p,'gun',0,cy,21.88,7.37,1.1,'z',7.37,48);
-  tube(p,'graphite',0,cy,32.14,1.48,.885,20.03,'z',10);
-  for(let n=0;n<4;n++){
-    let fin=sub(p,[0,cy,0],[0,0,n*90]);
-    box(fin,'graphite',0,5.42,32.24,.48,2.71,20.38,.047);
-    box(fin,'graphite',0,2.71,25.1,.4,3.28,5.61,.04);
-    box(fin,'carbon',0,6.55,42.36,2.29,.34,1.26,.047);
+  box(p,'gun',x,cy,40.018,.832,3.672,4.26,.072);
+}
+// Complementary openings across the seam. Both mating ledges, their
+// inside walls, and the top edge of the step are real faces.
+function casing(p,front){
+  const stations=front?[[42.706,R],[43.587,R],[45.44,R],[45.606,R],[51.817,R],[52.246,R]]
+    :[[21.363,R-.227],[21.555,R],[22.256,R],[32.225,R],[42.608,R],[43.489,R]];
+  const cuts=[60,33,17,-17,-33,-57,-78,-102,-123,-147,-163,-197,-213,-240];
+  const azimuth=[60];
+  const tabs=[];
+  for(let i=1;i<cuts.length;i++){
+    const tab=(i%2)===0;
+    const trim=front?-.34:.34;
+    const end=cuts[i]+(i===cuts.length-1?0:(tab?-trim:trim));
+    const start=azimuth.at(-1),steps=Math.ceil((start-end)/4.5);
+    for(let k=1;k<=steps;k++){
+      azimuth.push(start+(end-start)*k/steps);
+      tabs.push(tab);
+    }
   }
-  for(let y of sides)for(let x of sides){
-    cyl(p,'carbon',x*2.91,y*2.91+cy,21.29,2.21,.25,'z');
-    for(let i=-1;i<=1;i++)box(p,'graphite',x*2.91,y*2.91+cy+i,21.17,3.42,.58,.44,.08);
-  }
-  stamp(p,'E','四孔筒口朝左的一面',[7.37,cy,32.36],10.96,[0,90,0]);
-  p=P('G13',[0,10,0],{inside:false,joint:'吊架套住枪管后端，底板嵌入 G14 顶部'});
-  flat(p,'graphite',[[-2.84,21.27],[2.84,21.27],[2.84,43.27],[2.63,44.03],[-2.61,44.03],[-2.84,43.27]],4.45,.86,.086,[[[-1.53,21.82],[1.53,21.82],[1.53,30.5],[-1.53,30.5]]]);
-  for(let s of sides){
-    side(p,'gun',[[21.32,4.13],[43.41,4.13],[43.82,5.83],[40.41,5.83],[40.41,6.63],[33.34,6.63],[32.99,5.94],[21.32,5.94]],2.49*s,.94,.081);
-    side(p,'gun',[[39.28,5.47],[42.57,5.47],[42.57,8.54],[42.22,8.91],[40.81,8.91],[40.37,8.16]],s*2.41,.92,.095);
-  }
-  for(let n=0;n<4;n++)box(p,'iron',0,5.16,31.51+n*2.23,4.19,.64,.53,.075);
-  // Seen end-on, the rear eye is transverse and encircles the locating pin.
-  const bow=[[-2.85,5.11],[-2.85,10.88],[-2.64,11.91],[-2.03,12.87],[-1.04,13.43],[0,13.58],[1.04,13.43],[2.03,12.87],[2.64,11.91],[2.85,10.88],[2.85,5.11],[1.94,5.11],[1.94,10.79],[1.65,11.73],[.83,12.44],[0,12.63],[-.83,12.44],[-1.65,11.73],[-1.94,10.79],[-1.94,5.11]];
-  shape(p,'gun',bow,21.93,1.08,.083);
-  p=P('G15',[0,0,19],{inside:false,joint:'四孔前盖从前方套入。内侧四片加强筋与后筒相接'});
-  const circle=(x,y,r,n)=>Array.from({length:n},(_,j)=>[x+Math.cos(j*Math.PI*2/n)*r,y+Math.sin(j*Math.PI*2/n)*r]);
-  let holes=[circle(0,cy,.789,16)];
-  for(let x of sides)for(let y of sides)holes.push(circle(x*2.91,cy+y*2.91,2.13,24));
-  shape(p,'gun',circle(0,cy,7.285,48),51.41,1.48,.086,holes);
-  tube(p,'gun',0,cy,46.615,7.37,6.63,8.33,'z',48);
-  tube(p,'graphite',0,cy,46.55,1.18,.697,8.39,'z',24);
-  tube(p,'graphite',0,cy,42.412,7.28,6.74,.126,'z',48);
-  // Squared steps on the circumferential joint, one tooth on each quadrant.
-  for(let n=0;n<4;n++){
-    let fin=sub(p,[0,cy,0],[0,0,n*90]);
-    box(fin,'gun',0,4.21,46.57,.51,5.21,8.49,.06);
-    const rib=sub(p,[0,cy,0],[0,0,n*90+22.5]);
-    box(rib,'gun',0,7.204,42.42,2.13,.316,1.2,.07);
-    for(let s of sides)box(rib,'graphite',s*1.074,7.235,42.08,.085,.13,.649,.024);
-    box(rib,'graphite',0,7.29,41.81,2.18,.177,.073,.017);
+  const profile=(z,r,angle)=>[r*Math.cos(D*angle),cy+r*Math.sin(D*angle),z];
+  const rows=k=>stations.map(([z,r])=>azimuth.map(a=>profile(z,r-k,a)));
+  panel(p,'gun',rows(0),{back:rows(.764),inner:'iron',hole:(i,j)=>front?i===0&&!tabs[j]:i===4&&tabs[j]});
+  if(front){
+    // The short flat land clears the front lip of the mounting bracket.
+    const close=k=>stations.slice(1).map(([z,r])=>span(16).map(t=>{
+      const [x,y]=profile(z,r-k,120-60*t);
+      return [x,z<45.5?cy+(r-k)*Math.sin(60*D):y,z]
+    }));
+    panel(p,'gun',close(0),{back:close(.764),inner:'iron'})
   }
 }
-
-function bazooka(){
-  const P=factory('bazooka');
-  let p=P('D1',[0,0,-12],{joint:'后筒插进 K19，底部预留肩托卡位'});
-  tube(p,'white',0,10.54,-23.01,4.6,3.72,54.44,'z',32);
-  tube(p,'off',0,10.54,-48.67,4.71,3.61,2.9,'z');
-  box(p,'white',0,6.27,-27.24,6.4,1.77,17.12,.32);
-  side(p,'white',[[-27.26,6.69],[-22.41,2.61],[-17.15,7.83]],0,6,.23);
-  for(let s of sides){
-    if(s<0)box(p,'off',s*4.54,10.62,-11.76,1.23,4.12,7.14,.41);
-    stamp(p,s>0?'G':'B',s>0?'筒口朝左的一面':'筒口朝右的一面',[s*4.6,10.55,-23.68],s>0?15.57:10.97,[0,90*s,0]);
-  }
-  p=P('K5',[-7,5,-4],{inside:false,joint:'嵌在后筒侧面的挂扣座'});
-  box(p,'gun',-4.81,10.54,-11.78,1.47,3.91,8.12,.54);
-  box(p,'carbon',-5.38,10.54,-11.78,.73,2.62,6.15,.16);
-  p=P('K9',[-13,5,-6],{inside:false,joint:'绕 K5 横销翻出，接后腰方孔',motion:[motion('bazClip',[-5.62,10.54,-13.03],'y',-90)]});
-  cyl(p,'steel',-5.62,10.54,-13.03,.75,3.22);
-  box(p,'graphite',-5.87,10.54,-10.94,1.55,2.69,5.28,.21);
-  box(p,'iron',-6.21,10.54,-8.48,1.91,2.37,2.69,.13);
-  p=P('K19',[0,6,9],{inside:false,joint:'连接白色前筒与后筒，底部固定握把'});
-  tube(p,'gun',0,10.54,2.36,5.57,4.58,14.27,'z',32);
-  tube(p,'alloy',0,10.54,9.27,5.68,4.62,.71,'z',32);
-  box(p,'graphite',0,5.74,2.19,6.27,3.94,12.77,.34);
-  cyl(p,'steel',0,4.71,6.73,1.47,7.31,'x');
-  stamp(p,'C','前后筒连接箍',[5.57,10.54,2.36],3.82,[0,90,0]);
-  for(let v of sides)for(let z of [1.02,5.37]){
-    box(p,'carbon',v*4.16,7.36,z,1.47,2.37,1.55,.1,[0,0,21*v]);
-    box(p,'alloy',v*4.22,7.44,z,1.46,2.01,1.03,.091,[0,0,21*v]);
-  }
-  const handle=motion('bazGrip',[0,5.57,1.08],'x',-18);
-  for(let s of sides){
-    p=P(s>0?'K3':'K2',[s*9,-9,2],{motion:[handle],inside:false,joint:'左右两侧合成一个主握把'});
-    side(p,'gun',[[-5.76,5.86],[-4.36,7.16],[10.87,7.16],[10.87,4.6],[2.61,4.6],[.47,-6.42],[8.52,-6.53],[14.16,-10.05],[13.16,-11.91],[7.34,-8.15],[-4.26,-8.15],[-2.16,4.66],[-5.81,4.66]],s*1.12,2.16,.16);
-    side(p,'graphite',[[5.11,4.62],[5.47,2.45],[4.41,1.47],[5.27,1.52],[6.34,2.41],[6.01,4.62]],s*.78,1.46,.071);
-    box(p,'carbon',s*2.23,-.42,-.67,.24,3.06,1.11,.043,[-9,0,0]);
-  }
-  p=P('D2',[0,0,25],{joint:'前筒套在 K19 前端，喇叭口朝外'});
-  loft(sub(p,[0,10.54,0],[90,0,0]),'white',[[9.19,9.43,9.43],[12.01,9.42,9.42],[42.14,9.31,9.31],[51.08,10.13,10.13],[54.45,10.74,10.74],[54.99,10.45,10.45]],{n:36,wall:.97});
-  tube(p,'ceramic',0,10.54,20.41,3.69,3.26,21.45,'z');
-  p=P('K7',[0,0,-31],{inside:false,joint:'后喷管套在 K6 上，开口朝后'});
-  loft(sub(p,[0,10.54,0],[90,0,0]),'gun',[[-63.42,11.11,11.11],[-62.98,11.54,11.54],[-58.61,11.31,11.31],[-56.16,10.28,10.28],[-54.67,8.57,8.57],[-50.77,8.35,8.35]],{n:32,wall:1.46});
-  for(let i=0;i<14;i++){
-    const a=sub(p,[0,10.54,-60.19],[0,0,360*i/14]);
-    box(a,'alloy',0,5.62,0,1.07,.54,5.21,.16);
-  }
-  p=P('K6',[0,-4,-22],{inside:false,joint:'卡在后喷管里面'});
-  tube(p,'iron',0,10.54,-56.31,3.71,2.97,6.43,'z');
-  for(let i=0;i<6;i++){
-    const a=sub(p,[0,10.54,-60.1],[0,0,60*i]);box(a,'graphite',0,2.01,0,.65,4.19,4.29,.12);
-  }
-  p=P('K21',[-6,-10,-8],{inside:true,joint:'从后侧推入 K8 弹仓'});
-  for(let i=0;i<5;i++){
-    const z=-49.85-i*1.1,y=5.61-i*4.22;
-    cyl(p,'graphite',0,y,z+4.81,2.32,11.28,'z');
-    tube(p,'carbon',0,y,z-.52,2.21,1.76,2.71,'z');
-    cyl(p,'alloy',0,y,z-1.57,1.56,.47,'z');
-  }
-  box(p,'iron',0,-2.35,-47.11,4.01,18.05,3.74,.51,[-14,0,0]);
-  p=P('K8',[0,-17,-3],{inside:false,joint:'卡住 K21，并挂接在 D1 后段'});
-  for(let s of sides){
-    const channels=Array.from({length:5},(_,i)=>{
-      const z=-43.38-i*1.01,y=6.32-i*4.01;
-      return [[-4.82,-.72],[4.82,-.72],[5.19,-.38],[5.23,.33],[4.84,.73],[-4.84,.73],[-5.23,.33],[-5.21,-.37]].map(([u,v])=>[z+u,y+v]);
-    });
-    const clip=[[-51.31,12.17],[-35.68,12.17],[-33.82,9.35],[-39.43,-12.59],[-41.68,-14.21],[-54.03,-14.21],[-55.76,-12.45]];
-    side(p,'gun',clip,s*4.21,2.12,.237,channels);
-    tube(p,'steel',s*5.36,10.144,-36.894,.591,.344,.369,'x',20);
-    cyl(p,'iron',s*5.457,10.144,-36.894,.341,.093,'x');
-    const inset=clip.map(([z,y])=>[-45.1+(z+45.1)*.899,-1.2+(y+1.2)*.917]);
-    // The top edge of this recessed panel is below the attachment boss.
-    inset[0][1]=9.04;inset[1][1]=9.04;inset[2][1]=7.98;
-    side(p,'graphite',inset,s*5.32,.33,.089,channels);
-    for(let i=0;i<5;i++)box(p,'iron',s*3.32,6.32-i*4.01,-43.38-i*1.01,.67,2.21,11.09,.16);
-    if(s>0)stamp(p,'D','弹仓左侧下缘',[5.49,-11.82,-47.87],8.33,[0,90,0]);
-  }
-  box(p,'gun',0,-13.5,-47.47,8.46,1.63,13.51,.26);
-  for(let y of [-11.83,-7.61,-3.39,.83,5.05]){
-    let z=-54.71+(y+11.83)*.191;
-    box(p,'graphite',0,y,z,7.41,.64,1.29,.096);
-  }
-  strut(p,'graphite',[0,8.82,-35.13],[0,-12.71,-40.74],8.16,2.51,.3);
-  tube(p,'gun',0,10.54,-43.19,5.55,4.65,16.04,'z');
-  p=P('K22',[0,-11,3],{inside:false,joint:'下沿肩托从后筒下方卡入'});
-  side(p,'gun',[[-35.88,6.55],[-32.24,2.16],[-24.43,2.16],[-20.84,-.47],[-20.08,.33],[-23.93,3.31],[-31.48,3.31],[-34.78,7.92]],0,7.32,.158);
+function carrier(P){
+  const p=P('G14',[0,0,-17.41],{inside:false,joint:'十字筋与中间的八角套筒夹住 G12。顶面是纵槽，端部齿口与 G15 互补'});
+  casing(p,false);
+  const outline=circle(0,cy,R-.102,72).map(([x,y])=>[x,Math.min(4.064,y)]);
+  shape(p,'gun',outline,21.826,.916,.066);
+  // An open-ended trough at the rear and a narrow through-slot at the
+  // front, with a transverse bridge between them. See RW's loose G14.
   for(const s of sides){
-    for(const z of [-31.74,-28.66,-25.58]){
-      strut(p,'graphite',[3.12*s,2.93,z],[3.12*s,5.68,z+.58],.47,.68,.046);
-    }
-    box(p,'gun',3.09*s,5.53,-28.56,.48,.57,8.79,.047);
-    side(p,'gun',[[-23.94,3.02],[-22.03,3.05],[-20.11,.38],[-20.47,-.59]],s*3.18,.34,.071);
+    const wall=k=>[[21.525,1.39],[32.434,1.39],[32.851,.598],[43.459,.598]].map(([z,start])=>[
+      [start*s,cy+4.285-k,z],[(start+.16)*s,cy+4.285-k,z],
+      [(start+.41)*s,cy+5.21-k,z],[s*(R-k)*.5,cy+(R-k)*Math.sin(60*D),z]
+    ]);
+    panel(p,'gun',wall(0),{back:wall(.764),inner:'iron',flip:s<0});
   }
-  p=P('K10',[0,14,-5],{inside:false,joint:'后筒上侧瞄具对准长轴'});
-  box(p,'graphite',0,16.43,-36.01,4.82,3.02,25.48,.49);
-  side(p,'gun',[[-46.87,17.2],[-46.87,19.43],[-45.76,19.95],[-37.26,19.95],[-35.22,18.75],[-35.22,17.2]],0,6.16,.251);
+  box(p,'graphite',0,2.647,27.138,3.535,.601,11.459,.033);
+  box(p,'gun',0,3.312,32.586,3.43,1.464,.801,.083);
+  shape(p,'gun',circle(0,cy,1.712,8,Math.PI/8),32.6,20.889,.052,[circle(0,cy,.92,28)]);
+  for(let n=0;n<4;n++){
+    const fin=sub(p,[0,cy,0],[0,0,n*90]);
+    const hi=n===0?3.996:5.62;
+    side(fin,'graphite',[[22.16,1.4],[28.167,1.4],[31.03,3.008],[42.388,3.008],[42.388,hi],[22.16,hi]],0,.598,.041)
+  }
+  stamp(p,'E','四孔筒口朝左的一面',[R,cy,31.846],[0,90,0],{wrapY:R,base:['gun']});
+}
+function saddle(P){
+  const p=P('G13',[0,10.24,0],{inside:false,joint:'后端闭环套在 K17 的细轴上，前叉卡在 K1 的细颈，底板嵌入 G14 纵槽'});
+  flat(p,'graphite',[[-2.823,21.27],[-1.615,21.27],[-1.615,30.5],[1.615,30.5],[1.615,21.27],
+    [2.823,21.27],[2.823,43.899],[2.312,44.715],[-2.312,44.715],[-2.823,43.899]],
+    4.526,.783,.072,[[[-.935,36.483],[.935,36.483],[.935,42.788],[-.935,42.788]]]);
+  box(p,'iron',0,3.748,34.59,.925,1.23,2.85,.083);
   for(let s of sides){
-    box(p,'carbon',s*1.32,19.96,-39.83,.58,.141,4.79,.059);
-    tube(p,'gun',s*3.58,17.15,-46.06,1.212,.798,1.66,'x',24);
-    box(p,'gun',s*3.51,17.08,-44.06,1.26,2.04,4.13,.129);
+    side(p,'gun',[[21.32,4.315],[43.41,4.315],[43.82,5.57],[40.41,5.57],[40.41,6.63],[33.34,6.63],
+      [32.99,5.94],[21.32,5.94]],2.49*s,.94,.081);
+    side(p,'gun',[[39.58,5.47],[42.98,5.47],[42.98,9.24],[42.64,9.61],[40.07,9.61],[39.58,9.3]],
+       s*2.477,.838,.095);
+    // The very short returns are below the narrow part of K1.
+    shape(p,'gun',[[1.784,8.871],[2.172,8.752],[2.581,8.965],[2.43,9.606],[2.154,9.606],[1.782,9.084]]
+      .map(([x,y])=>[x*s,y]),41.251,2.795,.046);
   }
-  box(p,'graphite',0,20.006,-44.07,6.08,.31,1.053,.091);
-  box(p,'iron',0,17.89,-29.43,3.32,1.72,11.55,.33);
-  box(p,'graphite',0,16.91,-23.46,3.68,2.81,4.03,.27);
-  cyl(p,'carbon',0,16.89,-21.44,.96,.43,'z');
-  p=P('D4',[0,17,-16],{motion:[motion('sight',[0,17.15,-46.06],'x',-31)],joint:'上翻支架与瞄具后端相接'});
-  for(let s of sides){
-    const a=[s*4.748,17.15,-46.06],b=[s*4.748,17.15,-48.62],
-      c=[s*4.748,20.73,-52.91],d=[s*4.07,21.012,-53.25];
-    rod(p,'white',a,b,.72,.72,20);rod(p,'white',b,c,.72,.72,20);rod(p,'white',c,d,.72,.72,20);
-    for(let at of [a,b,c,d])ball(p,'white',...at,.72,.72,.72,20);
-    tube(p,'ceramic',s*3.01,21.012,-53.25,.756,.646,.217,'x',20);
+  for(let n=0;n<4;n++){
+    const z=30.911+n*1.723;
+    shape(p,'gun',[[-2.374,4.81],[2.374,4.81],[2.374,5.994],[1.851,5.639],[.772,5.363],[0,5.326],[-.772,5.363],[-1.851,5.639],[-2.374,5.994]],z,.44,.048);
   }
-  cyl(p,'white',0,17.15,-46.06,.723,9.53,'x',.723,20);
-  cyl(p,'white',0,21.012,-53.25,.723,8.141,'x',.723,20);
+  shape(p,'gun',[[-2.827,4.335],[2.827,4.335],[2.714,5.447],[1.233,5.674],[0,5.746],[-1.233,5.674],[-2.714,5.447]],44.327,1.389,.114);
+  const arch=(r,rev=false)=>span(20).map(t=>[(rev?-1:1)*r*Math.cos(Math.PI*t),10.79+r*Math.sin(Math.PI*t)]);
+  shape(p,'gun',[[2.85,5.11],...arch(2.85),[-2.85,5.11],[-1.94,5.11],...arch(1.94,true),[1.94,5.11]],21.93,1.08,.083);
+}
+function cover(P){
+  const p=P('G15',[0,0,21.726],{inside:false,joint:'四孔前盖最后套入。按 P.19 背视图旋转到位，内侧定位柱插进 G14 中心孔'});
+  casing(p,true);
+  const holes=[circle(0,cy,.638,28)];
+  for(let x of sides)for(let y of sides)holes.push(circle(x*offset,cy+y*offset,1.699,36));
+  shape(p,'gun',circle(0,cy,R-.07,80),53.012,1.923,.155,holes);
+  cyl(p,'gun',0,cy,46.687,.79,10.892,'z',.81,28);
+  tube(p,'graphite',0,cy,48.531,1.019,.708,7.403,'z',28);
+  for(let n=0;n<4;n++){
+    const fin=sub(p,[0,cy,0],[0,0,n*90]);
+    box(fin,'gun',0,n?2.976:2.605,48.05,.587,n?5.053:4.277,8.363,.038);
+  }
 }

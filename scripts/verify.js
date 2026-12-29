@@ -1,6 +1,7 @@
 import {cuts} from '../src/geometry/pocket.js';
-import {placements} from '../src/geometry/marks.js';
-import {markPairs} from '../src/mark-panel.js';
+import {placements,oldPrintKey} from '../src/geometry/marks.js';
+import {markPairs,pairForMark,overviewFor} from '../src/mark-panel.js';
+import {PNG} from 'pngjs';
 import assert from 'node:assert/strict';
 import {existsSync,readFileSync,writeFileSync,mkdirSync,readdirSync} from 'node:fs';
 import {Vector3,Matrix4} from 'three';
@@ -8,7 +9,7 @@ import {build} from '../src/kit.js';
 import {groups,parts,byKey,groupMap,match,manual} from '../src/inventory.js';
 import {evidenceFor} from '../src/evidence.js';
 import {ledger,comparisons,flow} from '../src/flow.js';
-import {plans,stepFor,steps,weapons,shields} from '../src/steps.js';
+import {plans,motionMin,stepFor,steps,weapons,shields} from '../src/steps.js';
 import {apply,defaults,shown,actions,decalLayers} from '../src/rig.js';
 import {parseQuery,serialize,visitFlow,visitStep,empty,normalizeEquipment} from '../src/state.js';
 import {fit,visibleBounds} from '../src/view.js';
@@ -26,13 +27,63 @@ assert.equal(steps.length,19);assert.equal(flow.length,9);
 report.recesses=cuts.length;
 assert(cuts.length>=49&&cuts.every(c=>Math.abs(c.coverage-1)<.001),'Moulded cuts must be fully supported on a single outer wall');
 report.markings={sites:placements.length,designs:new Set(placements.map(m=>m.id)).size,owners:parts.filter(p=>p.markings.length).length};
-assert.deepEqual(report.markings,{sites:91,designs:45,owners:58});
-assert.deepEqual(readFileSync('docs/markings/camera.json'),readFileSync('docs/revision1/markings/camera.json'),'Mismatched comparison cameras');
+assert.deepEqual(report.markings,{sites:92,designs:45,owners:59});
+assert.equal(placements.filter(m=>!m.example).length,91);
+assert.equal(placements.at(-1).key,'shield-a17-a');
+// A camera stores the location as well as the projection. Preserve the
+// prior assignment on both F2 pieces so each side really compares the
+// two different print IDs. Everything else must stay in registration.
+const comparisonView=JSON.parse(readFileSync('docs/markings/camera.json','utf8'));
+const priorView=JSON.parse(readFileSync('docs/revision2/markings/camera.json','utf8'));
+for(const row of comparisonView){
+  const slot=row[9];
+  if(slot&&oldPrintKey.has(slot.key))slot.key=oldPrintKey.get(slot.key);
+}
+assert.deepEqual(comparisonView,priorView,'Mismatched comparison cameras');
 report.comparisons=markPairs.length;
+assert.equal(markPairs.length,144);
 assert.equal(new Set(markPairs.map(row=>row[0])).size,markPairs.length);
-for(const [file,,key] of markPairs){
- assert(placements.some(m=>m.key===key),key+' missing');
- for(const dir of ['docs/markings/','docs/revision1/markings/'])assert(existsSync(dir+file+'.png'),file);
+report.pairs=[];
+for(const dir of ['docs/revision2/markings/','docs/markings/']){
+ const load=name=>JSON.parse(readFileSync(dir+name+'.json','utf8'));
+ const cameras=new Map(load('camera').map(row=>[row[0],row]));
+ const spots=load('spots'),margins=load('margins');
+ const old=dir.includes('revision2'),len=old?91:92;
+ assert.equal(Object.keys(spots).length,len);
+ assert.equal(margins.length,placements.length);
+ const dimensions=file=>{
+   const row=cameras.get(file);assert(row,file+' camera');
+   const [,,,,,,w=684,h=414]=row;
+   return [w,h]
+ };
+ let minMargin=Infinity,minArea=Infinity,minBorder=Infinity;
+ for(const [file,,key] of markPairs){
+   assert(placements.some(m=>m.key===key),key+' missing');
+   const bytes=readFileSync(dir+file+'.png');
+   assert.deepEqual([bytes.readUInt32BE(16),bytes.readUInt32BE(20)],dimensions(file),file+' crop');
+   if(strict)PNG.sync.read(bytes,{checkCRC:true});
+ }
+ for(const [i,m] of placements.entries()){
+   const n=i+1,scene=markPairs[overviewFor(n)][0],file=markPairs[pairForMark(m.key)][0];
+   const key=old?(oldPrintKey.get(m.key)||m.key):m.key;
+   const line=dir+file+' '+key;
+   assert.equal(file,'print-'+String(n).padStart(2,'0'));
+   assert.deepEqual(cameras.get(file)[9],{ord:n,part:m.part,key},line);
+   const {ord,placement,n:vertices,margin}=margins[i];
+   assert.equal(ord,n);assert.equal(placement,key);
+   if(old&&m.example){
+     assert.equal(spots[n],undefined);assert.equal(vertices,0);assert.equal(margin,null);
+     continue
+   }
+   const [w,h,l,t,r,b,count]=spots[n];
+   assert.deepEqual([w,h],dimensions(scene),scene);
+   const border=Math.min(l,t,w-r,h-b);
+   assert(count>=10&&r>l&&b>t&&count<=(r-l)*(b-t)&&border>=3,line+' context');
+   assert(vertices>=3&&margin>=9,line+' macro');
+   minMargin=Math.min(margin,minMargin);
+   minArea=Math.min(minArea,count);minBorder=Math.min(minBorder,border);
+ }
+ report.pairs.push({fileCount:markPairs.length,located:len,minMargin,minArea,minBorder})
 }
 const mapping={A:[26,'14 15 16','24 25'],B:[8],C:[9,'','8'],D:[24,'3'],
  E:[20,'1 2 3 5 6 8 9 10 11 12 13 20','','4 7'],F:[13,'1 2 3 4 9 10 11 12 13'],
@@ -58,7 +109,7 @@ for(let [k,n] of ledger)assert.equal(checkRunners[k],n,k);
 assert.equal(Object.keys(checkRunners).length-1,info.runnerCount);
 assert.equal(Object.values(checkRunners).reduce((a,b)=>a+b),367);
 report.ledger=checkRunners;
-let moves=new Set(),layers=[0,0,0,0],orphans=[];
+let moves=new Set(),layers=[0,0,0,0,0],orphans=[];
 const finite=a=>a.every(Number.isFinite);
 for(const g of groups){
  assert(g.parts.length&&evidenceFor(g.key));assert(existsSync('static/assets/'+g.key+'.png'));
@@ -75,11 +126,11 @@ for(const g of groups){
      assert(!m.geometry.index&&a.position.count>0&&a.position.count%3===0);
      assert.equal(a.position.count,a.normal.count);
      assert(finite(a.position.array)&&finite(a.normal.array),p.key+' invalid vertex');
-     assert([0,1,2,3].includes(layer));layers[layer]++;if(!layer)base++
+     assert([0,1,2,3,4].includes(layer));layers[layer]++;if(!layer)base++
    }
    assert(base>0,p.key+' missing base');
    for(let q of p.motion){
-     assert(plans[q.key],q.key);assert(q.from<q.to&&q.from>=0&&q.to<=100);
+     assert(plans[q.key],q.key);assert(q.from<q.to&&q.from>=motionMin(q.key)&&q.to<=100);
      assert(finite(q.pivot)&&finite(q.shift)&&Number.isFinite(q.angle));
      assert(Math.abs(axis(q.axis).length()-1)<1e-9);moves.add(q)
    }
@@ -87,15 +138,53 @@ for(const g of groups){
 }
 report.surfaceLayerMeshes=layers;
 assert(layers.every(n=>n>0));
-for(const item of comparisons)for(const stage of ['first','final'])for(const filename of item.paths)
- assert(existsSync('docs/'+item.key+'-'+stage+'/'+filename+'.png'));
+const cameras=JSON.parse(readFileSync('docs/viewpoints.json','utf8'));
+const registered=JSON.parse(readFileSync('docs/shin-cameras.json','utf8'));
+const surfaces=JSON.parse(readFileSync('docs/finish-cameras.json','utf8'));
+report.modelViews={};
+for(const item of comparisons){
+ const group=item.key;
+ assert.equal(item.paths.length,item.views.length);
+ if(item.notes)assert.equal(item.notes.length,item.paths.length);
+ report.modelViews[group]=item.paths.length;
+ for(const filename of item.paths){
+   const camera=registered.find(c=>c.key===filename&&group==='shin')||
+      surfaces.find(c=>c.key===filename&&c.zone===group);
+   if(camera?.lamps){
+     const lamp=group==='light';
+     assert.deepEqual(camera.lamps,lamp?[-66,64]:[0,0]);
+     assert.deepEqual(camera.editions,lamp?[3,3]:[2,3])
+   }
+   const records=[];
+   for(const stage of ['first','final']){
+     const name=group+'-'+stage+'/'+filename;
+     const bytes=readFileSync('docs/'+name+'.png'),rec=camera||cameras[name];
+     assert(rec,name+' camera');
+     assert.deepEqual([bytes.readUInt32BE(16),bytes.readUInt32BE(20)],[rec.w,rec.h]);
+     if(strict)PNG.sync.read(bytes,{checkCRC:true});
+     const {w,h,yaw,pitch,center,scale,span}=rec;
+     records.push([w,h,yaw,pitch,center,scale||w/span])
+   }
+   assert.deepEqual(records[0],records[1],group+'/'+filename+' camera')
+ }
+}
+assert.equal(Object.values(report.modelViews).reduce((n,c)=>n+c,0),41);
 const viz=s=>{const st=apply(s);root.updateMatrixWorld(true);return parts.filter(shown)};
 let st=defaults(),all=viz(st);report.assembledVisible=all.length;
 const rest=parts.map(p=>p.node.matrixWorld.clone());
 assert.equal(all.length,318);
 assert.equal(viz({...defaults(),gear:false}).length,294);
 let box=visibleBounds(root,0,0,null,true);report.bareBounds={min:box.box.min.toArray(),max:box.box.max.toArray()};
-assert(Math.abs(box.size.y-180)<1);
+// The 18 m datum ends at D14, not at the high tips of the V-fin.
+const headCap=visibleBounds(root,0,0,p=>p.key==='head-d14',true);
+const fin=visibleBounds(root,0,0,p=>p.key==='head-d15',true);
+const footBox=visibleBounds(root,0,0,p=>p.group.endsWith('-foot'),true);
+report.heights={headCap:headCap.box.max.y-footBox.box.min.y,vFin:fin.box.max.y-footBox.box.min.y,
+   overall:box.size.y,sole:footBox.box.min.y};
+assert(Math.abs(report.heights.headCap-180)<.2);
+assert(Math.abs(report.heights.sole)<.01);
+assert(report.heights.vFin>report.heights.headCap&&report.heights.vFin<183);
+assert(Math.abs(report.heights.overall-report.heights.vFin)<1e-4);
 for(let g of groups){
  for(let explode of [0,50,100]){
     let list=viz({...defaults(),view:g.key,explode});
@@ -156,7 +245,8 @@ const unit=(m)=>{
 };
 const samples=strict?Array.from({length:101},(_,i)=>i):[0,50,100];
 for(let q of moves){
-  for(let value of samples){
+  for(let u of samples){
+    const value=q.from<0?u*2-100:u;
     let t=clamp((value-q.from)/(q.to-q.from));
     let a=axis(q.axis),p=new Vector3(...q.pivot);
     let x=compose(new Matrix4(),[q],{[q.key]:value});unit(x);
@@ -175,7 +265,7 @@ for(const [driver,set] of Object.entries(sets)){
  let s={...defaults(),view:first?.group||'full'};
  if(driver.endsWith('Knee')){s.view='full';s.gear=false}
  for(let u of samples){
-    s.motions={[driver]:u};viz(s);
+    s.motions={[driver]:motionMin(driver)<0?u*2-100:u};viz(s);
     for(let p of (driver==='combine'?parts:affected))unit(p.node.matrixWorld)
  }
  viz(defaults());

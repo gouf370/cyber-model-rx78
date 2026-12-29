@@ -1,0 +1,2584 @@
+[
+  {
+    "i": 0,
+    "item": {},
+    "filled": 137883,
+    "occupiedAgreement": 0.9999782424229238,
+    "picks": 625,
+    "pickMatches": 625,
+    "channelError": 0.10592313773271542
+  },
+  {
+    "i": 1,
+    "item": {
+      "view": "head",
+      "explode": 68
+    },
+    "filled": 36871,
+    "occupiedAgreement": 1,
+    "picks": 157,
+    "pickMatches": 157,
+    "channelError": 0.11332983411693445
+  },
+  {
+    "i": 2,
+    "item": {
+      "view": "core",
+      "stand": false
+    },
+    "filled": 24853,
+    "occupiedAgreement": 0.999879290226532,
+    "picks": 111,
+    "pickMatches": 111,
+    "channelError": 0.0992444199343119
+  },
+  {
+    "i": 3,
+    "item": {
+      "view": "core",
+      "motions": {
+        "fold": 100
+      }
+    },
+    "filled": 52072,
+    "occupiedAgreement": 0.9999807958211707,
+    "picks": 237,
+    "pickMatches": 237,
+    "channelError": 0.06605853433707173
+  },
+  {
+    "i": 4,
+    "item": {
+      "view": "left-leg",
+      "angle": [
+        86,
+        2
+      ],
+      "motions": {
+        "leftKnee": 70
+      }
+    },
+    "filled": 35161,
+    "occupiedAgreement": 0.9999715593981968,
+    "picks": 164,
+    "pickMatches": 164,
+    "channelError": 0.07500734715546581
+  },
+  {
+    "i": 5,
+    "item": {
+      "view": "sabers",
+      "metal": true,
+      "light": 55
+    },
+    "filled": 4149,
+    "occupiedAgreement": 0.9997589780670041,
+    "picks": 17,
+    "pickMatches": 17,
+    "channelError": 0.31472927565820075
+  },
+  {
+    "i": 6,
+    "item": {
+      "view": "javelin",
+      "explode": 50
+    },
+    "filled": 1891,
+    "occupiedAgreement": 0.9994711792702274,
+    "picks": 4,
+    "pickMatches": 4,
+    "channelError": 0.2833691065003478
+  },
+  {
+    "i": 7,
+    "item": {
+      "view": "shield",
+      "angle": [
+        179,
+        6
+      ]
+    },
+    "filled": 31361,
+    "occupiedAgreement": 1,
+    "picks": 141,
+    "pickMatches": 141,
+    "channelError": 0.1446807606049977
+  },
+  {
+    "i": 8,
+    "item": {
+      "mode": "wire",
+      "view": "head"
+    },
+    "filled": 52384,
+    "occupiedAgreement": 1,
+    "picks": 235,
+    "pickMatches": 235,
+    "channelError": 14.926962431276726
+  },
+  {
+    "i": 9,
+    "item": {
+      "mode": "frame"
+    },
+    "filled": 21650,
+    "occupiedAgreement": 0.9999538106235566,
+    "picks": 104,
+    "pickMatches": 104,
+    "channelError": 0.10952847590152304
+  },
+  {
+    "i": 10,
+    "item": {
+      "angle": [
+        180,
+        0
+      ],
+      "gear": false
+    },
+    "filled": 24905,
+    "occupiedAgreement": 0.999839389680787,
+    "picks": 120,
+    "pickMatches": 120,
+    "channelError": 0.18836913605032457
+  },
+  {
+    "i": 11,
+    "item": {
+      "study": true
+    },
+    "filled": 26336,
+    "occupiedAgreement": 0.9999620291616039,
+    "picks": 116,
+    "pickMatches": 116,
+    "channelError": 0.12307614418793034
+  },
+  {
+    "i": 12,
+    "item": {
+      "explode": 100
+    },
+    "filled": 17546,
+    "occupiedAgreement": 0.9998290208594551,
+    "picks": 77,
+    "pickMatches": 77,
+    "channelError": 0.1190332191237375
+  },
+  {
+    "i": 13,
+    "item": {
+      "part": "chest-b8",
+      "mode": "solid"
+    },
+    "filled": 34447,
+    "occupiedAgreement": 0.9999419397915639,
+    "picks": 159,
+    "pickMatches": 159,
+    "channelError": 0.1229811981691681
+  },
+  {
+    "i": 14,
+    "item": {
+      "view": "head",
+      "part": "head-d15",
+      "only": true
+    },
+    "filled": 5199,
+    "occupiedAgreement": 1,
+    "picks": 25,
+    "pickMatches": 25,
+    "channelError": 0.06347374495095211
+  },
+  {
+    "i": 15,
+    "item": {
+      "view": "core",
+      "motions": {
+        "canopy": 100
+      }
+    },
+    "filled": 33124,
+    "occupiedAgreement": 1,
+    "picks": 147,
+    "pickMatches": 147,
+    "channelError": 0.20389678553862384
+  },
+  {
+    "i": 16,
+    "item": {
+      "weapon": "hammer",
+      "light": -52
+    },
+    "filled": 30841,
+    "occupiedAgreement": 0.9999027268895302,
+    "picks": 140,
+    "pickMatches": 140,
+    "channelError": 0.13242112771959405
+  },
+  {
+    "i": 17,
+    "item": {
+      "mark": "head-c4-ア",
+      "view": "head",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 7242,
+      "software": 7242,
+      "both": 7242,
+      "matching": 1,
+      "lit": {
+        "native": 9196,
+        "software": 9165,
+        "both": 9007,
+        "matching": 0.979447585906916
+      }
+    },
+    "filled": 107162,
+    "occupiedAgreement": 1,
+    "picks": 491,
+    "pickMatches": 491,
+    "channelError": 0.09825622266599479
+  },
+  {
+    "i": 18,
+    "item": {
+      "mark": "head-c5-ウ",
+      "view": "head",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 19348,
+      "software": 19348,
+      "both": 19348,
+      "matching": 1,
+      "lit": {
+        "native": 20884,
+        "software": 20875,
+        "both": 20873,
+        "matching": 0.999473280980655
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.06285232843137255
+  },
+  {
+    "i": 19,
+    "item": {
+      "mark": "head-c5-イ",
+      "view": "head",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 19350,
+      "software": 19350,
+      "both": 19350,
+      "matching": 1,
+      "lit": {
+        "native": 21314,
+        "software": 21312,
+        "both": 21312,
+        "matching": 0.9999061649619968
+      }
+    },
+    "filled": 108492,
+    "occupiedAgreement": 1,
+    "picks": 498,
+    "pickMatches": 498,
+    "channelError": 0.03314530103602109
+  },
+  {
+    "i": 20,
+    "item": {
+      "mark": "head-d20-え",
+      "view": "head",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 735,
+      "software": 735,
+      "both": 735,
+      "matching": 1,
+      "lit": {
+        "native": 735,
+        "software": 735,
+        "both": 735,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0019332107843137254
+  },
+  {
+    "i": 21,
+    "item": {
+      "mark": "head-d19-え",
+      "view": "head",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 685,
+      "software": 686,
+      "both": 685,
+      "matching": 0.9985422740524781,
+      "lit": {
+        "native": 685,
+        "software": 686,
+        "both": 685,
+        "matching": 0.9985422740524781
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.004068627450980392
+  },
+  {
+    "i": 22,
+    "item": {
+      "mark": "chest-a13-こ",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4934,
+      "software": 4934,
+      "both": 4934,
+      "matching": 1,
+      "lit": {
+        "native": 4934,
+        "software": 4934,
+        "both": 4934,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0
+  },
+  {
+    "i": 23,
+    "item": {
+      "mark": "chest-a20-か",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1352,
+      "software": 1356,
+      "both": 1352,
+      "matching": 0.9970501474926253,
+      "lit": {
+        "native": 1352,
+        "software": 1356,
+        "both": 1352,
+        "matching": 0.9970501474926253
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.007291666666666667
+  },
+  {
+    "i": 24,
+    "item": {
+      "mark": "chest-a20-す",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2654,
+      "software": 2661,
+      "both": 2644,
+      "matching": 0.9936114242765878,
+      "lit": {
+        "native": 2654,
+        "software": 2661,
+        "both": 2644,
+        "matching": 0.9936114242765878
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.028967524509803923
+  },
+  {
+    "i": 25,
+    "item": {
+      "mark": "chest-a20-ぬ",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4246,
+      "software": 4243,
+      "both": 4243,
+      "matching": 0.9992934526613283,
+      "lit": {
+        "native": 4246,
+        "software": 4243,
+        "both": 4243,
+        "matching": 0.9992934526613283
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0027910539215686273
+  },
+  {
+    "i": 26,
+    "item": {
+      "mark": "chest-a20-な",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4361,
+      "software": 4361,
+      "both": 4361,
+      "matching": 1,
+      "lit": {
+        "native": 4361,
+        "software": 4361,
+        "both": 4361,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0001715686274509804
+  },
+  {
+    "i": 27,
+    "item": {
+      "mark": "chest-b8-か",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1470,
+      "software": 1470,
+      "both": 1470,
+      "matching": 1,
+      "lit": {
+        "native": 1470,
+        "software": 1470,
+        "both": 1470,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0000030637254901960783
+  },
+  {
+    "i": 28,
+    "item": {
+      "mark": "chest-b8-k",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 7759,
+      "software": 7750,
+      "both": 7750,
+      "matching": 0.9988400567083388,
+      "lit": {
+        "native": 7759,
+        "software": 7750,
+        "both": 7750,
+        "matching": 0.9988400567083388
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0246109068627451
+  },
+  {
+    "i": 29,
+    "item": {
+      "mark": "chest-b8-か-2",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1425,
+      "software": 1425,
+      "both": 1425,
+      "matching": 1,
+      "lit": {
+        "native": 1425,
+        "software": 1425,
+        "both": 1425,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0
+  },
+  {
+    "i": 30,
+    "item": {
+      "mark": "chest-b8-l",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 7776,
+      "software": 7775,
+      "both": 7775,
+      "matching": 0.9998713991769548,
+      "lit": {
+        "native": 7776,
+        "software": 7775,
+        "both": 7775,
+        "matching": 0.9998713991769548
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.018121936274509805
+  },
+  {
+    "i": 31,
+    "item": {
+      "mark": "chest-b8-o",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1323,
+      "software": 1326,
+      "both": 1323,
+      "matching": 0.997737556561086,
+      "lit": {
+        "native": 1323,
+        "software": 1326,
+        "both": 1323,
+        "matching": 0.997737556561086
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.01661764705882353
+  },
+  {
+    "i": 32,
+    "item": {
+      "mark": "chest-b7-は",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4143,
+      "software": 4143,
+      "both": 4143,
+      "matching": 1,
+      "lit": {
+        "native": 4143,
+        "software": 4143,
+        "both": 4143,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.000027573529411764707
+  },
+  {
+    "i": 33,
+    "item": {
+      "mark": "chest-b7-は-2",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4143,
+      "software": 4143,
+      "both": 4143,
+      "matching": 1,
+      "lit": {
+        "native": 4143,
+        "software": 4143,
+        "both": 4143,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.00020833333333333335
+  },
+  {
+    "i": 34,
+    "item": {
+      "mark": "chest-b4-と",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3196,
+      "software": 3195,
+      "both": 3195,
+      "matching": 0.9996871088861077,
+      "lit": {
+        "native": 3196,
+        "software": 3195,
+        "both": 3195,
+        "matching": 0.9996871088861077
+      }
+    },
+    "filled": 108387,
+    "occupiedAgreement": 1,
+    "picks": 498,
+    "pickMatches": 498,
+    "channelError": 0.001128671642663173
+  },
+  {
+    "i": 35,
+    "item": {
+      "mark": "chest-b4-と-2",
+      "view": "chest",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3184,
+      "software": 3183,
+      "both": 3183,
+      "matching": 0.9996859296482412,
+      "lit": {
+        "native": 3184,
+        "software": 3183,
+        "both": 3183,
+        "matching": 0.9996859296482412
+      }
+    },
+    "filled": 108387,
+    "occupiedAgreement": 1,
+    "picks": 498,
+    "pickMatches": 498,
+    "channelError": 0.0010702390508086762
+  },
+  {
+    "i": 36,
+    "item": {
+      "mark": "backpack-g10-の",
+      "view": "backpack",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 5843,
+      "software": 5843,
+      "both": 5843,
+      "matching": 1,
+      "lit": {
+        "native": 5843,
+        "software": 5843,
+        "both": 5843,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.003829656862745098
+  },
+  {
+    "i": 37,
+    "item": {
+      "mark": "backpack-g10-う",
+      "view": "backpack",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4189,
+      "software": 4189,
+      "both": 4189,
+      "matching": 1,
+      "lit": {
+        "native": 4189,
+        "software": 4189,
+        "both": 4189,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0
+  },
+  {
+    "i": 38,
+    "item": {
+      "mark": "backpack-g10-う-2",
+      "view": "backpack",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4181,
+      "software": 4182,
+      "both": 4181,
+      "matching": 0.9997608799617408,
+      "lit": {
+        "native": 4181,
+        "software": 4182,
+        "both": 4181,
+        "matching": 0.9997608799617408
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0009099264705882353
+  },
+  {
+    "i": 39,
+    "item": {
+      "mark": "backpack-g11-1-か",
+      "view": "backpack",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1336,
+      "software": 1336,
+      "both": 1336,
+      "matching": 1,
+      "lit": {
+        "native": 1336,
+        "software": 1336,
+        "both": 1336,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0
+  },
+  {
+    "i": 40,
+    "item": {
+      "mark": "backpack-g11-2-か",
+      "view": "backpack",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1354,
+      "software": 1354,
+      "both": 1354,
+      "matching": 1,
+      "lit": {
+        "native": 1354,
+        "software": 1354,
+        "both": 1354,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0
+  },
+  {
+    "i": 41,
+    "item": {
+      "mark": "waist-e15-し",
+      "view": "waist",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 903,
+      "software": 903,
+      "both": 903,
+      "matching": 1,
+      "lit": {
+        "native": 903,
+        "software": 903,
+        "both": 903,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.00498468137254902
+  },
+  {
+    "i": 42,
+    "item": {
+      "mark": "waist-e14-ね",
+      "view": "waist",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 8163,
+      "software": 8156,
+      "both": 8156,
+      "matching": 0.9991424721303442,
+      "lit": {
+        "native": 8163,
+        "software": 8156,
+        "both": 8156,
+        "matching": 0.9991424721303442
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.007356004901960784
+  },
+  {
+    "i": 43,
+    "item": {
+      "mark": "right-arm-f13-i",
+      "view": "right-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 8371,
+      "software": 8371,
+      "both": 8369,
+      "matching": 0.9997610799187672,
+      "lit": {
+        "native": 8371,
+        "software": 8371,
+        "both": 8369,
+        "matching": 0.9997610799187672
+      }
+    },
+    "filled": 95502,
+    "occupiedAgreement": 0.9999895290150992,
+    "picks": 436,
+    "pickMatches": 436,
+    "channelError": 0.02080235666966835
+  },
+  {
+    "i": 44,
+    "item": {
+      "mark": "right-arm-f13-h",
+      "view": "right-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 6125,
+      "software": 6125,
+      "both": 6124,
+      "matching": 0.9998367346938776,
+      "lit": {
+        "native": 6125,
+        "software": 6125,
+        "both": 6124,
+        "matching": 0.9998367346938776
+      }
+    },
+    "filled": 106432,
+    "occupiedAgreement": 1,
+    "picks": 488,
+    "pickMatches": 488,
+    "channelError": 0.010000125275606333
+  },
+  {
+    "i": 45,
+    "item": {
+      "mark": "right-arm-f13-く",
+      "view": "right-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3670,
+      "software": 3683,
+      "both": 3670,
+      "matching": 0.9964702688026066,
+      "lit": {
+        "native": 3670,
+        "software": 3683,
+        "both": 3670,
+        "matching": 0.9964702688026066
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.02019301470588235
+  },
+  {
+    "i": 46,
+    "item": {
+      "mark": "right-arm-f10-お",
+      "view": "right-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1280,
+      "software": 1280,
+      "both": 1279,
+      "matching": 0.99921875,
+      "lit": {
+        "native": 1280,
+        "software": 1280,
+        "both": 1279,
+        "matching": 0.99921875
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.007861519607843138
+  },
+  {
+    "i": 47,
+    "item": {
+      "mark": "right-arm-f10-せ",
+      "view": "right-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2874,
+      "software": 2874,
+      "both": 2874,
+      "matching": 1,
+      "lit": {
+        "native": 2874,
+        "software": 2874,
+        "both": 2874,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.004028799019607844
+  },
+  {
+    "i": 48,
+    "item": {
+      "mark": "right-arm-e1-い",
+      "view": "right-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2051,
+      "software": 2053,
+      "both": 2051,
+      "matching": 0.9990258158792011,
+      "lit": {
+        "native": 2051,
+        "software": 2053,
+        "both": 2051,
+        "matching": 0.9990258158792011
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.03033700980392157
+  },
+  {
+    "i": 49,
+    "item": {
+      "mark": "right-arm-e2-き",
+      "view": "right-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4519,
+      "software": 4518,
+      "both": 4518,
+      "matching": 0.9997787121044479,
+      "lit": {
+        "native": 4519,
+        "software": 4518,
+        "both": 4518,
+        "matching": 0.9997787121044479
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.005404411764705882
+  },
+  {
+    "i": 50,
+    "item": {
+      "mark": "right-arm-g3-す",
+      "view": "right-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2515,
+      "software": 2517,
+      "both": 2514,
+      "matching": 0.99880810488677,
+      "lit": {
+        "native": 2515,
+        "software": 2517,
+        "both": 2514,
+        "matching": 0.99880810488677
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.005202205882352941
+  },
+  {
+    "i": 51,
+    "item": {
+      "mark": "left-arm-f13-b",
+      "view": "left-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3916,
+      "software": 3917,
+      "both": 3916,
+      "matching": 0.999744702578504,
+      "lit": {
+        "native": 3916,
+        "software": 3917,
+        "both": 3916,
+        "matching": 0.999744702578504
+      }
+    },
+    "filled": 69897,
+    "occupiedAgreement": 0.9999856932343305,
+    "picks": 317,
+    "pickMatches": 317,
+    "channelError": 0.022108721881244308
+  },
+  {
+    "i": 52,
+    "item": {
+      "mark": "left-arm-f13-h",
+      "view": "left-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 6125,
+      "software": 6125,
+      "both": 6124,
+      "matching": 0.9998367346938776,
+      "lit": {
+        "native": 6125,
+        "software": 6125,
+        "both": 6124,
+        "matching": 0.9998367346938776
+      }
+    },
+    "filled": 108608,
+    "occupiedAgreement": 1,
+    "picks": 499,
+    "pickMatches": 499,
+    "channelError": 0.008464692594775093
+  },
+  {
+    "i": 53,
+    "item": {
+      "mark": "left-arm-f13-i",
+      "view": "left-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 8371,
+      "software": 8371,
+      "both": 8369,
+      "matching": 0.9997610799187672,
+      "lit": {
+        "native": 8371,
+        "software": 8371,
+        "both": 8369,
+        "matching": 0.9997610799187672
+      }
+    },
+    "filled": 95502,
+    "occupiedAgreement": 0.9999895290150992,
+    "picks": 436,
+    "pickMatches": 436,
+    "channelError": 0.021859926144653166
+  },
+  {
+    "i": 54,
+    "item": {
+      "mark": "left-arm-f13-く",
+      "view": "left-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3670,
+      "software": 3683,
+      "both": 3670,
+      "matching": 0.9964702688026066,
+      "lit": {
+        "native": 3670,
+        "software": 3683,
+        "both": 3670,
+        "matching": 0.9964702688026066
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.02019301470588235
+  },
+  {
+    "i": 55,
+    "item": {
+      "mark": "left-arm-f10-お",
+      "view": "left-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1272,
+      "software": 1273,
+      "both": 1272,
+      "matching": 0.9992144540455616,
+      "lit": {
+        "native": 1272,
+        "software": 1273,
+        "both": 1272,
+        "matching": 0.9992144540455616
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.006467524509803922
+  },
+  {
+    "i": 56,
+    "item": {
+      "mark": "left-arm-f10-そ",
+      "view": "left-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2861,
+      "software": 2861,
+      "both": 2861,
+      "matching": 1,
+      "lit": {
+        "native": 2861,
+        "software": 2861,
+        "both": 2861,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0038143382352941175
+  },
+  {
+    "i": 57,
+    "item": {
+      "mark": "left-arm-e1-あ",
+      "view": "left-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2054,
+      "software": 2055,
+      "both": 2053,
+      "matching": 0.9990267639902677,
+      "lit": {
+        "native": 2054,
+        "software": 2055,
+        "both": 2053,
+        "matching": 0.9990267639902677
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.051485906862745096
+  },
+  {
+    "i": 58,
+    "item": {
+      "mark": "left-arm-e2-き",
+      "view": "left-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4517,
+      "software": 4517,
+      "both": 4517,
+      "matching": 1,
+      "lit": {
+        "native": 4517,
+        "software": 4517,
+        "both": 4517,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0035416666666666665
+  },
+  {
+    "i": 59,
+    "item": {
+      "mark": "left-arm-g4-す",
+      "view": "left-arm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2505,
+      "software": 2505,
+      "both": 2504,
+      "matching": 0.9996007984031936,
+      "lit": {
+        "native": 2505,
+        "software": 2505,
+        "both": 2504,
+        "matching": 0.9996007984031936
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.002879901960784314
+  },
+  {
+    "i": 60,
+    "item": {
+      "mark": "right-leg-f6-し",
+      "view": "right-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1751,
+      "software": 1751,
+      "both": 1751,
+      "matching": 1,
+      "lit": {
+        "native": 1751,
+        "software": 1751,
+        "both": 1751,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.000009191176470588234
+  },
+  {
+    "i": 61,
+    "item": {
+      "mark": "right-leg-f5-え",
+      "view": "right-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1159,
+      "software": 1160,
+      "both": 1159,
+      "matching": 0.9991379310344828,
+      "lit": {
+        "native": 1159,
+        "software": 1160,
+        "both": 1159,
+        "matching": 0.9991379310344828
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0056096813725490195
+  },
+  {
+    "i": 62,
+    "item": {
+      "mark": "right-leg-f5-そ",
+      "view": "right-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2918,
+      "software": 2918,
+      "both": 2917,
+      "matching": 0.9996572995202193,
+      "lit": {
+        "native": 2918,
+        "software": 2918,
+        "both": 2917,
+        "matching": 0.9996572995202193
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.010839460784313725
+  },
+  {
+    "i": 63,
+    "item": {
+      "mark": "right-leg-f9-に",
+      "view": "right-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3972,
+      "software": 3970,
+      "both": 3970,
+      "matching": 0.999496475327291,
+      "lit": {
+        "native": 3972,
+        "software": 3970,
+        "both": 3970,
+        "matching": 0.999496475327291
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.05276654411764706
+  },
+  {
+    "i": 64,
+    "item": {
+      "mark": "right-leg-f12-き",
+      "view": "right-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4680,
+      "software": 4681,
+      "both": 4679,
+      "matching": 0.999572740867336,
+      "lit": {
+        "native": 4680,
+        "software": 4681,
+        "both": 4679,
+        "matching": 0.999572740867336
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.020294117647058824
+  },
+  {
+    "i": 65,
+    "item": {
+      "mark": "right-leg-f12-そ",
+      "view": "right-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2882,
+      "software": 2881,
+      "both": 2880,
+      "matching": 0.9993060374739764,
+      "lit": {
+        "native": 2882,
+        "software": 2881,
+        "both": 2880,
+        "matching": 0.9993060374739764
+      }
+    },
+    "filled": 106759,
+    "occupiedAgreement": 0.9999906331082157,
+    "picks": 491,
+    "pickMatches": 491,
+    "channelError": 0.06509989790087956
+  },
+  {
+    "i": 66,
+    "item": {
+      "mark": "right-leg-e6-い",
+      "view": "right-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2716,
+      "software": 2715,
+      "both": 2715,
+      "matching": 0.9996318114874816,
+      "lit": {
+        "native": 2716,
+        "software": 2715,
+        "both": 2715,
+        "matching": 0.9996318114874816
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.014518995098039215
+  },
+  {
+    "i": 67,
+    "item": {
+      "mark": "left-leg-f8-し",
+      "view": "left-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1748,
+      "software": 1748,
+      "both": 1747,
+      "matching": 0.9994279176201373,
+      "lit": {
+        "native": 1748,
+        "software": 1748,
+        "both": 1747,
+        "matching": 0.9994279176201373
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.002150735294117647
+  },
+  {
+    "i": 68,
+    "item": {
+      "mark": "left-leg-f7-え",
+      "view": "left-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1170,
+      "software": 1170,
+      "both": 1170,
+      "matching": 1,
+      "lit": {
+        "native": 1170,
+        "software": 1170,
+        "both": 1170,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.005349264705882353
+  },
+  {
+    "i": 69,
+    "item": {
+      "mark": "left-leg-f7-せ",
+      "view": "left-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2893,
+      "software": 2895,
+      "both": 2893,
+      "matching": 0.9993091537132988,
+      "lit": {
+        "native": 2893,
+        "software": 2895,
+        "both": 2893,
+        "matching": 0.9993091537132988
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.009424019607843137
+  },
+  {
+    "i": 70,
+    "item": {
+      "mark": "left-leg-f9-に",
+      "view": "left-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3961,
+      "software": 3961,
+      "both": 3961,
+      "matching": 1,
+      "lit": {
+        "native": 3961,
+        "software": 3961,
+        "both": 3961,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.05461703431372549
+  },
+  {
+    "i": 71,
+    "item": {
+      "mark": "left-leg-f12-き",
+      "view": "left-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4676,
+      "software": 4675,
+      "both": 4674,
+      "matching": 0.9995722840034217,
+      "lit": {
+        "native": 4676,
+        "software": 4675,
+        "both": 4674,
+        "matching": 0.9995722840034217
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.02164828431372549
+  },
+  {
+    "i": 72,
+    "item": {
+      "mark": "left-leg-f12-せ",
+      "view": "left-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2878,
+      "software": 2876,
+      "both": 2876,
+      "matching": 0.9993050729673384,
+      "lit": {
+        "native": 2878,
+        "software": 2876,
+        "both": 2876,
+        "matching": 0.9993050729673384
+      }
+    },
+    "filled": 106759,
+    "occupiedAgreement": 0.9999906331082157,
+    "picks": 491,
+    "pickMatches": 491,
+    "channelError": 0.061937010775047846
+  },
+  {
+    "i": 73,
+    "item": {
+      "mark": "left-leg-e5-あ",
+      "view": "left-leg",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2716,
+      "software": 2716,
+      "both": 2715,
+      "matching": 0.9996318114874816,
+      "lit": {
+        "native": 2716,
+        "software": 2716,
+        "both": 2715,
+        "matching": 0.9996318114874816
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.00974264705882353
+  },
+  {
+    "i": 74,
+    "item": {
+      "mark": "right-foot-a16-う",
+      "view": "right-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4074,
+      "software": 4074,
+      "both": 4074,
+      "matching": 1,
+      "lit": {
+        "native": 4074,
+        "software": 4074,
+        "both": 4074,
+        "matching": 1
+      }
+    },
+    "filled": 101378,
+    "occupiedAgreement": 1,
+    "picks": 475,
+    "pickMatches": 475,
+    "channelError": 0.010301380312625357
+  },
+  {
+    "i": 75,
+    "item": {
+      "mark": "right-foot-a16-さ",
+      "view": "right-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2176,
+      "software": 2149,
+      "both": 2149,
+      "matching": 0.9875919117647058,
+      "lit": {
+        "native": 2176,
+        "software": 2149,
+        "both": 2149,
+        "matching": 0.9875919117647058
+      }
+    },
+    "filled": 89797,
+    "occupiedAgreement": 1,
+    "picks": 425,
+    "pickMatches": 425,
+    "channelError": 0.036953721542293545
+  },
+  {
+    "i": 76,
+    "item": {
+      "mark": "right-foot-a14-つ",
+      "view": "right-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1929,
+      "software": 1929,
+      "both": 1928,
+      "matching": 0.9994815966822188,
+      "lit": {
+        "native": 1929,
+        "software": 1929,
+        "both": 1928,
+        "matching": 0.9994815966822188
+      }
+    },
+    "filled": 85539,
+    "occupiedAgreement": 0.9999766188522194,
+    "picks": 400,
+    "pickMatches": 400,
+    "channelError": 0.004878866170206962
+  },
+  {
+    "i": 77,
+    "item": {
+      "mark": "right-foot-a15-さ",
+      "view": "right-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2176,
+      "software": 2149,
+      "both": 2149,
+      "matching": 0.9875919117647058,
+      "lit": {
+        "native": 2176,
+        "software": 2149,
+        "both": 2149,
+        "matching": 0.9875919117647058
+      }
+    },
+    "filled": 90732,
+    "occupiedAgreement": 0.9999889785301768,
+    "picks": 425,
+    "pickMatches": 425,
+    "channelError": 0.0359079486840365
+  },
+  {
+    "i": 78,
+    "item": {
+      "mark": "right-foot-a15-ぬ",
+      "view": "right-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4246,
+      "software": 4243,
+      "both": 4243,
+      "matching": 0.9992934526613283,
+      "lit": {
+        "native": 4246,
+        "software": 4243,
+        "both": 4243,
+        "matching": 0.9992934526613283
+      }
+    },
+    "filled": 104640,
+    "occupiedAgreement": 1,
+    "picks": 475,
+    "pickMatches": 475,
+    "channelError": 0.0032619775739041795
+  },
+  {
+    "i": 79,
+    "item": {
+      "mark": "right-foot-a15-な",
+      "view": "right-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4361,
+      "software": 4361,
+      "both": 4361,
+      "matching": 1,
+      "lit": {
+        "native": 4361,
+        "software": 4361,
+        "both": 4361,
+        "matching": 1
+      }
+    },
+    "filled": 104960,
+    "occupiedAgreement": 1,
+    "picks": 475,
+    "pickMatches": 475,
+    "channelError": 0.000038109756097560976
+  },
+  {
+    "i": 80,
+    "item": {
+      "mark": "right-foot-e3-お",
+      "view": "right-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1166,
+      "software": 1166,
+      "both": 1166,
+      "matching": 1,
+      "lit": {
+        "native": 1166,
+        "software": 1166,
+        "both": 1166,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.004093137254901961
+  },
+  {
+    "i": 81,
+    "item": {
+      "mark": "right-foot-f2-い",
+      "view": "right-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2154,
+      "software": 2154,
+      "both": 2154,
+      "matching": 1,
+      "lit": {
+        "native": 2154,
+        "software": 2154,
+        "both": 2154,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.000012254901960784313
+  },
+  {
+    "i": 82,
+    "item": {
+      "mark": "left-foot-a16-う",
+      "view": "left-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4074,
+      "software": 4074,
+      "both": 4074,
+      "matching": 1,
+      "lit": {
+        "native": 4074,
+        "software": 4074,
+        "both": 4074,
+        "matching": 1
+      }
+    },
+    "filled": 101378,
+    "occupiedAgreement": 1,
+    "picks": 475,
+    "pickMatches": 475,
+    "channelError": 0.010301380312625357
+  },
+  {
+    "i": 83,
+    "item": {
+      "mark": "left-foot-a16-け",
+      "view": "left-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2177,
+      "software": 2149,
+      "both": 2149,
+      "matching": 0.9871382636655949,
+      "lit": {
+        "native": 2177,
+        "software": 2149,
+        "both": 2149,
+        "matching": 0.9871382636655949
+      }
+    },
+    "filled": 89797,
+    "occupiedAgreement": 1,
+    "picks": 425,
+    "pickMatches": 425,
+    "channelError": 0.0366084984279356
+  },
+  {
+    "i": 84,
+    "item": {
+      "mark": "left-foot-a14-つ",
+      "view": "left-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1871,
+      "software": 1870,
+      "both": 1870,
+      "matching": 0.9994655264564404,
+      "lit": {
+        "native": 1871,
+        "software": 1870,
+        "both": 1870,
+        "matching": 0.9994655264564404
+      }
+    },
+    "filled": 85539,
+    "occupiedAgreement": 0.9999766188522194,
+    "picks": 400,
+    "pickMatches": 400,
+    "channelError": 0.0028797780349704032
+  },
+  {
+    "i": 85,
+    "item": {
+      "mark": "left-foot-a15-け",
+      "view": "left-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2177,
+      "software": 2149,
+      "both": 2149,
+      "matching": 0.9871382636655949,
+      "lit": {
+        "native": 2177,
+        "software": 2149,
+        "both": 2149,
+        "matching": 0.9871382636655949
+      }
+    },
+    "filled": 90732,
+    "occupiedAgreement": 0.9999889785301768,
+    "picks": 425,
+    "pickMatches": 425,
+    "channelError": 0.03457802465870182
+  },
+  {
+    "i": 86,
+    "item": {
+      "mark": "left-foot-e3-お",
+      "view": "left-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1166,
+      "software": 1166,
+      "both": 1166,
+      "matching": 1,
+      "lit": {
+        "native": 1166,
+        "software": 1166,
+        "both": 1166,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0041697303921568625
+  },
+  {
+    "i": 87,
+    "item": {
+      "mark": "left-foot-f2-あ",
+      "view": "left-foot",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2165,
+      "software": 2165,
+      "both": 2165,
+      "matching": 1,
+      "lit": {
+        "native": 2165,
+        "software": 2165,
+        "both": 2165,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0000030637254901960783
+  },
+  {
+    "i": 88,
+    "item": {
+      "mark": "core-a12-た",
+      "view": "core",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2794,
+      "software": 2794,
+      "both": 2786,
+      "matching": 0.9971367215461704,
+      "lit": {
+        "native": 2794,
+        "software": 2794,
+        "both": 2786,
+        "matching": 0.9971367215461704
+      }
+    },
+    "filled": 93770,
+    "occupiedAgreement": 1,
+    "picks": 434,
+    "pickMatches": 434,
+    "channelError": 0.020795563613095872
+  },
+  {
+    "i": 89,
+    "item": {
+      "mark": "core-d12-く",
+      "view": "core",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4375,
+      "software": 4375,
+      "both": 4375,
+      "matching": 1,
+      "lit": {
+        "native": 4375,
+        "software": 4375,
+        "both": 4375,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.013462009803921569
+  },
+  {
+    "i": 90,
+    "item": {
+      "mark": "core-a11-た",
+      "view": "core",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2794,
+      "software": 2794,
+      "both": 2786,
+      "matching": 0.9971367215461704,
+      "lit": {
+        "native": 2794,
+        "software": 2794,
+        "both": 2786,
+        "matching": 0.9971367215461704
+      }
+    },
+    "filled": 93770,
+    "occupiedAgreement": 1,
+    "picks": 434,
+    "pickMatches": 434,
+    "channelError": 0.020756460843908853
+  },
+  {
+    "i": 91,
+    "item": {
+      "mark": "core-d13-く",
+      "view": "core",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4375,
+      "software": 4375,
+      "both": 4375,
+      "matching": 1,
+      "lit": {
+        "native": 4375,
+        "software": 4375,
+        "both": 4375,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.01720281862745098
+  },
+  {
+    "i": 92,
+    "item": {
+      "mark": "core-a8-m",
+      "view": "core",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 12005,
+      "software": 12008,
+      "both": 12005,
+      "matching": 0.9997501665556295,
+      "lit": {
+        "native": 12005,
+        "software": 12008,
+        "both": 12005,
+        "matching": 0.9997501665556295
+      }
+    },
+    "filled": 108723,
+    "occupiedAgreement": 1,
+    "picks": 499,
+    "pickMatches": 499,
+    "channelError": 0.004004059245360534
+  },
+  {
+    "i": 93,
+    "item": {
+      "mark": "core-a8-n",
+      "view": "core",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 12000,
+      "software": 12003,
+      "both": 12000,
+      "matching": 0.9997500624843789,
+      "lit": {
+        "native": 12000,
+        "software": 12003,
+        "both": 12000,
+        "matching": 0.9997500624843789
+      }
+    },
+    "filled": 108723,
+    "occupiedAgreement": 1,
+    "picks": 499,
+    "pickMatches": 499,
+    "channelError": 0.0041236291615696155
+  },
+  {
+    "i": 94,
+    "item": {
+      "mark": "core-b1-こ",
+      "view": "core",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4934,
+      "software": 4934,
+      "both": 4934,
+      "matching": 1,
+      "lit": {
+        "native": 4934,
+        "software": 4934,
+        "both": 4934,
+        "matching": 1
+      }
+    },
+    "filled": 108300,
+    "occupiedAgreement": 1,
+    "picks": 497,
+    "pickMatches": 497,
+    "channelError": 0.02195576316091222
+  },
+  {
+    "i": 95,
+    "item": {
+      "mark": "shield-d22-ふ",
+      "view": "shield",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4747,
+      "software": 4751,
+      "both": 4747,
+      "matching": 0.9991580719848453,
+      "lit": {
+        "native": 4747,
+        "software": 4751,
+        "both": 4747,
+        "matching": 0.9991580719848453
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.02835171568627451
+  },
+  {
+    "i": 96,
+    "item": {
+      "mark": "shield-d22-ひ",
+      "view": "shield",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 4780,
+      "software": 4784,
+      "both": 4780,
+      "matching": 0.9991638795986622,
+      "lit": {
+        "native": 4780,
+        "software": 4784,
+        "both": 4780,
+        "matching": 0.9991638795986622
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.02382046568627451
+  },
+  {
+    "i": 97,
+    "item": {
+      "mark": "shield-d22-ち",
+      "view": "shield",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3479,
+      "software": 3479,
+      "both": 3479,
+      "matching": 1,
+      "lit": {
+        "native": 3479,
+        "software": 3479,
+        "both": 3479,
+        "matching": 1
+      }
+    },
+    "filled": 104320,
+    "occupiedAgreement": 1,
+    "picks": 475,
+    "pickMatches": 475,
+    "channelError": 0.007093558282208589
+  },
+  {
+    "i": 98,
+    "item": {
+      "mark": "shield-d22-て",
+      "view": "shield",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3930,
+      "software": 3930,
+      "both": 3930,
+      "matching": 1,
+      "lit": {
+        "native": 3930,
+        "software": 3930,
+        "both": 3930,
+        "matching": 1
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.01535845588235294
+  },
+  {
+    "i": 99,
+    "item": {
+      "mark": "rifle-k20-a",
+      "view": "rifle",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3855,
+      "software": 3857,
+      "both": 3855,
+      "matching": 0.9994814622763806,
+      "lit": {
+        "native": 3855,
+        "software": 3857,
+        "both": 3855,
+        "matching": 0.9994814622763806
+      }
+    },
+    "filled": 82610,
+    "occupiedAgreement": 0.9999878949279748,
+    "picks": 367,
+    "pickMatches": 367,
+    "channelError": 0.027857805753944236
+  },
+  {
+    "i": 100,
+    "item": {
+      "mark": "rifle-k20-f",
+      "view": "rifle",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 1907,
+      "software": 1908,
+      "both": 1907,
+      "matching": 0.999475890985325,
+      "lit": {
+        "native": 1907,
+        "software": 1908,
+        "both": 1907,
+        "matching": 0.999475890985325
+      }
+    },
+    "filled": 61995,
+    "occupiedAgreement": 0.9999677393338172,
+    "picks": 284,
+    "pickMatches": 284,
+    "channelError": 0.024501975965803693
+  },
+  {
+    "i": 101,
+    "item": {
+      "mark": "napalm-g14-e",
+      "view": "napalm",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3951,
+      "software": 3952,
+      "both": 3951,
+      "matching": 0.999746963562753,
+      "lit": {
+        "native": 3951,
+        "software": 3952,
+        "both": 3951,
+        "matching": 0.999746963562753
+      }
+    },
+    "filled": 105920,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.006995845921450151
+  },
+  {
+    "i": 102,
+    "item": {
+      "mark": "bazooka-d1-b",
+      "view": "bazooka",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 3855,
+      "software": 3857,
+      "both": 3855,
+      "matching": 0.9994814622763806,
+      "lit": {
+        "native": 3855,
+        "software": 3857,
+        "both": 3855,
+        "matching": 0.9994814622763806
+      }
+    },
+    "filled": 90399,
+    "occupiedAgreement": 1,
+    "picks": 422,
+    "pickMatches": 422,
+    "channelError": 0.05469087047423091
+  },
+  {
+    "i": 103,
+    "item": {
+      "mark": "bazooka-d1-g",
+      "view": "bazooka",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2579,
+      "software": 2579,
+      "both": 2579,
+      "matching": 1,
+      "lit": {
+        "native": 2579,
+        "software": 2579,
+        "both": 2579,
+        "matching": 1
+      }
+    },
+    "filled": 66698,
+    "occupiedAgreement": 1,
+    "picks": 299,
+    "pickMatches": 299,
+    "channelError": 0.05921217027996842
+  },
+  {
+    "i": 104,
+    "item": {
+      "mark": "bazooka-k19-c",
+      "view": "bazooka",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 10553,
+      "software": 10552,
+      "both": 10552,
+      "matching": 0.9999052402160523,
+      "lit": {
+        "native": 10553,
+        "software": 10552,
+        "both": 10552,
+        "matching": 0.9999052402160523
+      }
+    },
+    "filled": 108800,
+    "occupiedAgreement": 1,
+    "picks": 500,
+    "pickMatches": 500,
+    "channelError": 0.0015563725490196079
+  },
+  {
+    "i": 105,
+    "item": {
+      "mark": "bazooka-k8-d",
+      "view": "bazooka",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 2059,
+      "software": 2059,
+      "both": 2059,
+      "matching": 1,
+      "lit": {
+        "native": 2059,
+        "software": 2059,
+        "both": 2059,
+        "matching": 1
+      }
+    },
+    "filled": 78400,
+    "occupiedAgreement": 1,
+    "picks": 375,
+    "pickMatches": 375,
+    "channelError": 0.013656462585034014
+  },
+  {
+    "i": 106,
+    "item": {
+      "mark": "sabers-d3-1-お",
+      "view": "sabers",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 754,
+      "software": 754,
+      "both": 754,
+      "matching": 1,
+      "lit": {
+        "native": 754,
+        "software": 754,
+        "both": 754,
+        "matching": 1
+      }
+    },
+    "filled": 101993,
+    "occupiedAgreement": 0.999990195405567,
+    "picks": 461,
+    "pickMatches": 461,
+    "channelError": 0.04203229633406214
+  },
+  {
+    "i": 107,
+    "item": {
+      "mark": "sabers-d3-2-お",
+      "view": "sabers",
+      "stand": false,
+      "effects": "hide"
+    },
+    "change": {
+      "native": 766,
+      "software": 768,
+      "both": 766,
+      "matching": 0.9973958333333334,
+      "lit": {
+        "native": 766,
+        "software": 768,
+        "both": 766,
+        "matching": 0.9973958333333334
+      }
+    },
+    "filled": 101993,
+    "occupiedAgreement": 0.999990195405567,
+    "picks": 462,
+    "pickMatches": 462,
+    "channelError": 0.04449978593302155
+  }
+]

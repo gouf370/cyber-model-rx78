@@ -1,0 +1,86 @@
+{
+  "links": 35,
+  "connectors": 2,
+  "tabEyes": 2,
+  "pairs": 741,
+  "threaded": 38,
+  "presets": [
+    {
+      "weapon": "hammer",
+      "shield": "none",
+      "pairs": 5445,
+      "broad": 73,
+      "hits": 0
+    },
+    {
+      "weapon": "hammer",
+      "shield": "arm",
+      "pairs": 5625,
+      "broad": 73,
+      "hits": 0
+    },
+    {
+      "weapon": "hammer",
+      "shield": "back",
+      "pairs": 5625,
+      "broad": 73,
+      "hits": 0
+    },
+    {
+      "weapon": "saber",
+      "shield": "none",
+      "pairs": 885,
+      "broad": 21,
+      "hits": 0
+    },
+    {
+      "weapon": "saber",
+      "shield": "arm",
+      "pairs": 915,
+      "broad": 21,
+      "hits": 0
+    },
+    {
+      "weapon": "saber",
+      "shield": "back",
+      "pairs": 915,
+      "broad": 21,
+      "hits": 0
+    },
+    {
+      "weapon": "javelin",
+      "shield": "none",
+      "pairs": 2682,
+      "broad": 80,
+      "hits": 0
+    },
+    {
+      "weapon": "javelin",
+      "shield": "arm",
+      "pairs": 2772,
+      "broad": 80,
+      "hits": 0
+    },
+    {
+      "weapon": "javelin",
+      "shield": "back",
+      "pairs": 2772,
+      "broad": 80,
+      "hits": 0
+    },
+    {
+      "weapon": "dual",
+      "shield": "none",
+      "pairs": 1182,
+      "broad": 32,
+      "hits": 0
+    },
+    {
+      "weapon": "dual",
+      "shield": "back",
+      "pairs": 1222,
+      "broad": 32,
+      "hits": 0
+    }
+  ]
+}

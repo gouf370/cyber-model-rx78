@@ -1,0 +1,645 @@
+[
+ {
+  "zone": "body",
+  "key": "portrait",
+  "view": "full",
+  "yaw": 0,
+  "pitch": 0,
+  "center": [
+   0,
+   91,
+   0
+  ],
+  "span": 115,
+  "w": 654,
+  "h": 1118,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   0,
+   0
+  ],
+  "editions": [
+   2,
+   3
+  ]
+ },
+ {
+  "zone": "body",
+  "key": "lateral",
+  "view": "full",
+  "yaw": 90,
+  "pitch": 0,
+  "center": [
+   0,
+   91,
+   0
+  ],
+  "span": 115,
+  "w": 654,
+  "h": 1118,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   0,
+   0
+  ],
+  "editions": [
+   2,
+   3
+  ]
+ },
+ {
+  "zone": "body",
+  "key": "reverse",
+  "view": "full",
+  "yaw": 180,
+  "pitch": 0,
+  "center": [
+   0,
+   91,
+   0
+  ],
+  "span": 115,
+  "w": 654,
+  "h": 1118,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   0,
+   0
+  ],
+  "editions": [
+   2,
+   3
+  ]
+ },
+ {
+  "zone": "body",
+  "key": "diagonal",
+  "view": "full",
+  "yaw": 26,
+  "pitch": 5,
+  "center": [
+   0,
+   91,
+   0
+  ],
+  "span": 146,
+  "w": 796,
+  "h": 1104,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": true,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   0,
+   0
+  ],
+  "editions": [
+   2,
+   3
+  ]
+ },
+ {
+  "zone": "surface",
+  "key": "bust",
+  "view": "full",
+  "yaw": -25,
+  "pitch": 7,
+  "center": [
+   0,
+   150,
+   3
+  ],
+  "span": 84,
+  "w": 900,
+  "h": 788,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   0,
+   0
+  ],
+  "editions": [
+   2,
+   3
+  ]
+ },
+ {
+  "zone": "surface",
+  "key": "foil",
+  "view": "head",
+  "yaw": 15,
+  "pitch": -9,
+  "center": [
+   0,
+   168.34,
+   8.4
+  ],
+  "span": 12.702,
+  "w": 765,
+  "h": 528,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   0,
+   0
+  ],
+  "editions": [
+   2,
+   3
+  ]
+ },
+ {
+  "zone": "surface",
+  "key": "nozzles",
+  "view": "backpack",
+  "yaw": 156,
+  "pitch": -30,
+  "center": [
+   0,
+   136,
+   -16
+  ],
+  "span": 39,
+  "w": 720,
+  "h": 432,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   0,
+   0
+  ],
+  "editions": [
+   2,
+   3
+  ]
+ },
+ {
+  "zone": "surface",
+  "key": "boot",
+  "view": "full",
+  "yaw": 47,
+  "pitch": 6,
+  "center": [
+   28.47,
+   14.412,
+   4.443
+  ],
+  "span": 49.15,
+  "w": 821,
+  "h": 635,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "mechanism": "^left-(foot|leg)",
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   0,
+   0
+  ],
+  "editions": [
+   2,
+   3
+  ]
+ },
+ {
+  "zone": "light",
+  "key": "dome",
+  "view": "head",
+  "yaw": 26,
+  "pitch": 8,
+  "center": [
+   0,
+   169,
+   3
+  ],
+  "span": 29.5,
+  "w": 752,
+  "h": 687,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   -66,
+   64
+  ],
+  "editions": [
+   3,
+   3
+  ]
+ },
+ {
+  "zone": "light",
+  "key": "foil",
+  "view": "head",
+  "yaw": 15,
+  "pitch": -9,
+  "center": [
+   0,
+   168.34,
+   8.4
+  ],
+  "span": 12.702,
+  "w": 765,
+  "h": 528,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   -66,
+   64
+  ],
+  "editions": [
+   3,
+   3
+  ]
+ },
+ {
+  "zone": "light",
+  "key": "shoulder",
+  "view": "left-arm",
+  "yaw": 6,
+  "pitch": 8,
+  "center": [
+   27.432,
+   155.398,
+   10.01
+  ],
+  "span": 18.68,
+  "w": 720,
+  "h": 432,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   -66,
+   64
+  ],
+  "editions": [
+   3,
+   3
+  ]
+ },
+ {
+  "zone": "light",
+  "key": "nozzles",
+  "view": "backpack",
+  "yaw": 156,
+  "pitch": -30,
+  "center": [
+   0,
+   136,
+   -16
+  ],
+  "span": 39,
+  "w": 720,
+  "h": 432,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   -66,
+   64
+  ],
+  "editions": [
+   3,
+   3
+  ]
+ },
+ {
+  "zone": "light",
+  "key": "hatch",
+  "view": "chest",
+  "yaw": 38,
+  "pitch": 12,
+  "center": [
+   0,
+   133,
+   12
+  ],
+  "span": 48,
+  "w": 624,
+  "h": 594,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {
+    "hatch": 100
+   },
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   -66,
+   64
+  ],
+  "editions": [
+   3,
+   3
+  ]
+ },
+ {
+  "zone": "light",
+  "key": "nose",
+  "view": "core",
+  "yaw": 82,
+  "pitch": 9,
+  "center": [
+   4,
+   2.73,
+   19.17
+  ],
+  "span": 10.21,
+  "w": 620,
+  "h": 497,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "hide",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   -66,
+   64
+  ],
+  "editions": [
+   3,
+   3
+  ]
+ },
+ {
+  "zone": "light",
+  "key": "beam",
+  "view": "sabers",
+  "yaw": -15,
+  "pitch": 4,
+  "center": [
+   9.742,
+   29,
+   0
+  ],
+  "span": 19.882,
+  "w": 516,
+  "h": 820,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "auto",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   -66,
+   64
+  ],
+  "editions": [
+   3,
+   3
+  ]
+ },
+ {
+  "zone": "light",
+  "key": "spike",
+  "view": "javelin",
+  "yaw": 12,
+  "pitch": 4,
+  "center": [
+   0.5,
+   168.678,
+   0.1
+  ],
+  "span": 38.364,
+  "w": 669,
+  "h": 824,
+  "mat": "original",
+  "factor": 2,
+  "state": {
+   "step": 0,
+   "explode": 0,
+   "weapon": "rifle",
+   "shield": "arm",
+   "gear": false,
+   "metal": false,
+   "decals": "guide",
+   "effects": "auto",
+   "motions": {},
+   "hidden": [],
+   "mode": "solid",
+   "part": "",
+   "only": false
+  },
+  "lamps": [
+   -66,
+   64
+  ],
+  "editions": [
+   3,
+   3
+  ]
+ }
+]

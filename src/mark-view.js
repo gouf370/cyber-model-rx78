@@ -1,4 +1,5 @@
 import {byKey} from './inventory.js';
+import {orientation} from './view.js';
 import {D,V} from './geometry/tools.js';
 import {placements} from './geometry/marks.js';
 export const findMark=key=>key?placements.find(m=>m.key===key):null;
@@ -14,7 +15,8 @@ export function poseForMark(meta){
    yaw=Math.atan2(-up.x*n.y,-up.z*n.y)/D;
    pitch=Math.sign(n.y)*84;
  }
- if(meta.part==='waist-e15')yaw=48;
+ if(meta.part==='waist-e15'){yaw=35;pitch=4}
+ if(meta.id==='M'||meta.id==='N')pitch=5;
  if(meta.id==='ア')pitch=-6;
  if(meta.id==='イ')pitch=6;
  if(meta.id==='ウ')pitch=5;
@@ -38,6 +40,30 @@ export function markCamera(meta,w,h,pad=[0,0,0,0],angles=null,macro=false){
    if(['F','A','G','E'].includes(meta.id))span=Math.max(span,meta.id==='E'?23.7:32.5);
  }
  let height=Math.max(meta.height||2.25,span*(macro?.43:.47))*(macro?1.15:1.36);
+ if(macro){
+   // The origin at which a decal is applied is not necessarily its visual
+   // centre (M/N have a tall anchor). Measure the actual clipped triangles,
+   // including film, even while peeled. Reframing never depends on visibility.
+   const basis=orientation(yaw,pitch),p=byKey[meta.part];
+   const toView=basis.clone().multiply(p.node.matrixWorld);
+   const point=V();
+   let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+   for(const m of p.node.children){
+     if(m.userData.placement!==meta.key)continue;
+     const pos=m.geometry.attributes.position;
+     for(let i=0;i<pos.count;i++){
+       point.fromBufferAttribute(pos,i).applyMatrix4(toView);
+       x0=Math.min(x0,point.x);x1=Math.max(x1,point.x);
+       y0=Math.min(y0,point.y);y1=Math.max(y1,point.y);
+     }
+   }
+   if(x0<x1&&y0<y1){
+     center.applyMatrix4(basis);
+     center.x=.5*(x0+x1);center.y=.5*(y0+y1);
+     center.applyMatrix4(basis.invert());
+     span=Math.max(span,(x1-x0)*1.18);height=Math.max(height,(y1-y0)*1.16);
+   }
+ }
  let scale=Math.max(.01,Math.min((w-l-r)/span,(h-b-t)/height));
  return {center,yaw,pitch,x:(l-r)/2,y:(t-b)/2,scale};
 }

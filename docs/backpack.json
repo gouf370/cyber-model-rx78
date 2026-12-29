@@ -1,0 +1,24 @@
+{
+  "steps": 101,
+  "paths": [
+    {
+      "key": "right",
+      "pairs": 292405,
+      "broad": 3388,
+      "hits": []
+    },
+    {
+      "key": "left",
+      "pairs": 292405,
+      "broad": 3388,
+      "hits": []
+    },
+    {
+      "key": "both",
+      "pairs": 291405,
+      "broad": 3241,
+      "hits": []
+    }
+  ],
+  "maxPinError": 5.709267256288867e-14
+}

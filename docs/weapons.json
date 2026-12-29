@@ -1,0 +1,231 @@
+{
+  "steps": 101,
+  "maxPinError": 3.5704330589399866e-14,
+  "maxSeatError": 1.464821375527116e-14,
+  "paths": [
+    {
+      "key": "rifle links",
+      "pairs": 6666,
+      "broad": 2847,
+      "hits": []
+    },
+    {
+      "key": "bazooka links",
+      "pairs": 9191,
+      "broad": 2392,
+      "hits": []
+    },
+    {
+      "key": "rifle slung",
+      "pairs": 681043,
+      "broad": 5014,
+      "hits": []
+    },
+    {
+      "key": "bazooka slung",
+      "pairs": 745380,
+      "broad": 3876,
+      "hits": []
+    },
+    {
+      "key": "napalm installed",
+      "pairs": 521968,
+      "broad": 12839,
+      "hits": []
+    },
+    {
+      "key": "shouldered",
+      "pairs": 745380,
+      "broad": 9888,
+      "hits": []
+    }
+  ],
+  "presets": [
+    {
+      "key": "rifle/none/hand",
+      "pairs": 20664,
+      "broad": 108,
+      "hits": []
+    },
+    {
+      "key": "rifle/none/hip",
+      "pairs": 20664,
+      "broad": 46,
+      "hits": []
+    },
+    {
+      "key": "rifle/arm/hand",
+      "pairs": 23744,
+      "broad": 167,
+      "hits": []
+    },
+    {
+      "key": "rifle/arm/hip",
+      "pairs": 23744,
+      "broad": 107,
+      "hits": []
+    },
+    {
+      "key": "rifle/arm/shield",
+      "pairs": 23744,
+      "broad": 136,
+      "hits": []
+    },
+    {
+      "key": "rifle/back/hand",
+      "pairs": 23744,
+      "broad": 111,
+      "hits": []
+    },
+    {
+      "key": "rifle/back/hip",
+      "pairs": 23744,
+      "broad": 53,
+      "hits": []
+    },
+    {
+      "key": "rifle/back/shield",
+      "pairs": 23744,
+      "broad": 52,
+      "hits": []
+    },
+    {
+      "key": "napalm/none/hand",
+      "pairs": 22204,
+      "broad": 132,
+      "hits": []
+    },
+    {
+      "key": "napalm/arm/hand",
+      "pairs": 25334,
+      "broad": 191,
+      "hits": []
+    },
+    {
+      "key": "napalm/back/hand",
+      "pairs": 25334,
+      "broad": 135,
+      "hits": []
+    },
+    {
+      "key": "bazooka/none/hand",
+      "pairs": 21256,
+      "broad": 78,
+      "hits": []
+    },
+    {
+      "key": "bazooka/none/hip",
+      "pairs": 21256,
+      "broad": 45,
+      "hits": []
+    },
+    {
+      "key": "bazooka/arm/hand",
+      "pairs": 24356,
+      "broad": 137,
+      "hits": []
+    },
+    {
+      "key": "bazooka/arm/hip",
+      "pairs": 24356,
+      "broad": 107,
+      "hits": []
+    },
+    {
+      "key": "bazooka/back/hand",
+      "pairs": 24356,
+      "broad": 91,
+      "hits": []
+    },
+    {
+      "key": "bazooka/back/hip",
+      "pairs": 24356,
+      "broad": 47,
+      "hits": []
+    },
+    {
+      "key": "saber/none/hand",
+      "pairs": 17406,
+      "broad": 51,
+      "hits": []
+    },
+    {
+      "key": "saber/arm/hand",
+      "pairs": 20376,
+      "broad": 110,
+      "hits": []
+    },
+    {
+      "key": "saber/back/hand",
+      "pairs": 20376,
+      "broad": 54,
+      "hits": []
+    },
+    {
+      "key": "dual/none/hand",
+      "pairs": 17700,
+      "broad": 58,
+      "hits": []
+    },
+    {
+      "key": "dual/back/hand",
+      "pairs": 20680,
+      "broad": 61,
+      "hits": []
+    },
+    {
+      "key": "javelin/none/hand",
+      "pairs": 19184,
+      "broad": 92,
+      "hits": []
+    },
+    {
+      "key": "javelin/arm/hand",
+      "pairs": 22214,
+      "broad": 151,
+      "hits": []
+    },
+    {
+      "key": "javelin/back/hand",
+      "pairs": 22214,
+      "broad": 95,
+      "hits": []
+    },
+    {
+      "key": "hammer/none/hand",
+      "pairs": 21848,
+      "broad": 60,
+      "hits": []
+    },
+    {
+      "key": "hammer/arm/hand",
+      "pairs": 24968,
+      "broad": 119,
+      "hits": []
+    },
+    {
+      "key": "hammer/back/hand",
+      "pairs": 24968,
+      "broad": 63,
+      "hits": []
+    },
+    {
+      "key": "none/none/hand",
+      "pairs": 17112,
+      "broad": 44,
+      "hits": []
+    },
+    {
+      "key": "none/arm/hand",
+      "pairs": 20072,
+      "broad": 103,
+      "hits": []
+    },
+    {
+      "key": "none/back/hand",
+      "pairs": 20072,
+      "broad": 47,
+      "hits": []
+    }
+  ]
+}

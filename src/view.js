@@ -5,6 +5,26 @@ export const angles={front:[0,0],left:[90,0],right:[-90,0],side:[90,0],rear:[180
 export function orientation(yaw,pitch){
   return new T.Matrix4().makeRotationX(pitch*D).multiply(new T.Matrix4().makeRotationY(-yaw*D));
 }
+// Orthographic, conservative four-plane test. Transform a box's centre
+// and the absolute basis vectors of its three half-axes, not every vertex.
+// The one-pixel guard also covers subpixel strokes and the edge of a tile.
+export function frameTest(matrix,left,right,bottom,top){
+  const m=new T.Matrix4();
+  return mesh=>{
+    const g=mesh.geometry;
+    if(!g.boundingBox)g.computeBoundingBox();
+    const {min:p,max:q}=g.boundingBox;
+    const e=m.multiplyMatrices(matrix,mesh.matrixWorld).elements;
+    const x=(p.x+q.x)*.5,y=(p.y+q.y)*.5,z=(p.z+q.z)*.5;
+    const a=(q.x-p.x)*.5,b=(q.y-p.y)*.5,c=(q.z-p.z)*.5;
+    const u=e[0]*x+e[4]*y+e[8]*z+e[12];
+    const du=Math.abs(e[0])*a+Math.abs(e[4])*b+Math.abs(e[8])*c;
+    if(u+du<left||u-du>right)return false;
+    const v=e[1]*x+e[5]*y+e[9]*z+e[13];
+    const dv=Math.abs(e[1])*a+Math.abs(e[5])*b+Math.abs(e[9])*c;
+    return v+dv>=bottom&&v-dv<=top
+  }
+}
 export function project(cam,w,h){
   let center=cam.center;
   const matrix=orientation(cam.yaw,cam.pitch).multiply(new T.Matrix4().makeTranslation(-center.x,-center.y,-center.z));

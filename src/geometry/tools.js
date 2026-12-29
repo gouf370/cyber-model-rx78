@@ -1,6 +1,6 @@
 import * as T from 'three';
-import { mergeGeometries, toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js';
-import { groupMap, groups, parts } from '../inventory.js';
+import {toCreasedNormals} from 'three/addons/utils/BufferGeometryUtils.js';
+import {groupMap,groups,parts} from '../inventory.js';
 
 export const D=Math.PI/180, PI=Math.PI, TAU=PI*2, sides=[-1,1];
 export const V=(x,y,z)=>new T.Vector3(x,y,z);
@@ -16,15 +16,15 @@ export const motion=(key,pivot,ax,angle,shift=[0,0,0],from=0,to=100)=>({key,pivo
 export const slide=(key,shift,from,to)=>motion(key,[0,0,0],'x',0,shift,from,to);
 export const clamp=(x,l=0,h=1)=>Math.max(l,Math.min(h,x));
 export const palette={
-  white:0xebeef0, snow:0xf5f6f7, off:0xced5da, ceramic:0xdfe4e9, whiteEdge:0xa2abb7,
-  blue:0x156cd5, sky:0x2079dc, navy:0x0d479a, blueEdge:0x103568, deep:0x0b254b,
-  red:0xe53734, vermilion:0xe63c30, crimson:0xa21d21, maroon:0x72151e,
-  yellow:0xffae1b, gold:0xffc125, amber:0xe89112, shade:0xb4600b, eye:0xffc327,lens:0xca1e32,
-  graphite:0x3f4a5a, carbon:0x2e3848, gun:0x414e61, steel:0x637387, nickel:0x8b9aac, alloy:0x536175,iron:0x343f50,
+  white:0xefefeb, snow:0xf2f2ef, off:0xd3d5d7, ceramic:0xe4e6e7, whiteEdge:0xa2abb7,
+  blue:0x176ac4, sky:0x2781ce, navy:0x194994, blueEdge:0x103568, deep:0x0b254b,
+  red:0xda3f31, vermilion:0xe44431, crimson:0xa21d21, maroon:0x72151e,
+  yellow:0xffb838, gold:0xffc331, amber:0xe89112, shade:0xb4600b, eye:0xffc734,lens:0xe12234,
+  graphite:0x4b505b, carbon:0x383d47, gun:0x484f5b, steel:0x6d7989, nickel:0x8e9aab, alloy:0x5b687b,iron:0x3a4250,
   black:0x121a26, rubber:0x252e3b, slot:0x162235, void:0x0b101a, seam:0x778494,
-  frost:0xc0ddf4, glass:0xb9d6e4, window:0x47627c, beam:0xff75af, beamcore:0xffbddc,
-  ink:0x29384b, paint:0xde383e, greyInk:0x566372, snowInk:0xf1f4fa, goldInk:0xffc62c, clearEye:0x91a5b3,
-  foilEdge:0xbf7810, ruby:0x8e0925
+  crystal:0xe5ebef,facet:0xe0e7ed,frost:0xc0ddf4, glass:0xb9d6e4, window:0x47627c, beam:0xff75af, beamcore:0xffbddc,
+  ink:0x283344, paint:0xde383e, greyInk:0x535966, snowInk:0xf1f4fa, goldInk:0xffc62c, clearEye:0x91a5b3,
+  film:0xf4f9fc,foilEdge:0xbf7810, ruby:0x8e0925
 };
 
 let layer=0,placement='';
@@ -138,6 +138,18 @@ export function box(parent,c,x,y,z,w,h,d,b=0,angles){
   if(angles)m.rotation.set(...angles.map(a=>a*D));return m
 }
 export function shape(parent,c,points,z,depth,b=0,holes=[]){
+  // three r180 bundles Earcut 3.0.1. In the hashed path (>80 vertices)
+  // the bounds scan skips vertex 0. Starting on a unique extremum can
+  // make a cap triangle bridge an entire hole. Rotate the loop, never the
+  // part, so that the first (clockwise) vertex lies inside those bounds.
+  if(points.length+holes.reduce((n,h)=>n+h.length,0)>80){
+    let loop=points.map(q=>new T.Vector2(...q));
+    if(!T.ShapeUtils.isClockWise(loop))loop.reverse();
+    const safe=loop.findIndex((v,i)=>['x','y'].every(k=>
+      loop.some((p,j)=>i!==j&&p[k]<=v[k])&&loop.some((p,j)=>i!==j&&p[k]>=v[k])));
+    if(safe>=0)points=loop.slice(safe).concat(loop.slice(0,safe)).map(p=>p.toArray());
+    holes=holes.map(h=>T.ShapeUtils.isClockWise(h.map(p=>new T.Vector2(...p)))?h.slice().reverse():h);
+  }
   let path=new T.Shape(points.map(q=>new T.Vector2(...q)));
   for(let h of holes)path.holes.push(new T.Path(h.map(q=>new T.Vector2(...q))));
   b=Math.min(b,depth*.35);
@@ -183,30 +195,71 @@ export function disk(parent,c,x,y,z,r,h,a='x',inner='graphite',slot=false){
     n.quaternion.setFromUnitVectors(V(0,0,1),v);box(n,c==='white'?'off':'rubber',0,0,0,r*1.38,r*.18,.10,.035,[0,0,-47])
   }
 }
-// Combine only within one part & one material/marking layer.
+// Write each bin into its final arrays once. Position / normal pairs stay
+// in corner order, including hard edges, so gl_VertexID still gives the
+// barycentric coordinates and the CPU pick buffer sees the same triangles.
+function assemble(segments){
+  let n=0;
+  for(let m of segments)n+=(m.geometry.index||m.geometry.attributes.position).count;
+  const positions=new Float32Array(n*3),normals=new Float32Array(n*3);
+  const normalMatrix=new T.Matrix3();
+  // A pole or a tapered grid can collapse an edge after conversion to
+  // float32. Store only triangles with area, preserving the order and the
+  // split normals of the rest (including genuinely thin lettering).
+  const pa=V(),pb=V(),pc=V();
+  let offset=0;
+  for(let m of segments){
+    const {attributes:{position:a,normal:b},index}=m.geometry;
+    const matrix=m.matrixWorld;
+    normalMatrix.getNormalMatrix(matrix);
+    const f=matrix.elements,g=normalMatrix.elements,p=a.array,t=b.array;
+    const end=(index||a).count;
+    for(let i=0;i<end;i++){
+      const k=3*(index?index.array[i]:i);
+      const x=p[k],y=p[k+1],z=p[k+2],tx=t[k],ty=t[k+1],tz=t[k+2];
+      positions[offset]=f[0]*x+f[4]*y+f[8]*z+f[12];
+      positions[offset+1]=f[1]*x+f[5]*y+f[9]*z+f[13];
+      positions[offset+2]=f[2]*x+f[6]*y+f[10]*z+f[14];
+      const nx=g[0]*tx+g[3]*ty+g[6]*tz,ny=g[1]*tx+g[4]*ty+g[7]*tz,nz=g[2]*tx+g[5]*ty+g[8]*tz;
+      const length=1/(Math.sqrt(nx*nx+ny*ny+nz*nz)||1);
+      normals[offset]=nx*length;normals[offset+1]=ny*length;normals[offset+2]=nz*length;
+      offset+=3;
+      if(offset%9===0){
+        pa.fromArray(positions,offset-9);
+        pb.fromArray(positions,offset-6).sub(pa);
+        pc.fromArray(positions,offset-3).sub(pa);
+        if(!pb.cross(pc).lengthSq())offset-=9
+      }
+    }
+  }
+  const g=new T.BufferGeometry();
+  const pack=data=>new T.BufferAttribute(offset===data.length?data:data.slice(0,offset),3);
+  g.setAttribute('position',pack(positions));
+  g.setAttribute('normal',pack(normals));g.computeBoundingBox();
+  return g
+}
 export function finalize(){
   let meshes=0,triangles=0;
   for(let p of parts){
-    let root=p.node;if(!root)continue;
+    const root=p.node;if(!root)continue;
     root.updateMatrixWorld(true);
-    let bins=new Map();
+    const bins=new Map();
     root.traverse(m=>{
       if(!m.isMesh)return;
-      let {color,layer}=m.userData;if(!palette[color])throw Error(p.key+' color '+color);
-      let k=color+'/'+layer+'/'+(m.userData.placement||'');
-      let g=m.geometry.index?m.geometry.toNonIndexed():m.geometry;
-      g.applyMatrix4(m.matrixWorld);
-      for(let a in g.attributes)if(!['position','normal'].includes(a))g.deleteAttribute(a);
-      if(!bins.has(k))bins.set(k,[]);bins.get(k).push(g);
+      const {color,layer,placement}=m.userData;
+      if(!palette[color])throw Error(p.key+' color '+color);
+      const k=color+'/'+layer+'/'+(placement||'');
+      if(!bins.has(k))bins.set(k,[]);bins.get(k).push(m)
     });
     root.clear();
-    for(const [k,geos] of bins){
-      let [color,layer,placement]=k.split('/');
-      const geo=mergeGeometries(geos,false);geo.computeBoundingBox();geo.computeBoundingSphere();
-      let m=new T.Mesh(geo,null);m.name=p.key;m.userData={color,layer:+layer,p,placement};
-      root.add(m);meshes++;triangles+=geo.attributes.position.count/3
+    p.box=new T.Box3();
+    for(const [k,segments] of bins){
+      const [color,layer,placement]=k.split('/');
+      const geo=assemble(segments);p.box.union(geo.boundingBox);
+      const mesh=new T.Mesh(geo,null);mesh.name=p.key;mesh.userData={color,layer:+layer,p,placement};
+      root.add(mesh);meshes++;triangles+=geo.attributes.position.count/3
     }
-    p.box=new T.Box3().setFromObject(root);p.center=p.box.getCenter(V());p.radius=p.box.getSize(V()).length()*.5;
+    p.center=p.box.getCenter(V());p.radius=p.box.getSize(V()).length()*.5;
   }
   return {meshes,triangles}
 }

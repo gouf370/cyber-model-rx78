@@ -1,0 +1,554 @@
+[
+ {
+  "ord": 1,
+  "placement": "head-c4-ア",
+  "n": 516,
+  "margin": 86.888
+ },
+ {
+  "ord": 2,
+  "placement": "head-c5-ウ",
+  "n": 144,
+  "margin": 67.857
+ },
+ {
+  "ord": 3,
+  "placement": "head-c5-イ",
+  "n": 144,
+  "margin": 59.969
+ },
+ {
+  "ord": 4,
+  "placement": "head-d20-え",
+  "n": 840,
+  "margin": 84.823
+ },
+ {
+  "ord": 5,
+  "placement": "head-d19-え",
+  "n": 696,
+  "margin": 84.749
+ },
+ {
+  "ord": 6,
+  "placement": "chest-a13-こ",
+  "n": 54,
+  "margin": 101.163
+ },
+ {
+  "ord": 7,
+  "placement": "chest-a20-か",
+  "n": 456,
+  "margin": 149.264
+ },
+ {
+  "ord": 8,
+  "placement": "chest-a20-す",
+  "n": 846,
+  "margin": 130.666
+ },
+ {
+  "ord": 9,
+  "placement": "chest-a20-ぬ",
+  "n": 402,
+  "margin": 91.602
+ },
+ {
+  "ord": 10,
+  "placement": "chest-a20-な",
+  "n": 387,
+  "margin": 69.081
+ },
+ {
+  "ord": 11,
+  "placement": "chest-b8-か",
+  "n": 492,
+  "margin": 145.521
+ },
+ {
+  "ord": 12,
+  "placement": "chest-b8-k",
+  "n": 669,
+  "margin": 51.892
+ },
+ {
+  "ord": 13,
+  "placement": "chest-b8-か-2",
+  "n": 444,
+  "margin": 145.527
+ },
+ {
+  "ord": 14,
+  "placement": "chest-b8-l",
+  "n": 654,
+  "margin": 51.892
+ },
+ {
+  "ord": 15,
+  "placement": "chest-b8-o",
+  "n": 138,
+  "margin": 120.494
+ },
+ {
+  "ord": 16,
+  "placement": "chest-b7-は",
+  "n": 258,
+  "margin": 114.536
+ },
+ {
+  "ord": 17,
+  "placement": "chest-b7-は-2",
+  "n": 258,
+  "margin": 114.536
+ },
+ {
+  "ord": 18,
+  "placement": "chest-b4-と",
+  "n": 384,
+  "margin": 91.763
+ },
+ {
+  "ord": 19,
+  "placement": "chest-b4-と-2",
+  "n": 408,
+  "margin": 92.226
+ },
+ {
+  "ord": 20,
+  "placement": "backpack-g10-の",
+  "n": 1455,
+  "margin": 76.096
+ },
+ {
+  "ord": 21,
+  "placement": "backpack-g10-う",
+  "n": 276,
+  "margin": 117.482
+ },
+ {
+  "ord": 22,
+  "placement": "backpack-g10-う-2",
+  "n": 276,
+  "margin": 117.482
+ },
+ {
+  "ord": 23,
+  "placement": "backpack-g11-1-か",
+  "n": 444,
+  "margin": 25.131
+ },
+ {
+  "ord": 24,
+  "placement": "backpack-g11-2-か",
+  "n": 444,
+  "margin": 25.202
+ },
+ {
+  "ord": 25,
+  "placement": "waist-e15-し",
+  "n": 786,
+  "margin": 100.792
+ },
+ {
+  "ord": 26,
+  "placement": "waist-e14-ね",
+  "n": 522,
+  "margin": 51.723
+ },
+ {
+  "ord": 27,
+  "placement": "right-arm-f13-i",
+  "n": 1164,
+  "margin": 76.489
+ },
+ {
+  "ord": 28,
+  "placement": "right-arm-f13-h",
+  "n": 627,
+  "margin": 63.217
+ },
+ {
+  "ord": 29,
+  "placement": "right-arm-f13-く",
+  "n": 291,
+  "margin": 99.638
+ },
+ {
+  "ord": 30,
+  "placement": "right-arm-f10-お",
+  "n": 504,
+  "margin": 100.171
+ },
+ {
+  "ord": 31,
+  "placement": "right-arm-f10-せ",
+  "n": 1254,
+  "margin": 112.306
+ },
+ {
+  "ord": 32,
+  "placement": "right-arm-e1-い",
+  "n": 864,
+  "margin": 121.769
+ },
+ {
+  "ord": 33,
+  "placement": "right-arm-e2-き",
+  "n": 267,
+  "margin": 103.489
+ },
+ {
+  "ord": 34,
+  "placement": "right-arm-g3-す",
+  "n": 846,
+  "margin": 85.47
+ },
+ {
+  "ord": 35,
+  "placement": "left-arm-f13-b",
+  "n": 228,
+  "margin": 81.949
+ },
+ {
+  "ord": 36,
+  "placement": "left-arm-f13-h",
+  "n": 531,
+  "margin": 62.267
+ },
+ {
+  "ord": 37,
+  "placement": "left-arm-f13-i",
+  "n": 1110,
+  "margin": 76.489
+ },
+ {
+  "ord": 38,
+  "placement": "left-arm-f13-く",
+  "n": 267,
+  "margin": 99.638
+ },
+ {
+  "ord": 39,
+  "placement": "left-arm-f10-お",
+  "n": 504,
+  "margin": 100.171
+ },
+ {
+  "ord": 40,
+  "placement": "left-arm-f10-そ",
+  "n": 1134,
+  "margin": 100.506
+ },
+ {
+  "ord": 41,
+  "placement": "left-arm-e1-あ",
+  "n": 876,
+  "margin": 121.769
+ },
+ {
+  "ord": 42,
+  "placement": "left-arm-e2-き",
+  "n": 267,
+  "margin": 103.489
+ },
+ {
+  "ord": 43,
+  "placement": "left-arm-g4-す",
+  "n": 846,
+  "margin": 85.47
+ },
+ {
+  "ord": 44,
+  "placement": "right-leg-f6-し",
+  "n": 822,
+  "margin": 139.595
+ },
+ {
+  "ord": 45,
+  "placement": "right-leg-f5-え",
+  "n": 492,
+  "margin": 58.607
+ },
+ {
+  "ord": 46,
+  "placement": "right-leg-f5-そ",
+  "n": 1278,
+  "margin": 106.122
+ },
+ {
+  "ord": 47,
+  "placement": "right-leg-f9-に",
+  "n": 486,
+  "margin": 102.248
+ },
+ {
+  "ord": 48,
+  "placement": "right-leg-f12-き",
+  "n": 324,
+  "margin": 101.564
+ },
+ {
+  "ord": 49,
+  "placement": "right-leg-f12-そ",
+  "n": 1398,
+  "margin": 93.018
+ },
+ {
+  "ord": 50,
+  "placement": "right-leg-e6-い",
+  "n": 882,
+  "margin": 54.085
+ },
+ {
+  "ord": 51,
+  "placement": "left-leg-f8-し",
+  "n": 822,
+  "margin": 139.618
+ },
+ {
+  "ord": 52,
+  "placement": "left-leg-f7-え",
+  "n": 492,
+  "margin": 58.607
+ },
+ {
+  "ord": 53,
+  "placement": "left-leg-f7-せ",
+  "n": 1260,
+  "margin": 119.705
+ },
+ {
+  "ord": 54,
+  "placement": "left-leg-f9-に",
+  "n": 468,
+  "margin": 102.248
+ },
+ {
+  "ord": 55,
+  "placement": "left-leg-f12-き",
+  "n": 324,
+  "margin": 101.564
+ },
+ {
+  "ord": 56,
+  "placement": "left-leg-f12-せ",
+  "n": 1437,
+  "margin": 93.248
+ },
+ {
+  "ord": 57,
+  "placement": "left-leg-e5-あ",
+  "n": 1008,
+  "margin": 54.239
+ },
+ {
+  "ord": 58,
+  "placement": "right-foot-a16-う",
+  "n": 372,
+  "margin": 124.709
+ },
+ {
+  "ord": 59,
+  "placement": "right-foot-a16-さ",
+  "n": 558,
+  "margin": 97.459
+ },
+ {
+  "ord": 60,
+  "placement": "right-foot-a14-つ",
+  "n": 510,
+  "margin": 73.644
+ },
+ {
+  "ord": 61,
+  "placement": "right-foot-a15-さ",
+  "n": 552,
+  "margin": 72.469
+ },
+ {
+  "ord": 62,
+  "placement": "right-foot-a15-ぬ",
+  "n": 522,
+  "margin": 63.84
+ },
+ {
+  "ord": 63,
+  "placement": "right-foot-a15-な",
+  "n": 369,
+  "margin": 35.513
+ },
+ {
+  "ord": 64,
+  "placement": "right-foot-e3-お",
+  "n": 444,
+  "margin": 119.122
+ },
+ {
+  "ord": 65,
+  "placement": "right-foot-f2-い",
+  "n": 744,
+  "margin": 77.295
+ },
+ {
+  "ord": 66,
+  "placement": "left-foot-a16-う",
+  "n": 372,
+  "margin": 124.709
+ },
+ {
+  "ord": 67,
+  "placement": "left-foot-a16-け",
+  "n": 588,
+  "margin": 97.459
+ },
+ {
+  "ord": 68,
+  "placement": "left-foot-a14-つ",
+  "n": 516,
+  "margin": 74
+ },
+ {
+  "ord": 69,
+  "placement": "left-foot-a15-け",
+  "n": 558,
+  "margin": 72.469
+ },
+ {
+  "ord": 70,
+  "placement": "left-foot-e3-お",
+  "n": 444,
+  "margin": 119.122
+ },
+ {
+  "ord": 71,
+  "placement": "left-foot-f2-あ",
+  "n": 804,
+  "margin": 77.295
+ },
+ {
+  "ord": 72,
+  "placement": "core-a12-た",
+  "n": 912,
+  "margin": 74.671
+ },
+ {
+  "ord": 73,
+  "placement": "core-d12-く",
+  "n": 327,
+  "margin": 107.323
+ },
+ {
+  "ord": 74,
+  "placement": "core-a11-た",
+  "n": 876,
+  "margin": 74.671
+ },
+ {
+  "ord": 75,
+  "placement": "core-d13-く",
+  "n": 303,
+  "margin": 107.323
+ },
+ {
+  "ord": 76,
+  "placement": "core-a8-m",
+  "n": 348,
+  "margin": 76.842
+ },
+ {
+  "ord": 77,
+  "placement": "core-a8-n",
+  "n": 306,
+  "margin": 76.842
+ },
+ {
+  "ord": 78,
+  "placement": "core-b1-こ",
+  "n": 42,
+  "margin": 96.943
+ },
+ {
+  "ord": 79,
+  "placement": "shield-d22-ふ",
+  "n": 447,
+  "margin": 48.861
+ },
+ {
+  "ord": 80,
+  "placement": "shield-d22-ひ",
+  "n": 447,
+  "margin": 48.282
+ },
+ {
+  "ord": 81,
+  "placement": "shield-d22-ち",
+  "n": 438,
+  "margin": 105.422
+ },
+ {
+  "ord": 82,
+  "placement": "shield-d22-て",
+  "n": 360,
+  "margin": 48.675
+ },
+ {
+  "ord": 83,
+  "placement": "rifle-k20-a",
+  "n": 510,
+  "margin": 73.979
+ },
+ {
+  "ord": 84,
+  "placement": "rifle-k20-f",
+  "n": 1008,
+  "margin": 75.01
+ },
+ {
+  "ord": 85,
+  "placement": "napalm-g14-e",
+  "n": 1635,
+  "margin": 81.65
+ },
+ {
+  "ord": 86,
+  "placement": "bazooka-d1-b",
+  "n": 690,
+  "margin": 61.053
+ },
+ {
+  "ord": 87,
+  "placement": "bazooka-d1-g",
+  "n": 3042,
+  "margin": 71.813
+ },
+ {
+  "ord": 88,
+  "placement": "bazooka-k19-c",
+  "n": 186,
+  "margin": 46.933
+ },
+ {
+  "ord": 89,
+  "placement": "bazooka-k8-d",
+  "n": 1044,
+  "margin": 83.977
+ },
+ {
+  "ord": 90,
+  "placement": "sabers-d3-1-お",
+  "n": 576,
+  "margin": 55.692
+ },
+ {
+  "ord": 91,
+  "placement": "sabers-d3-2-お",
+  "n": 576,
+  "margin": 55.692
+ },
+ {
+  "ord": 92,
+  "placement": "shield-a17-a",
+  "n": 0,
+  "margin": null
+ }
+]

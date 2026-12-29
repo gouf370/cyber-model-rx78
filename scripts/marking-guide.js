@@ -15,7 +15,7 @@ export const guide={
  'right-leg-e6':'い','left-leg-e5':'あ','right-leg-f9':'に','left-leg-f9':'に',
  'right-leg-f12':'きそ','left-leg-f12':'きせ',
  'left-foot-a14':'つ','right-foot-a14':'つ','left-foot-e3':'お','right-foot-e3':'お',
- 'left-foot-f2':'あ','right-foot-f2':'い','left-foot-a16':'うけ','right-foot-a16':'うさ',
+ 'left-foot-f2':'い','right-foot-f2':'あ','left-foot-a16':'うけ','right-foot-a16':'うさ',
  'left-foot-a15':'け','right-foot-a15':'さぬな',
  'core-a11':'た','core-a12':'た','core-d12':'く','core-d13':'く','core-a8':'MN','core-b1':'こ',
  'shield-d22':'ちてひふ','rifle-k20':'FA','napalm-g14':'E','bazooka-d1':'GB',
@@ -24,12 +24,13 @@ export const guide={
 // Positive X is the kit's own left side. Positive Z is the front/muzzle.
 // The wing plane is viewed from above. The saber is checked in the backpack.
 export const faces={
+ 'shield-a17-a':'+Z',
  'head-c4-ア':'+Z','head-c5-イ':'+Z','head-c5-ウ':'-Z','head-d19-え':'+X','head-d20-え':'-X',
  'chest-b8-k':'-X','chest-b8-l':'+X','chest-b8-o':'+Z','chest-a20-ぬ':'-Z','chest-a20-な':'-Z',
  'left-arm-f13-b':'+Z','left-arm-f13-h':'+Z','left-arm-f13-i':'-Z',
  'right-arm-f13-i':'+Z','right-arm-f13-h':'-Z','left-arm-f13-く':'+Y','right-arm-f13-く':'+Y',
  'left-leg-f12-せ':'+X','right-leg-f12-そ':'-X','left-arm-f10-そ':'+X','right-arm-f10-せ':'-X',
- 'left-leg-e5-あ':'-Z','right-leg-e6-い':'-Z','left-foot-f2-あ':'-Z','right-foot-f2-い':'-Z',
+ 'left-leg-e5-あ':'-Z','right-leg-e6-い':'-Z','left-foot-f2-い':'-Z','right-foot-f2-あ':'-Z',
  'left-arm-e1-あ':'+X','right-arm-e1-い':'-X','left-leg-f7-せ':'+X','right-leg-f5-そ':'-X',
  'waist-e14-ね':'-Z','waist-e15-し':'+X','right-foot-a15-な':'+X','right-foot-a15-ぬ':'+X',
  'left-foot-a15-け':'+X','right-foot-a15-さ':'-X','core-a11-た':'+Y','core-a12-た':'+Y',
@@ -46,4 +47,3 @@ for(const [axis,marks] of Object.entries({
  '+X':'chest-b7-は-2 chest-b4-と-2 backpack-g10-う-2 backpack-g11-2-か left-arm-g4-す left-foot-a16-け left-foot-a14-つ',
  '-X':'chest-b7-は chest-b4-と backpack-g10-う backpack-g11-1-か right-arm-g3-す right-foot-a16-さ right-foot-a14-つ'
 }))for(const key of marks.split(' '))faces[key]=axis;
-

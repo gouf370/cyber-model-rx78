@@ -1,9 +1,9 @@
 {
  "summary": {
   "samples": 84,
-  "pairChecks": 265098,
-  "aabbOverlaps": 8037,
-  "triangleContacts": 4105
+  "pairChecks": 277791,
+  "aabbOverlaps": 9684,
+  "triangleContacts": 0
  },
  "rows": [
   {
@@ -13,8 +13,8 @@
    },
    "mode": "body",
    "count": 38952,
-   "broad": 330,
-   "total": 84
+   "broad": 278,
+   "total": 0
   },
   {
    "name": "rifle",
@@ -24,8 +24,8 @@
    },
    "mode": "gear",
    "count": 7220,
-   "broad": 214,
-   "total": 31
+   "broad": 133,
+   "total": 0
   },
   {
    "name": "napalm",
@@ -35,8 +35,8 @@
    },
    "mode": "gear",
    "count": 8810,
-   "broad": 243,
-   "total": 32
+   "broad": 157,
+   "total": 0
   },
   {
    "name": "bazooka",
@@ -46,8 +46,8 @@
    },
    "mode": "gear",
    "count": 7832,
-   "broad": 219,
-   "total": 38
+   "broad": 111,
+   "total": 0
   },
   {
    "name": "saber",
@@ -57,8 +57,8 @@
    },
    "mode": "gear",
    "count": 3852,
-   "broad": 143,
-   "total": 21
+   "broad": 81,
+   "total": 0
   },
   {
    "name": "dual",
@@ -69,7 +69,7 @@
    "mode": "gear",
    "count": 1176,
    "broad": 30,
-   "total": 18
+   "total": 0
   },
   {
    "name": "javelin",
@@ -79,8 +79,8 @@
    },
    "mode": "gear",
    "count": 5690,
-   "broad": 169,
-   "total": 20
+   "broad": 123,
+   "total": 0
   },
   {
    "name": "hammer",
@@ -90,8 +90,8 @@
    },
    "mode": "gear",
    "count": 8444,
-   "broad": 150,
-   "total": 22
+   "broad": 87,
+   "total": 0
   },
   {
    "name": "none",
@@ -101,8 +101,8 @@
    },
    "mode": "gear",
    "count": 3548,
-   "broad": 135,
-   "total": 15
+   "broad": 71,
+   "total": 0
   },
   {
    "name": "rifle-hip",
@@ -113,8 +113,8 @@
    },
    "mode": "gear",
    "count": 7220,
-   "broad": 21,
-   "total": 7
+   "broad": 19,
+   "total": 0
   },
   {
    "name": "bazooka-hip",
@@ -125,8 +125,8 @@
    },
    "mode": "gear",
    "count": 7832,
-   "broad": 137,
-   "total": 16
+   "broad": 75,
+   "total": 0
   },
   {
    "name": "rifle-shield",
@@ -137,8 +137,8 @@
    },
    "mode": "gear",
    "count": 7220,
-   "broad": 189,
-   "total": 17
+   "broad": 106,
+   "total": 0
   },
   {
    "name": "head-0",
@@ -151,8 +151,8 @@
    },
    "mode": "within",
    "count": 120,
-   "broad": 57,
-   "total": 35
+   "broad": 67,
+   "total": 0
   },
   {
    "name": "head-50",
@@ -165,8 +165,8 @@
    },
    "mode": "within",
    "count": 120,
-   "broad": 70,
-   "total": 35
+   "broad": 76,
+   "total": 0
   },
   {
    "name": "head-100",
@@ -179,8 +179,8 @@
    },
    "mode": "within",
    "count": 120,
-   "broad": 76,
-   "total": 35
+   "broad": 81,
+   "total": 0
   },
   {
    "name": "vents-0",
@@ -193,8 +193,8 @@
    },
    "mode": "within",
    "count": 703,
-   "broad": 168,
-   "total": 124
+   "broad": 140,
+   "total": 0
   },
   {
    "name": "vents-50",
@@ -207,8 +207,8 @@
    },
    "mode": "within",
    "count": 703,
-   "broad": 170,
-   "total": 120
+   "broad": 140,
+   "total": 0
   },
   {
    "name": "vents-100",
@@ -221,8 +221,8 @@
    },
    "mode": "within",
    "count": 703,
-   "broad": 170,
-   "total": 120
+   "broad": 140,
+   "total": 0
   },
   {
    "name": "hatch-0",
@@ -235,8 +235,8 @@
    },
    "mode": "within",
    "count": 703,
-   "broad": 168,
-   "total": 124
+   "broad": 140,
+   "total": 0
   },
   {
    "name": "hatch-50",
@@ -249,8 +249,8 @@
    },
    "mode": "within",
    "count": 703,
-   "broad": 169,
-   "total": 122
+   "broad": 138,
+   "total": 0
   },
   {
    "name": "hatch-100",
@@ -263,8 +263,8 @@
    },
    "mode": "within",
    "count": 703,
-   "broad": 168,
-   "total": 122
+   "broad": 137,
+   "total": 0
   },
   {
    "name": "shutter-0",
@@ -277,8 +277,8 @@
    },
    "mode": "within",
    "count": 703,
-   "broad": 168,
-   "total": 124
+   "broad": 140,
+   "total": 0
   },
   {
    "name": "shutter-50",
@@ -291,8 +291,8 @@
    },
    "mode": "within",
    "count": 703,
-   "broad": 169,
-   "total": 125
+   "broad": 140,
+   "total": 0
   },
   {
    "name": "shutter-100",
@@ -305,8 +305,8 @@
    },
    "mode": "within",
    "count": 703,
-   "broad": 169,
-   "total": 125
+   "broad": 142,
+   "total": 0
   },
   {
    "name": "fold-0",
@@ -319,8 +319,8 @@
    },
    "mode": "within",
    "count": 351,
-   "broad": 61,
-   "total": 50
+   "broad": 55,
+   "total": 0
   },
   {
    "name": "fold-50",
@@ -333,8 +333,8 @@
    },
    "mode": "within",
    "count": 351,
-   "broad": 94,
-   "total": 65
+   "broad": 76,
+   "total": 0
   },
   {
    "name": "fold-100",
@@ -347,8 +347,8 @@
    },
    "mode": "within",
    "count": 351,
-   "broad": 92,
-   "total": 61
+   "broad": 71,
+   "total": 0
   },
   {
    "name": "canopy-0",
@@ -361,8 +361,8 @@
    },
    "mode": "within",
    "count": 351,
-   "broad": 61,
-   "total": 50
+   "broad": 55,
+   "total": 0
   },
   {
    "name": "canopy-50",
@@ -375,8 +375,8 @@
    },
    "mode": "within",
    "count": 351,
-   "broad": 57,
-   "total": 47
+   "broad": 55,
+   "total": 0
   },
   {
    "name": "canopy-100",
@@ -389,8 +389,8 @@
    },
    "mode": "within",
    "count": 351,
-   "broad": 56,
-   "total": 45
+   "broad": 55,
+   "total": 0
   },
   {
    "name": "leftKnee-0",
@@ -403,8 +403,8 @@
    },
    "mode": "within",
    "count": 300,
-   "broad": 145,
-   "total": 80
+   "broad": 164,
+   "total": 0
   },
   {
    "name": "leftKnee-50",
@@ -417,8 +417,8 @@
    },
    "mode": "within",
    "count": 300,
-   "broad": 167,
-   "total": 79
+   "broad": 155,
+   "total": 0
   },
   {
    "name": "leftKnee-100",
@@ -431,8 +431,8 @@
    },
    "mode": "within",
    "count": 300,
-   "broad": 165,
-   "total": 86
+   "broad": 169,
+   "total": 0
   },
   {
    "name": "leftToe-0",
@@ -445,8 +445,8 @@
    },
    "mode": "within",
    "count": 325,
-   "broad": 137,
-   "total": 84
+   "broad": 158,
+   "total": 0
   },
   {
    "name": "leftToe-50",
@@ -459,8 +459,8 @@
    },
    "mode": "within",
    "count": 325,
-   "broad": 137,
-   "total": 85
+   "broad": 160,
+   "total": 0
   },
   {
    "name": "leftToe-100",
@@ -473,8 +473,8 @@
    },
    "mode": "within",
    "count": 325,
-   "broad": 137,
-   "total": 86
+   "broad": 161,
+   "total": 0
   },
   {
    "name": "leftElbow-0",
@@ -487,8 +487,8 @@
    },
    "mode": "within",
    "count": 561,
-   "broad": 152,
-   "total": 74
+   "broad": 131,
+   "total": 0
   },
   {
    "name": "leftElbow-50",
@@ -501,8 +501,8 @@
    },
    "mode": "within",
    "count": 561,
-   "broad": 162,
-   "total": 78
+   "broad": 113,
+   "total": 0
   },
   {
    "name": "leftElbow-100",
@@ -515,8 +515,8 @@
    },
    "mode": "within",
    "count": 561,
-   "broad": 201,
-   "total": 84
+   "broad": 120,
+   "total": 0
   },
   {
    "name": "heat-0",
@@ -529,8 +529,8 @@
    },
    "mode": "within",
    "count": 528,
-   "broad": 100,
-   "total": 73
+   "broad": 68,
+   "total": 0
   },
   {
    "name": "heat-50",
@@ -543,8 +543,8 @@
    },
    "mode": "within",
    "count": 528,
-   "broad": 100,
-   "total": 72
+   "broad": 68,
+   "total": 0
   },
   {
    "name": "heat-100",
@@ -557,8 +557,8 @@
    },
    "mode": "within",
    "count": 528,
-   "broad": 100,
-   "total": 72
+   "broad": 70,
+   "total": 0
   },
   {
    "name": "visor-0",
@@ -571,8 +571,8 @@
    },
    "mode": "within",
    "count": 45,
-   "broad": 14,
-   "total": 11
+   "broad": 16,
+   "total": 0
   },
   {
    "name": "visor-50",
@@ -585,8 +585,8 @@
    },
    "mode": "within",
    "count": 45,
-   "broad": 14,
-   "total": 11
+   "broad": 16,
+   "total": 0
   },
   {
    "name": "visor-100",
@@ -599,8 +599,8 @@
    },
    "mode": "within",
    "count": 45,
-   "broad": 14,
-   "total": 11
+   "broad": 16,
+   "total": 0
   },
   {
    "name": "rail-0",
@@ -613,8 +613,8 @@
    },
    "mode": "within",
    "count": 45,
-   "broad": 14,
-   "total": 11
+   "broad": 16,
+   "total": 0
   },
   {
    "name": "rail-50",
@@ -627,8 +627,8 @@
    },
    "mode": "within",
    "count": 45,
-   "broad": 14,
-   "total": 11
+   "broad": 16,
+   "total": 0
   },
   {
    "name": "rail-100",
@@ -641,8 +641,8 @@
    },
    "mode": "within",
    "count": 45,
-   "broad": 14,
-   "total": 11
+   "broad": 16,
+   "total": 0
   },
   {
    "name": "scope-0",
@@ -655,8 +655,8 @@
    },
    "mode": "within",
    "count": 66,
-   "broad": 32,
-   "total": 26
+   "broad": 26,
+   "total": 0
   },
   {
    "name": "scope-50",
@@ -669,8 +669,8 @@
    },
    "mode": "within",
    "count": 66,
-   "broad": 34,
-   "total": 26
+   "broad": 29,
+   "total": 0
   },
   {
    "name": "scope-100",
@@ -683,8 +683,8 @@
    },
    "mode": "within",
    "count": 66,
-   "broad": 31,
-   "total": 26
+   "broad": 27,
+   "total": 0
   },
   {
    "name": "grip-0",
@@ -697,8 +697,8 @@
    },
    "mode": "within",
    "count": 66,
-   "broad": 32,
-   "total": 26
+   "broad": 26,
+   "total": 0
   },
   {
    "name": "grip-50",
@@ -711,8 +711,8 @@
    },
    "mode": "within",
    "count": 66,
-   "broad": 33,
-   "total": 29
+   "broad": 26,
+   "total": 0
   },
   {
    "name": "grip-100",
@@ -725,8 +725,8 @@
    },
    "mode": "within",
    "count": 66,
-   "broad": 33,
-   "total": 27
+   "broad": 26,
+   "total": 0
   },
   {
    "name": "rackClip-0",
@@ -739,8 +739,8 @@
    },
    "mode": "within",
    "count": 66,
-   "broad": 32,
-   "total": 26
+   "broad": 26,
+   "total": 0
   },
   {
    "name": "rackClip-50",
@@ -753,8 +753,8 @@
    },
    "mode": "within",
    "count": 66,
-   "broad": 32,
-   "total": 26
+   "broad": 26,
+   "total": 0
   },
   {
    "name": "rackClip-100",
@@ -767,8 +767,8 @@
    },
    "mode": "within",
    "count": 66,
-   "broad": 32,
-   "total": 26
+   "broad": 26,
+   "total": 0
   },
   {
    "name": "sight-0",
@@ -781,8 +781,8 @@
    },
    "mode": "within",
    "count": 91,
-   "broad": 25,
-   "total": 22
+   "broad": 19,
+   "total": 0
   },
   {
    "name": "sight-50",
@@ -795,8 +795,8 @@
    },
    "mode": "within",
    "count": 91,
-   "broad": 28,
-   "total": 22
+   "broad": 22,
+   "total": 0
   },
   {
    "name": "sight-100",
@@ -809,8 +809,8 @@
    },
    "mode": "within",
    "count": 91,
-   "broad": 28,
-   "total": 22
+   "broad": 22,
+   "total": 0
   },
   {
    "name": "bazGrip-0",
@@ -823,8 +823,8 @@
    },
    "mode": "within",
    "count": 91,
-   "broad": 25,
-   "total": 22
+   "broad": 19,
+   "total": 0
   },
   {
    "name": "bazGrip-50",
@@ -837,8 +837,8 @@
    },
    "mode": "within",
    "count": 91,
-   "broad": 25,
-   "total": 22
+   "broad": 21,
+   "total": 0
   },
   {
    "name": "bazGrip-100",
@@ -851,8 +851,8 @@
    },
    "mode": "within",
    "count": 91,
-   "broad": 25,
-   "total": 22
+   "broad": 21,
+   "total": 0
   },
   {
    "name": "bazClip-0",
@@ -865,8 +865,8 @@
    },
    "mode": "within",
    "count": 91,
-   "broad": 25,
-   "total": 22
+   "broad": 19,
+   "total": 0
   },
   {
    "name": "bazClip-50",
@@ -879,8 +879,8 @@
    },
    "mode": "within",
    "count": 91,
-   "broad": 25,
-   "total": 22
+   "broad": 20,
+   "total": 0
   },
   {
    "name": "bazClip-100",
@@ -893,8 +893,8 @@
    },
    "mode": "within",
    "count": 91,
-   "broad": 25,
-   "total": 22
+   "broad": 19,
+   "total": 0
   },
   {
    "name": "missiles-0",
@@ -907,8 +907,8 @@
    },
    "mode": "within",
    "count": 351,
-   "broad": 61,
-   "total": 50
+   "broad": 55,
+   "total": 0
   },
   {
    "name": "missiles-50",
@@ -921,8 +921,8 @@
    },
    "mode": "within",
    "count": 351,
-   "broad": 61,
-   "total": 50
+   "broad": 55,
+   "total": 0
   },
   {
    "name": "missiles-100",
@@ -935,8 +935,8 @@
    },
    "mode": "within",
    "count": 351,
-   "broad": 61,
-   "total": 48
+   "broad": 55,
+   "total": 0
   },
   {
    "name": "leftCuff-0",
@@ -949,8 +949,8 @@
    },
    "mode": "within",
    "count": 325,
-   "broad": 137,
-   "total": 84
+   "broad": 158,
+   "total": 0
   },
   {
    "name": "leftCuff-50",
@@ -963,8 +963,8 @@
    },
    "mode": "within",
    "count": 325,
-   "broad": 138,
-   "total": 82
+   "broad": 159,
+   "total": 0
   },
   {
    "name": "leftCuff-100",
@@ -977,8 +977,8 @@
    },
    "mode": "within",
    "count": 325,
-   "broad": 139,
-   "total": 82
+   "broad": 165,
+   "total": 0
   },
   {
    "name": "leftHeel-0",
@@ -991,8 +991,8 @@
    },
    "mode": "within",
    "count": 325,
-   "broad": 137,
-   "total": 84
+   "broad": 158,
+   "total": 0
   },
   {
    "name": "leftHeel-50",
@@ -1005,8 +1005,8 @@
    },
    "mode": "within",
    "count": 325,
-   "broad": 148,
-   "total": 86
+   "broad": 167,
+   "total": 0
   },
   {
    "name": "leftHeel-100",
@@ -1019,8 +1019,8 @@
    },
    "mode": "within",
    "count": 325,
-   "broad": 157,
-   "total": 89
+   "broad": 168,
+   "total": 0
   },
   {
    "name": "napalm-0",
@@ -1031,7 +1031,7 @@
    "mode": "within",
    "count": 10,
    "broad": 7,
-   "total": 3
+   "total": 0
   },
   {
    "name": "napalm-50",
@@ -1041,8 +1041,8 @@
    },
    "mode": "within",
    "count": 10,
-   "broad": 4,
-   "total": 4
+   "broad": 2,
+   "total": 0
   },
   {
    "name": "napalm-100",
@@ -1063,8 +1063,8 @@
    },
    "mode": "within",
    "count": 45,
-   "broad": 23,
-   "total": 17
+   "broad": 19,
+   "total": 0
   },
   {
    "name": "backpack-50",
@@ -1074,8 +1074,8 @@
    },
    "mode": "within",
    "count": 45,
-   "broad": 7,
-   "total": 6
+   "broad": 0,
+   "total": 0
   },
   {
    "name": "backpack-100",
@@ -1093,19 +1093,19 @@
    "opt": {
     "explode": 0
    },
-   "mode": "body",
-   "count": 46172,
-   "broad": 525,
-   "total": 115
+   "mode": "all",
+   "count": 50403,
+   "broad": 1789,
+   "total": 0
   },
   {
    "name": "main-50",
    "opt": {
     "explode": 50
    },
-   "mode": "body",
-   "count": 46172,
-   "broad": 0,
+   "mode": "all",
+   "count": 50403,
+   "broad": 1378,
    "total": 0
   },
   {
@@ -1113,9 +1113,9 @@
    "opt": {
     "explode": 100
    },
-   "mode": "body",
-   "count": 46172,
-   "broad": 0,
+   "mode": "all",
+   "count": 50403,
+   "broad": 177,
    "total": 0
   }
  ]

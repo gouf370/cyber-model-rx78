@@ -1,0 +1,45 @@
+{
+  "steps": 101,
+  "paths": [
+    {
+      "view": "core",
+      "driver": "canopy",
+      "maxAxisDistance": 7.32410687763558e-15,
+      "checkedPairs": 5151,
+      "broad": 1079,
+      "contacts": []
+    },
+    {
+      "view": "core",
+      "driver": "fold",
+      "maxAxisDistance": 0,
+      "checkedPairs": 5151,
+      "broad": 1222,
+      "contacts": []
+    },
+    {
+      "view": "core",
+      "driver": "blockDoor",
+      "maxAxisDistance": 1.0805156823142815e-14,
+      "checkedPairs": 5151,
+      "broad": 1115,
+      "contacts": []
+    },
+    {
+      "view": "full",
+      "driver": "blockDoor",
+      "maxAxisDistance": 2.8916994303251375e-14,
+      "checkedPairs": 59085,
+      "broad": 1626,
+      "contacts": []
+    },
+    {
+      "view": "full",
+      "driver": "shutter",
+      "maxAxisDistance": 0,
+      "checkedPairs": 59085,
+      "broad": 1356,
+      "contacts": []
+    }
+  ]
+}

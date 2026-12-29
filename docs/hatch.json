@@ -1,0 +1,29 @@
+{
+  "steps": 101,
+  "paths": [
+    {
+      "key": "shutter",
+      "pairs": 117766,
+      "broad": 1751,
+      "hits": []
+    },
+    {
+      "key": "hatch",
+      "pairs": 117766,
+      "broad": 1298,
+      "hits": []
+    },
+    {
+      "key": "both",
+      "pairs": 117766,
+      "broad": 1297,
+      "hits": []
+    },
+    {
+      "key": "open",
+      "pairs": 117766,
+      "broad": 1294,
+      "hits": []
+    }
+  ]
+}

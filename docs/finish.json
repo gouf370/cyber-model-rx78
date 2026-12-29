@@ -1,0 +1,826 @@
+{
+  "w": 246,
+  "h": 153,
+  "printed": 267073,
+  "fullPasses": 24,
+  "tests": [
+    {
+      "key": "head-c4-ア",
+      "fast": false,
+      "light": 37,
+      "ink": 5716,
+      "tinted": 0,
+      "changed": 234
+    },
+    {
+      "key": "head-c5-ウ",
+      "fast": false,
+      "light": 37,
+      "ink": 12166,
+      "tinted": 0,
+      "changed": 1770
+    },
+    {
+      "key": "head-c5-イ",
+      "fast": false,
+      "light": 37,
+      "ink": 12846,
+      "tinted": 0,
+      "changed": 2602
+    },
+    {
+      "key": "head-d20-え",
+      "fast": true,
+      "light": -24,
+      "ink": 1653,
+      "tinted": 0,
+      "changed": 35985
+    },
+    {
+      "key": "head-d19-え",
+      "fast": true,
+      "light": -24,
+      "ink": 1671,
+      "tinted": 0,
+      "changed": 35967
+    },
+    {
+      "key": "chest-a13-こ",
+      "fast": false,
+      "light": 37,
+      "ink": 2008,
+      "tinted": 0,
+      "changed": 30607
+    },
+    {
+      "key": "chest-a20-か",
+      "fast": true,
+      "light": -24,
+      "ink": 1140,
+      "tinted": 0,
+      "changed": 32162
+    },
+    {
+      "key": "chest-a20-す",
+      "fast": true,
+      "light": -24,
+      "ink": 2799,
+      "tinted": 0,
+      "changed": 32909
+    },
+    {
+      "key": "chest-a20-ぬ",
+      "fast": false,
+      "light": 37,
+      "ink": 3615,
+      "tinted": 0,
+      "changed": 33252
+    },
+    {
+      "key": "chest-a20-な",
+      "fast": false,
+      "light": 37,
+      "ink": 2563,
+      "tinted": 0,
+      "changed": 34034
+    },
+    {
+      "key": "chest-b8-か",
+      "fast": true,
+      "light": -24,
+      "ink": 1005,
+      "tinted": 0,
+      "changed": 36633
+    },
+    {
+      "key": "chest-b8-k",
+      "fast": true,
+      "light": -24,
+      "ink": 4373,
+      "tinted": 0,
+      "changed": 33075
+    },
+    {
+      "key": "chest-b8-か-2",
+      "fast": true,
+      "light": -24,
+      "ink": 1007,
+      "tinted": 0,
+      "changed": 36631
+    },
+    {
+      "key": "chest-b8-l",
+      "fast": true,
+      "light": -24,
+      "ink": 4378,
+      "tinted": 0,
+      "changed": 33070
+    },
+    {
+      "key": "chest-b8-o",
+      "fast": false,
+      "light": 37,
+      "ink": 1508,
+      "tinted": 0,
+      "changed": 36130
+    },
+    {
+      "key": "chest-b7-は",
+      "fast": true,
+      "light": -24,
+      "ink": 4791,
+      "tinted": 0,
+      "changed": 30705
+    },
+    {
+      "key": "chest-b7-は-2",
+      "fast": true,
+      "light": -24,
+      "ink": 4856,
+      "tinted": 0,
+      "changed": 30793
+    },
+    {
+      "key": "chest-b4-と",
+      "fast": true,
+      "light": -24,
+      "ink": 1293,
+      "tinted": 0,
+      "changed": 31329
+    },
+    {
+      "key": "chest-b4-と-2",
+      "fast": true,
+      "light": -24,
+      "ink": 1298,
+      "tinted": 0,
+      "changed": 31324
+    },
+    {
+      "key": "backpack-g10-の",
+      "fast": false,
+      "light": 37,
+      "ink": 5282,
+      "tinted": 0,
+      "changed": 32356
+    },
+    {
+      "key": "backpack-g10-う",
+      "fast": false,
+      "light": 37,
+      "ink": 2172,
+      "tinted": 0,
+      "changed": 34911
+    },
+    {
+      "key": "backpack-g10-う-2",
+      "fast": true,
+      "light": -24,
+      "ink": 2169,
+      "tinted": 0,
+      "changed": 34914
+    },
+    {
+      "key": "backpack-g11-1-か",
+      "fast": true,
+      "light": -24,
+      "ink": 1140,
+      "tinted": 0,
+      "changed": 36498
+    },
+    {
+      "key": "backpack-g11-2-か",
+      "fast": true,
+      "light": -24,
+      "ink": 1140,
+      "tinted": 0,
+      "changed": 36498
+    },
+    {
+      "key": "waist-e15-し",
+      "fast": false,
+      "light": 37,
+      "ink": 1860,
+      "tinted": 0,
+      "changed": 24564
+    },
+    {
+      "key": "waist-e14-ね",
+      "fast": false,
+      "light": 37,
+      "ink": 1001,
+      "tinted": 0,
+      "changed": 28987
+    },
+    {
+      "key": "right-arm-f13-i",
+      "fast": false,
+      "light": 37,
+      "ink": 4173,
+      "tinted": 0,
+      "changed": 31935
+    },
+    {
+      "key": "right-arm-f13-h",
+      "fast": false,
+      "light": 37,
+      "ink": 3274,
+      "tinted": 0,
+      "changed": 34323
+    },
+    {
+      "key": "right-arm-f13-く",
+      "fast": true,
+      "light": -24,
+      "ink": 2366,
+      "tinted": 0,
+      "changed": 35272
+    },
+    {
+      "key": "right-arm-f10-お",
+      "fast": false,
+      "light": 37,
+      "ink": 1766,
+      "tinted": 0,
+      "changed": 34850
+    },
+    {
+      "key": "right-arm-f10-せ",
+      "fast": true,
+      "light": -24,
+      "ink": 2303,
+      "tinted": 0,
+      "changed": 35335
+    },
+    {
+      "key": "right-arm-e1-い",
+      "fast": true,
+      "light": -24,
+      "ink": 1115,
+      "tinted": 0,
+      "changed": 36523
+    },
+    {
+      "key": "right-arm-e2-き",
+      "fast": true,
+      "light": -24,
+      "ink": 5207,
+      "tinted": 0,
+      "changed": 32431
+    },
+    {
+      "key": "right-arm-g3-す",
+      "fast": true,
+      "light": -24,
+      "ink": 2584,
+      "tinted": 0,
+      "changed": 31770
+    },
+    {
+      "key": "left-arm-f13-b",
+      "fast": false,
+      "light": 37,
+      "ink": 2221,
+      "tinted": 0,
+      "changed": 19715
+    },
+    {
+      "key": "left-arm-f13-h",
+      "fast": true,
+      "light": -24,
+      "ink": 3274,
+      "tinted": 0,
+      "changed": 32391
+    },
+    {
+      "key": "left-arm-f13-i",
+      "fast": true,
+      "light": -24,
+      "ink": 4173,
+      "tinted": 0,
+      "changed": 31935
+    },
+    {
+      "key": "left-arm-f13-く",
+      "fast": true,
+      "light": -24,
+      "ink": 2366,
+      "tinted": 0,
+      "changed": 35272
+    },
+    {
+      "key": "left-arm-f10-お",
+      "fast": true,
+      "light": -24,
+      "ink": 1765,
+      "tinted": 0,
+      "changed": 34851
+    },
+    {
+      "key": "left-arm-f10-そ",
+      "fast": true,
+      "light": -24,
+      "ink": 2292,
+      "tinted": 0,
+      "changed": 35346
+    },
+    {
+      "key": "left-arm-e1-あ",
+      "fast": true,
+      "light": -24,
+      "ink": 1125,
+      "tinted": 0,
+      "changed": 36513
+    },
+    {
+      "key": "left-arm-e2-き",
+      "fast": true,
+      "light": -24,
+      "ink": 5205,
+      "tinted": 0,
+      "changed": 32433
+    },
+    {
+      "key": "left-arm-g4-す",
+      "fast": true,
+      "light": -24,
+      "ink": 2584,
+      "tinted": 0,
+      "changed": 31770
+    },
+    {
+      "key": "right-leg-f6-し",
+      "fast": true,
+      "light": -24,
+      "ink": 1499,
+      "tinted": 0,
+      "changed": 36139
+    },
+    {
+      "key": "right-leg-f5-え",
+      "fast": true,
+      "light": -24,
+      "ink": 709,
+      "tinted": 0,
+      "changed": 32823
+    },
+    {
+      "key": "right-leg-f5-そ",
+      "fast": true,
+      "light": -24,
+      "ink": 2212,
+      "tinted": 0,
+      "changed": 35426
+    },
+    {
+      "key": "right-leg-f9-に",
+      "fast": true,
+      "light": -24,
+      "ink": 3522,
+      "tinted": 0,
+      "changed": 33938
+    },
+    {
+      "key": "right-leg-f12-き",
+      "fast": true,
+      "light": -24,
+      "ink": 3371,
+      "tinted": 0,
+      "changed": 33024
+    },
+    {
+      "key": "right-leg-f12-そ",
+      "fast": true,
+      "light": -24,
+      "ink": 2548,
+      "tinted": 0,
+      "changed": 31794
+    },
+    {
+      "key": "right-leg-e6-い",
+      "fast": true,
+      "light": -24,
+      "ink": 2273,
+      "tinted": 0,
+      "changed": 33229
+    },
+    {
+      "key": "left-leg-f8-し",
+      "fast": true,
+      "light": -24,
+      "ink": 1503,
+      "tinted": 0,
+      "changed": 36135
+    },
+    {
+      "key": "left-leg-f7-え",
+      "fast": true,
+      "light": -24,
+      "ink": 705,
+      "tinted": 0,
+      "changed": 32827
+    },
+    {
+      "key": "left-leg-f7-せ",
+      "fast": true,
+      "light": -24,
+      "ink": 2202,
+      "tinted": 0,
+      "changed": 34081
+    },
+    {
+      "key": "left-leg-f9-に",
+      "fast": true,
+      "light": -24,
+      "ink": 3520,
+      "tinted": 0,
+      "changed": 33940
+    },
+    {
+      "key": "left-leg-f12-き",
+      "fast": true,
+      "light": -24,
+      "ink": 3372,
+      "tinted": 0,
+      "changed": 33023
+    },
+    {
+      "key": "left-leg-f12-せ",
+      "fast": true,
+      "light": -24,
+      "ink": 2531,
+      "tinted": 0,
+      "changed": 31775
+    },
+    {
+      "key": "left-leg-e5-あ",
+      "fast": true,
+      "light": -24,
+      "ink": 2287,
+      "tinted": 0,
+      "changed": 33215
+    },
+    {
+      "key": "right-foot-a16-う",
+      "fast": true,
+      "light": -24,
+      "ink": 7527,
+      "tinted": 0,
+      "changed": 30111
+    },
+    {
+      "key": "right-foot-a16-さ",
+      "fast": true,
+      "light": -24,
+      "ink": 2446,
+      "tinted": 0,
+      "changed": 25769
+    },
+    {
+      "key": "right-foot-a14-つ",
+      "fast": true,
+      "light": -24,
+      "ink": 2327,
+      "tinted": 0,
+      "changed": 32050
+    },
+    {
+      "key": "right-foot-a15-さ",
+      "fast": true,
+      "light": -24,
+      "ink": 2477,
+      "tinted": 0,
+      "changed": 10929
+    },
+    {
+      "key": "right-foot-a15-ぬ",
+      "fast": true,
+      "light": -24,
+      "ink": 3606,
+      "tinted": 0,
+      "changed": 9844
+    },
+    {
+      "key": "right-foot-a15-な",
+      "fast": true,
+      "light": -24,
+      "ink": 2512,
+      "tinted": 0,
+      "changed": 16914
+    },
+    {
+      "key": "right-foot-e3-お",
+      "fast": true,
+      "light": -24,
+      "ink": 1777,
+      "tinted": 0,
+      "changed": 33523
+    },
+    {
+      "key": "right-foot-f2-あ",
+      "fast": true,
+      "light": -24,
+      "ink": 3035,
+      "tinted": 0,
+      "changed": 32911
+    },
+    {
+      "key": "left-foot-a16-う",
+      "fast": true,
+      "light": -24,
+      "ink": 7527,
+      "tinted": 0,
+      "changed": 30111
+    },
+    {
+      "key": "left-foot-a16-け",
+      "fast": true,
+      "light": -24,
+      "ink": 2443,
+      "tinted": 0,
+      "changed": 7876
+    },
+    {
+      "key": "left-foot-a14-つ",
+      "fast": true,
+      "light": -24,
+      "ink": 2272,
+      "tinted": 0,
+      "changed": 32111
+    },
+    {
+      "key": "left-foot-a15-け",
+      "fast": true,
+      "light": -24,
+      "ink": 2578,
+      "tinted": 0,
+      "changed": 8400
+    },
+    {
+      "key": "left-foot-e3-お",
+      "fast": true,
+      "light": -24,
+      "ink": 1766,
+      "tinted": 0,
+      "changed": 33534
+    },
+    {
+      "key": "left-foot-f2-い",
+      "fast": true,
+      "light": -24,
+      "ink": 3042,
+      "tinted": 0,
+      "changed": 32904
+    },
+    {
+      "key": "core-a12-た",
+      "fast": true,
+      "light": -24,
+      "ink": 2610,
+      "tinted": 0,
+      "changed": 34905
+    },
+    {
+      "key": "core-d12-く",
+      "fast": true,
+      "light": -24,
+      "ink": 5157,
+      "tinted": 0,
+      "changed": 31859
+    },
+    {
+      "key": "core-a11-た",
+      "fast": true,
+      "light": -24,
+      "ink": 2610,
+      "tinted": 0,
+      "changed": 34905
+    },
+    {
+      "key": "core-d13-く",
+      "fast": true,
+      "light": -24,
+      "ink": 5157,
+      "tinted": 0,
+      "changed": 31859
+    },
+    {
+      "key": "core-a8-m",
+      "fast": false,
+      "light": 37,
+      "ink": 4374,
+      "tinted": 0,
+      "changed": 25462
+    },
+    {
+      "key": "core-a8-n",
+      "fast": false,
+      "light": 37,
+      "ink": 4375,
+      "tinted": 0,
+      "changed": 25392
+    },
+    {
+      "key": "core-b1-こ",
+      "fast": true,
+      "light": -24,
+      "ink": 3489,
+      "tinted": 0,
+      "changed": 28415
+    },
+    {
+      "key": "shield-d22-ふ",
+      "fast": true,
+      "light": -24,
+      "ink": 3707,
+      "tinted": 0,
+      "changed": 33931
+    },
+    {
+      "key": "shield-d22-ひ",
+      "fast": false,
+      "light": 37,
+      "ink": 3660,
+      "tinted": 0,
+      "changed": 33978
+    },
+    {
+      "key": "shield-d22-ち",
+      "fast": false,
+      "light": 37,
+      "ink": 1579,
+      "tinted": 0,
+      "changed": 36059
+    },
+    {
+      "key": "shield-d22-て",
+      "fast": true,
+      "light": -24,
+      "ink": 2994,
+      "tinted": 0,
+      "changed": 34644
+    },
+    {
+      "key": "rifle-k20-a",
+      "fast": false,
+      "light": 37,
+      "ink": 2221,
+      "tinted": 0,
+      "changed": 17723
+    },
+    {
+      "key": "rifle-k20-f",
+      "fast": false,
+      "light": 37,
+      "ink": 999,
+      "tinted": 0,
+      "changed": 19119
+    },
+    {
+      "key": "napalm-g14-e",
+      "fast": true,
+      "light": -24,
+      "ink": 1549,
+      "tinted": 0,
+      "changed": 36089
+    },
+    {
+      "key": "bazooka-d1-b",
+      "fast": true,
+      "light": -24,
+      "ink": 2264,
+      "tinted": 0,
+      "changed": 28963
+    },
+    {
+      "key": "bazooka-d1-g",
+      "fast": true,
+      "light": -24,
+      "ink": 1673,
+      "tinted": 0,
+      "changed": 21674
+    },
+    {
+      "key": "bazooka-k19-c",
+      "fast": true,
+      "light": -24,
+      "ink": 2178,
+      "tinted": 0,
+      "changed": 35460
+    },
+    {
+      "key": "bazooka-k8-d",
+      "fast": true,
+      "light": -24,
+      "ink": 1603,
+      "tinted": 0,
+      "changed": 31751
+    },
+    {
+      "key": "sabers-d3-1-お",
+      "fast": false,
+      "light": 37,
+      "ink": 909,
+      "tinted": 0,
+      "changed": 23499
+    },
+    {
+      "key": "sabers-d3-2-お",
+      "fast": false,
+      "light": 37,
+      "ink": 912,
+      "tinted": 0,
+      "changed": 23496
+    },
+    {
+      "key": "shield-a17-a",
+      "fast": false,
+      "light": 37,
+      "ink": 2221,
+      "tinted": 0,
+      "changed": 34448
+    }
+  ],
+  "scenes": [
+    {
+      "name": "front",
+      "filled": 5268,
+      "swing": 13.889331814730449,
+      "shadow": 1227,
+      "before": 1012,
+      "after": 1012
+    },
+    {
+      "name": "chest",
+      "filled": 32853,
+      "swing": 14.148753538489636,
+      "shadow": 4145,
+      "before": 129,
+      "after": 121
+    },
+    {
+      "name": "eye",
+      "filled": 37638,
+      "swing": 13.157686380785377,
+      "shadow": 10215,
+      "before": 41,
+      "after": 29
+    },
+    {
+      "name": "waist",
+      "filled": 35423,
+      "swing": 8.510412255690747,
+      "shadow": 5787,
+      "before": 103,
+      "after": 95
+    },
+    {
+      "name": "clear crystal",
+      "filled": 464,
+      "swing": 12.951149425287356,
+      "shadow": 3,
+      "before": 17,
+      "after": 17
+    },
+    {
+      "name": "clear canopy",
+      "filled": 27629,
+      "swing": 13.914606633127029,
+      "shadow": 4471,
+      "before": 91,
+      "after": 80
+    },
+    {
+      "name": "swords",
+      "filled": 657,
+      "swing": 16.966007102993405,
+      "shadow": 18,
+      "before": 12,
+      "after": 12
+    },
+    {
+      "name": "rifle",
+      "filled": 21465,
+      "swing": 8.613184253435826,
+      "shadow": 2670,
+      "before": 42,
+      "after": 37
+    },
+    {
+      "name": "ankle",
+      "filled": 24570,
+      "swing": 19.248853615520282,
+      "shadow": 3790,
+      "before": 93,
+      "after": 90
+    },
+    {
+      "name": "suspension",
+      "filled": 15755,
+      "swing": 11.805543213794563,
+      "shadow": 2340,
+      "before": 45,
+      "after": 32
+    }
+  ]
+}

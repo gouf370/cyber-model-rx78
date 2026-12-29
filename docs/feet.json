@@ -1,0 +1,95 @@
+{
+  "steps": 101,
+  "degrees": {
+    "arch": 21.085,
+    "toe": -24.817,
+    "heel": 21.173,
+    "cuff": -16.892,
+    "lift": -10.908,
+    "rearPitch": 10.852,
+    "rearHeel": 11.346,
+    "bank": 9.78,
+    "ankle": 12.236
+  },
+  "paths": [
+    {
+      "name": "Ankle",
+      "steps": 101,
+      "pairs": 1404910,
+      "broad": 40646,
+      "hits": []
+    },
+    {
+      "name": "Toe",
+      "steps": 101,
+      "pairs": 1404910,
+      "broad": 38272,
+      "hits": []
+    },
+    {
+      "name": "Arch",
+      "steps": 101,
+      "pairs": 1404910,
+      "broad": 40482,
+      "hits": []
+    },
+    {
+      "name": "Heel",
+      "steps": 101,
+      "pairs": 1404910,
+      "broad": 39354,
+      "hits": []
+    },
+    {
+      "name": "Cuff",
+      "steps": 101,
+      "pairs": 1404910,
+      "broad": 38564,
+      "hits": []
+    },
+    {
+      "name": "all",
+      "steps": 101,
+      "pairs": 1404910,
+      "broad": 43864,
+      "hits": []
+    },
+    {
+      "name": "opposed",
+      "steps": 101,
+      "pairs": 1404910,
+      "broad": 44032,
+      "hits": []
+    },
+    {
+      "name": "both knees",
+      "steps": 101,
+      "pairs": 1404910,
+      "broad": 46112,
+      "hits": []
+    },
+    {
+      "name": "opposite knees",
+      "steps": 101,
+      "pairs": 1404910,
+      "broad": 46850,
+      "hits": []
+    },
+    {
+      "name": "all endpoints at maximum bend",
+      "steps": 32,
+      "pairs": 445120,
+      "broad": 15680,
+      "hits": []
+    }
+  ],
+  "maxPinError": 4.4938668397781776e-14,
+  "maxRodError": 3.552713678800501e-14,
+  "minInsertion": 2.1882581969160846,
+  "minHeadClearance": 3.111814522282772,
+  "guards": {
+    "poses": 484,
+    "pairs": 71148,
+    "hits": []
+  }
+}

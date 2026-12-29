@@ -1,0 +1,54 @@
+{
+  "steps": 101,
+  "degrees": [
+    72.5,
+    78
+  ],
+  "paths": [
+    {
+      "name": "both knees",
+      "pairs": 1355925,
+      "broad": 46621,
+      "hits": []
+    },
+    {
+      "name": "alternate knees",
+      "pairs": 1295325,
+      "broad": 14041,
+      "hits": []
+    },
+    {
+      "name": "skirt",
+      "pairs": 923241,
+      "broad": 14782,
+      "hits": []
+    },
+    {
+      "name": "sideSkirt",
+      "pairs": 923241,
+      "broad": 15160,
+      "hits": []
+    },
+    {
+      "name": "rearSkirt",
+      "pairs": 923241,
+      "broad": 14500,
+      "hits": []
+    },
+    {
+      "name": "heat",
+      "pairs": 923241,
+      "broad": 14408,
+      "hits": []
+    },
+    {
+      "name": "skirts and hatch",
+      "pairs": 923241,
+      "broad": 15926,
+      "hits": []
+    }
+  ],
+  "maxPinError": 2.858349979033354e-14,
+  "maxFollowerError": 1.3873790429220374e-14,
+  "minInsertion": 0.9539037028484962
+}

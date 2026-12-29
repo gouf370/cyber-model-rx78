@@ -1,0 +1,3554 @@
+{
+ "head-d20-え": {
+  "id": "え",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.201,
+   0.154,
+   0.2433,
+   1.0988
+  ],
+  "warnings": 0,
+  "reasons": {
+   "limit": 1217,
+   "slope": 105,
+   "break": 40
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "bottom": 0.1393
+   },
+   "minGapToWarning": 0.1393
+  },
+  "final": [
+   0.2,
+   0.15,
+   0.2,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "head-d19-え": {
+  "id": "え",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.154,
+   0.201,
+   0.2433,
+   1.0988
+  ],
+  "warnings": 0,
+  "reasons": {
+   "limit": 1217,
+   "slope": 105,
+   "break": 40
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "bottom": 0.1393
+   },
+   "minGapToWarning": 0.1393
+  },
+  "final": [
+   0.15,
+   0.2,
+   0.2,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "chest-a13-こ": {
+  "id": "こ",
+  "pigment": [
+   -2.0021,
+   2.0079,
+   -0.7722,
+   0.7366
+  ],
+  "whole": [
+   -2.9971,
+   3.0029,
+   -1.7178,
+   1.6822
+  ],
+  "span": [
+   0.995,
+   0.995,
+   0.9456,
+   0.9456
+  ],
+  "grid": [
+   108,
+   63
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   0.995,
+   0.995,
+   0.9456,
+   0.9456
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 1
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "right": 0.1372
+   },
+   "minGapToWarning": 0.1372
+  },
+  "final": [
+   0.995,
+   0.995,
+   0.9456,
+   0.9456
+  ],
+  "trimmed": false
+ },
+ "chest-a20-か": {
+  "id": "か",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "trimmed": false
+ },
+ "chest-a20-す": {
+  "id": "す",
+  "pigment": [
+   -1.92,
+   1.92,
+   -0.4933,
+   0.4687
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.5123,
+   1.4877
+  ],
+  "span": [
+   1.08,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 16
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.767
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "chest-a20-ぬ": {
+  "id": "ぬ",
+  "pigment": [
+   -1.115,
+   1.115,
+   -1.113,
+   1.0685
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -2.4782,
+   1.9218
+  ],
+  "span": [
+   1.135,
+   1.135,
+   1.3652,
+   0.8532
+  ],
+  "grid": [
+   82,
+   81
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.135,
+   0.577,
+   0.6197,
+   0.8532
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 1066,
+   "break": 82,
+   "print": 45
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.3057
+  },
+  "final": [
+   0.41,
+   0.241,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "chest-a20-な": {
+  "id": "な",
+  "pigment": [
+   -1.16,
+   1.16,
+   -1.0775,
+   1.1366
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.9705,
+   2.0295
+  ],
+  "span": [
+   1.09,
+   1.09,
+   0.893,
+   0.893
+  ],
+  "grid": [
+   82,
+   74
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.53,
+   0.624,
+   0.5493,
+   0.893
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 337,
+   "break": 78,
+   "slope": 338,
+   "print": 55
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.3502
+  },
+  "final": [
+   0.254,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "chest-b8-か": {
+  "id": "か",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "trimmed": false
+ },
+ "chest-b8-か-2": {
+  "id": "か",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "trimmed": false
+ },
+ "chest-b7-は": {
+  "id": "は",
+  "pigment": [
+   -1.565,
+   1.565,
+   -0.9558,
+   0.8348
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.9605,
+   1.8395
+  ],
+  "span": [
+   0.935,
+   0.935,
+   1.0047,
+   1.0047
+  ],
+  "grid": [
+   91,
+   70
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.935,
+   0.389,
+   1.0047,
+   1.0047
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 79,
+   "missing": 605
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "right": 0.1626
+   },
+   "minGapToWarning": 0.1626
+  },
+  "final": [
+   0.41,
+   0.35,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "chest-b7-は-2": {
+  "id": "は",
+  "pigment": [
+   -1.565,
+   1.565,
+   -0.9558,
+   0.8348
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.9605,
+   1.8395
+  ],
+  "span": [
+   0.935,
+   0.935,
+   1.0047,
+   1.0047
+  ],
+  "grid": [
+   91,
+   70
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.342,
+   0.935,
+   1.0047,
+   1.0047
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 605,
+   "slope": 79,
+   "break": 62
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "left": 0.1549
+   },
+   "minGapToWarning": 0.1549
+  },
+  "final": [
+   0.3,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "chest-b4-と": {
+  "id": "と",
+  "pigment": [
+   -1.16,
+   1.16,
+   -0.9383,
+   0.9311
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -2.0036,
+   1.9964
+  ],
+  "span": [
+   1.09,
+   1.09,
+   1.0653,
+   1.0653
+  ],
+  "grid": [
+   82,
+   74
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.09,
+   0.389,
+   0.9514,
+   1.0653
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 36,
+   "missing": 105
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.573
+  },
+  "final": [
+   0.41,
+   0.35,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "chest-b4-と-2": {
+  "id": "と",
+  "pigment": [
+   -1.16,
+   1.16,
+   -0.9383,
+   0.9311
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -2.0036,
+   1.9964
+  ],
+  "span": [
+   1.09,
+   1.09,
+   1.0653,
+   1.0653
+  ],
+  "grid": [
+   82,
+   74
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.389,
+   1.09,
+   0.9514,
+   1.0653
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 105,
+   "slope": 36
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.573
+  },
+  "final": [
+   0.35,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "backpack-g10-の": {
+  "id": "の",
+  "pigment": [
+   -1.52,
+   1.52,
+   -0.8557,
+   0.8557
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.9,
+   1.9
+  ],
+  "span": [
+   0.98,
+   0.98,
+   1.0443,
+   1.0443
+  ],
+  "grid": [
+   91,
+   70
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.98,
+   0.577,
+   1.0443,
+   0.5822
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 329,
+   "break": 20,
+   "missing": 531
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.263
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "backpack-g10-う": {
+  "id": "う",
+  "pigment": [
+   -1.48,
+   1.48,
+   -0.7512,
+   0.3593
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.6959,
+   1.3041
+  ],
+  "span": [
+   1.02,
+   1.02,
+   0.9447,
+   0.9447
+  ],
+  "grid": [
+   91,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.02,
+   1.02,
+   0.9447,
+   0.9447
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.02,
+   1.02,
+   0.9447,
+   0.9447
+  ],
+  "trimmed": false
+ },
+ "backpack-g10-う-2": {
+  "id": "う",
+  "pigment": [
+   -1.48,
+   1.48,
+   -0.7512,
+   0.3593
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.6959,
+   1.3041
+  ],
+  "span": [
+   1.02,
+   1.02,
+   0.9447,
+   0.9447
+  ],
+  "grid": [
+   91,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.02,
+   1.02,
+   0.9447,
+   0.9447
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.02,
+   1.02,
+   0.9447,
+   0.9447
+  ],
+  "trimmed": false
+ },
+ "backpack-g11-1-か": {
+  "id": "か",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "trimmed": false
+ },
+ "backpack-g11-2-か": {
+  "id": "か",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "trimmed": false
+ },
+ "waist-e15-し": {
+  "id": "し",
+  "pigment": [
+   -1.92,
+   1.92,
+   -0.4933,
+   0.4687
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.5123,
+   1.4877
+  ],
+  "span": [
+   1.08,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.154,
+   1.08,
+   1.019,
+   0.6778
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 818,
+   "slope": 196
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "left": 0.1008
+   },
+   "minGapToWarning": 0.1008
+  },
+  "final": [
+   0.15,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "waist-e14-ね": {
+  "id": "ね",
+  "pigment": [
+   -1.34,
+   1.34,
+   -1.4858,
+   1.515
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -2.9854,
+   3.0146
+  ],
+  "span": [
+   1.16,
+   1.16,
+   1.4996,
+   1.4996
+  ],
+  "grid": [
+   91,
+   108
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.16,
+   1.16,
+   1.4996,
+   1.4996
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.16,
+   1.16,
+   1.4996,
+   1.4996
+  ],
+  "trimmed": false
+ },
+ "right-arm-f13-く": {
+  "id": "く",
+  "pigment": [
+   -1.44,
+   1.44,
+   -0.7839,
+   0.758
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.763,
+   1.737
+  ],
+  "span": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "trimmed": false
+ },
+ "right-arm-f10-お": {
+  "id": "お",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.953,
+   1.035,
+   0.8707,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 402,
+   "slope": 166
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.6137
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-arm-f10-せ": {
+  "id": "せ",
+  "pigment": [
+   -2.3102,
+   2.3098,
+   -0.5136,
+   0.521
+  ],
+  "whole": [
+   -2.8202,
+   3.1798,
+   -1.4963,
+   1.5037
+  ],
+  "span": [
+   0.51,
+   0.87,
+   0.9827,
+   0.9827
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   0.51,
+   0.87,
+   0.9827,
+   0.9827
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   0.51,
+   0.87,
+   0.9827,
+   0.9827
+  ],
+  "trimmed": false
+ },
+ "right-arm-e1-い": {
+  "id": "い",
+  "pigment": [
+   -1.475,
+   1.475,
+   -0.7511,
+   0.8573
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.6969,
+   1.8031
+  ],
+  "span": [
+   1.025,
+   1.025,
+   0.9458,
+   0.9458
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.025,
+   1.025,
+   0.9458,
+   0.9458
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.025,
+   1.025,
+   0.9458,
+   0.9458
+  ],
+  "trimmed": false
+ },
+ "right-arm-e2-き": {
+  "id": "き",
+  "pigment": [
+   -1.44,
+   1.44,
+   -0.758,
+   0.7839
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.737,
+   1.763
+  ],
+  "span": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.06,
+   1.06,
+   0.979,
+   0.8069
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 32,
+   "missing": 212
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.7729
+  },
+  "final": [
+   0.15,
+   0.15,
+   0.13,
+   0.13
+  ],
+  "trimmed": true
+ },
+ "right-arm-g3-す": {
+  "id": "す",
+  "pigment": [
+   -1.92,
+   1.92,
+   -0.4933,
+   0.4687
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.5123,
+   1.4877
+  ],
+  "span": [
+   1.08,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.08,
+   1.08,
+   0.7348,
+   1.019
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 216,
+   "limit": 108,
+   "slope": 324
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.4208
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "left-arm-f13-く": {
+  "id": "く",
+  "pigment": [
+   -1.44,
+   1.44,
+   -0.7839,
+   0.758
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.763,
+   1.737
+  ],
+  "span": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "trimmed": false
+ },
+ "left-arm-f10-お": {
+  "id": "お",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.953,
+   1.035,
+   0.8707,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 402,
+   "slope": 166
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.6137
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "left-arm-f10-そ": {
+  "id": "そ",
+  "pigment": [
+   -2.3098,
+   2.3102,
+   -0.5136,
+   0.521
+  ],
+  "whole": [
+   -2.7158,
+   3.2842,
+   -1.4963,
+   1.5037
+  ],
+  "span": [
+   0.406,
+   0.974,
+   0.9827,
+   0.9827
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   0.406,
+   0.974,
+   0.9827,
+   0.9827
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   0.406,
+   0.974,
+   0.9827,
+   0.9827
+  ],
+  "trimmed": false
+ },
+ "left-arm-e1-あ": {
+  "id": "あ",
+  "pigment": [
+   -1.475,
+   1.475,
+   -0.7511,
+   0.8573
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.6969,
+   1.8031
+  ],
+  "span": [
+   1.025,
+   1.025,
+   0.9458,
+   0.9458
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.025,
+   1.025,
+   0.9458,
+   0.9458
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.025,
+   1.025,
+   0.9458,
+   0.9458
+  ],
+  "trimmed": false
+ },
+ "left-arm-e2-き": {
+  "id": "き",
+  "pigment": [
+   -1.44,
+   1.44,
+   -0.758,
+   0.7839
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.737,
+   1.763
+  ],
+  "span": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.06,
+   1.06,
+   0.979,
+   0.8069
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 32,
+   "missing": 212
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.7729
+  },
+  "final": [
+   0.15,
+   0.15,
+   0.13,
+   0.13
+  ],
+  "trimmed": true
+ },
+ "left-arm-g4-す": {
+  "id": "す",
+  "pigment": [
+   -1.92,
+   1.92,
+   -0.4933,
+   0.4687
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.5123,
+   1.4877
+  ],
+  "span": [
+   1.08,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.08,
+   1.08,
+   0.7348,
+   1.019
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 216,
+   "limit": 108,
+   "slope": 324
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.4208
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-leg-f6-し": {
+  "id": "し",
+  "pigment": [
+   -1.92,
+   1.92,
+   -0.4933,
+   0.4687
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.5123,
+   1.4877
+  ],
+  "span": [
+   1.08,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.08,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.08,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "trimmed": false
+ },
+ "right-leg-f5-え": {
+  "id": "え",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "trimmed": false
+ },
+ "right-leg-f5-そ": {
+  "id": "そ",
+  "pigment": [
+   -2.3098,
+   2.3102,
+   -0.5136,
+   0.521
+  ],
+  "whole": [
+   -2.7158,
+   3.2842,
+   -1.4963,
+   1.5037
+  ],
+  "span": [
+   0.406,
+   0.974,
+   0.9827,
+   0.9827
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   0.406,
+   0.974,
+   0.9827,
+   0.9827
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   0.406,
+   0.974,
+   0.9827,
+   0.9827
+  ],
+  "trimmed": false
+ },
+ "right-leg-f9-に": {
+  "id": "に",
+  "pigment": [
+   -1.03,
+   1.03,
+   -0.797,
+   0.7367
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.7802,
+   1.7198
+  ],
+  "span": [
+   1.22,
+   1.22,
+   0.9832,
+   0.9832
+  ],
+  "grid": [
+   82,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.22,
+   1.047,
+   0.8687,
+   0.9832
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 4,
+   "slope": 167,
+   "break": 32,
+   "limit": 83
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.6125
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-leg-f12-き": {
+  "id": "き",
+  "pigment": [
+   -1.44,
+   1.44,
+   -0.758,
+   0.7839
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.737,
+   1.763
+  ],
+  "span": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.06,
+   1.06,
+   0.979,
+   0.6914
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 66,
+   "missing": 325
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.3774
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-leg-f12-そ": {
+  "id": "そ",
+  "pigment": [
+   -2.3098,
+   2.3102,
+   -0.5136,
+   0.521
+  ],
+  "whole": [
+   -2.7158,
+   3.2842,
+   -1.4963,
+   1.5037
+  ],
+  "span": [
+   0.406,
+   0.974,
+   0.9827,
+   0.9827
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.406,
+   0.859,
+   0.9267,
+   0.9827
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 134,
+   "offset": 7
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.6127
+  },
+  "final": [
+   0.4,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-leg-e6-い": {
+  "id": "い",
+  "pigment": [
+   -1.475,
+   1.475,
+   -0.7511,
+   0.8573
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.6969,
+   1.8031
+  ],
+  "span": [
+   1.025,
+   1.025,
+   0.9458,
+   0.9458
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.201,
+   0.906,
+   0.9458,
+   0.1965
+  ],
+  "warnings": 0,
+  "reasons": {
+   "offset": 10,
+   "slope": 109,
+   "missing": 350,
+   "break": 21
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "top": 0.1625
+   },
+   "minGapToWarning": 0.1625
+  },
+  "final": [
+   0.15,
+   0.15,
+   0.13,
+   0.13
+  ],
+  "trimmed": true
+ },
+ "left-leg-f8-し": {
+  "id": "し",
+  "pigment": [
+   -1.92,
+   1.92,
+   -0.4933,
+   0.4687
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.5123,
+   1.4877
+  ],
+  "span": [
+   1.08,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.08,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.08,
+   1.08,
+   1.019,
+   1.019
+  ],
+  "trimmed": false
+ },
+ "left-leg-f7-え": {
+  "id": "え",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "trimmed": false
+ },
+ "left-leg-f7-せ": {
+  "id": "せ",
+  "pigment": [
+   -2.3102,
+   2.3098,
+   -0.5136,
+   0.521
+  ],
+  "whole": [
+   -2.8202,
+   3.1798,
+   -1.4963,
+   1.5037
+  ],
+  "span": [
+   0.51,
+   0.87,
+   0.9827,
+   0.9827
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   0.51,
+   0.87,
+   0.9827,
+   0.9827
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   0.51,
+   0.87,
+   0.9827,
+   0.9827
+  ],
+  "trimmed": false
+ },
+ "left-leg-f9-に": {
+  "id": "に",
+  "pigment": [
+   -1.03,
+   1.03,
+   -0.797,
+   0.7367
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.7802,
+   1.7198
+  ],
+  "span": [
+   1.22,
+   1.22,
+   0.9832,
+   0.9832
+  ],
+  "grid": [
+   82,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.953,
+   1.22,
+   0.8687,
+   0.9832
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 167,
+   "missing": 4,
+   "break": 52,
+   "limit": 83
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.6125
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "left-leg-f12-き": {
+  "id": "き",
+  "pigment": [
+   -1.44,
+   1.44,
+   -0.758,
+   0.7839
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.737,
+   1.763
+  ],
+  "span": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.06,
+   1.06,
+   0.979,
+   0.6914
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 66,
+   "missing": 325
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.3774
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "left-leg-f12-せ": {
+  "id": "せ",
+  "pigment": [
+   -2.3102,
+   2.3098,
+   -0.5136,
+   0.521
+  ],
+  "whole": [
+   -2.8202,
+   3.1798,
+   -1.4963,
+   1.5037
+  ],
+  "span": [
+   0.51,
+   0.87,
+   0.9827,
+   0.9827
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.51,
+   0.671,
+   0.9267,
+   0.9827
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 116,
+   "missing": 50,
+   "break": 2
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.485
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "left-leg-e5-あ": {
+  "id": "あ",
+  "pigment": [
+   -1.475,
+   1.475,
+   -0.7511,
+   0.8573
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.6969,
+   1.8031
+  ],
+  "span": [
+   1.025,
+   1.025,
+   0.9458,
+   0.9458
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.906,
+   0.201,
+   0.9458,
+   0.1965
+  ],
+  "warnings": 0,
+  "reasons": {
+   "offset": 10,
+   "slope": 109,
+   "missing": 350,
+   "break": 10
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "top": 0.1625
+   },
+   "minGapToWarning": 0.1625
+  },
+  "final": [
+   0.15,
+   0.15,
+   0.13,
+   0.13
+  ],
+  "trimmed": true
+ },
+ "right-foot-a16-う": {
+  "id": "う",
+  "pigment": [
+   -1.48,
+   1.48,
+   -0.7512,
+   0.3593
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.6959,
+   1.3041
+  ],
+  "span": [
+   1.02,
+   1.02,
+   0.9447,
+   0.9447
+  ],
+  "grid": [
+   91,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.02,
+   1.02,
+   0.8317,
+   0.9447
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 91,
+   "break": 91
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.5177
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-foot-a16-さ": {
+  "id": "さ",
+  "pigment": [
+   -1.995,
+   1.995,
+   -0.4209,
+   0.4297
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.4956,
+   1.5044
+  ],
+  "span": [
+   1.005,
+   1.005,
+   1.0747,
+   1.0747
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.005,
+   1.005,
+   0.9616,
+   1.0747
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 174,
+   "missing": 4,
+   "break": 49
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.6476
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-foot-a14-つ": {
+  "id": "つ",
+  "pigment": [
+   -1.95,
+   1.95,
+   -0.2782,
+   0.2723
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.503,
+   1.497
+  ],
+  "span": [
+   1.05,
+   1.05,
+   1.2247,
+   1.2247
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.295,
+   0.577,
+   0.8835,
+   1.2247
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 816,
+   "slope": 300,
+   "break": 54,
+   "offset": 171,
+   "limit": 27
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "left": 0.1445
+   },
+   "minGapToWarning": 0.1445
+  },
+  "final": [
+   0.25,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-foot-a15-さ": {
+  "id": "さ",
+  "pigment": [
+   -1.995,
+   1.995,
+   -0.4209,
+   0.4297
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.4956,
+   1.5044
+  ],
+  "span": [
+   1.005,
+   1.005,
+   1.0747,
+   1.0747
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.005,
+   0.389,
+   0.8475,
+   1.0747
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 376,
+   "missing": 649,
+   "break": 61
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "right": 0.1731
+   },
+   "minGapToWarning": 0.1731
+  },
+  "final": [
+   0.41,
+   0.35,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-foot-a15-ぬ": {
+  "id": "ぬ",
+  "pigment": [
+   -1.115,
+   1.115,
+   -1.113,
+   1.0685
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -2.4782,
+   1.9218
+  ],
+  "span": [
+   1.135,
+   1.135,
+   1.3652,
+   0.8532
+  ],
+  "grid": [
+   82,
+   81
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.135,
+   1.135,
+   0.5623,
+   0.8532
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 902,
+   "slope": 312,
+   "break": 1,
+   "print": 3
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.2483
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-foot-a15-な": {
+  "id": "な",
+  "pigment": [
+   -1.16,
+   1.16,
+   -1.0775,
+   1.1366
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.9705,
+   2.0295
+  ],
+  "span": [
+   1.09,
+   1.09,
+   0.893,
+   0.893
+  ],
+  "grid": [
+   82,
+   74
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.09,
+   1.09,
+   0.5493,
+   0.893
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 334,
+   "slope": 240
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.2353
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-foot-e3-お": {
+  "id": "お",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.035,
+   1.035,
+   0.9277,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 574
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.6137
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "right-foot-f2-あ": {
+  "id": "あ",
+  "pigment": [
+   -1.475,
+   1.475,
+   -0.7511,
+   0.8573
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.6969,
+   1.8031
+  ],
+  "span": [
+   1.025,
+   1.025,
+   0.9458,
+   0.9458
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.025,
+   1.025,
+   0.9458,
+   0.2542
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 214,
+   "missing": 695,
+   "break": 3
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.2202
+  },
+  "final": [
+   0.15,
+   0.15,
+   0.13,
+   0.13
+  ],
+  "trimmed": true
+ },
+ "left-foot-a16-う": {
+  "id": "う",
+  "pigment": [
+   -1.48,
+   1.48,
+   -0.7512,
+   0.3593
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.6959,
+   1.3041
+  ],
+  "span": [
+   1.02,
+   1.02,
+   0.9447,
+   0.9447
+  ],
+  "grid": [
+   91,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.02,
+   1.02,
+   0.8317,
+   0.9447
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 91,
+   "break": 91
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.5177
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "left-foot-a16-け": {
+  "id": "け",
+  "pigment": [
+   -1.995,
+   1.995,
+   -0.4209,
+   0.4297
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.4956,
+   1.5044
+  ],
+  "span": [
+   1.005,
+   1.005,
+   1.0747,
+   1.0747
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.005,
+   1.005,
+   0.9616,
+   1.0747
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 4,
+   "slope": 174,
+   "break": 46
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.6476
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "left-foot-a14-つ": {
+  "id": "つ",
+  "pigment": [
+   -1.95,
+   1.95,
+   -0.2782,
+   0.2723
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.503,
+   1.497
+  ],
+  "span": [
+   1.05,
+   1.05,
+   1.2247,
+   1.2247
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.53,
+   0.342,
+   0.8835,
+   1.2247
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 816,
+   "slope": 300,
+   "break": 13,
+   "offset": 222,
+   "limit": 27
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "right": 0.1523
+   },
+   "minGapToWarning": 0.1523
+  },
+  "final": [
+   0.41,
+   0.3,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "left-foot-a15-け": {
+  "id": "け",
+  "pigment": [
+   -1.995,
+   1.995,
+   -0.4209,
+   0.4297
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.4956,
+   1.5044
+  ],
+  "span": [
+   1.005,
+   1.005,
+   1.0747,
+   1.0747
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.342,
+   1.005,
+   0.8475,
+   1.0747
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 649,
+   "slope": 376,
+   "break": 104
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "left": 0.1652
+   },
+   "minGapToWarning": 0.1652
+  },
+  "final": [
+   0.3,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "left-foot-e3-お": {
+  "id": "お",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.035,
+   1.035,
+   0.9277,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 574
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.6137
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "left-foot-f2-い": {
+  "id": "い",
+  "pigment": [
+   -1.475,
+   1.475,
+   -0.7511,
+   0.8573
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.6969,
+   1.8031
+  ],
+  "span": [
+   1.025,
+   1.025,
+   0.9458,
+   0.9458
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.025,
+   1.025,
+   0.9458,
+   0.2542
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 214,
+   "missing": 695
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.2202
+  },
+  "final": [
+   0.15,
+   0.15,
+   0.13,
+   0.13
+  ],
+  "trimmed": true
+ },
+ "core-a12-た": {
+  "id": "た",
+  "pigment": [
+   -1.92,
+   1.92,
+   -0.5004,
+   0.553
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.4737,
+   1.5263
+  ],
+  "span": [
+   1.08,
+   1.08,
+   0.9733,
+   0.9733
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.906,
+   1.08,
+   0.8032,
+   0.9733
+  ],
+  "warnings": 0,
+  "reasons": {
+   "missing": 47,
+   "slope": 68
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.5462
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "core-d12-く": {
+  "id": "く",
+  "pigment": [
+   -1.44,
+   1.44,
+   -0.7839,
+   0.758
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.763,
+   1.737
+  ],
+  "span": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.06,
+   0.154,
+   0.8069,
+   0.172
+  ],
+  "warnings": 2,
+  "reasons": {
+   "missing": 423,
+   "slope": 242,
+   "break": 77
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "top": 0.1375,
+    "right": 0.1783
+   },
+   "minGapToWarning": 0.1375
+  },
+  "final": [
+   0.15,
+   0.15,
+   0.13,
+   0.13
+  ],
+  "trimmed": true
+ },
+ "core-a11-た": {
+  "id": "た",
+  "pigment": [
+   -1.92,
+   1.92,
+   -0.5004,
+   0.553
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.4737,
+   1.5263
+  ],
+  "span": [
+   1.08,
+   1.08,
+   0.9733,
+   0.9733
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.08,
+   0.906,
+   0.8032,
+   0.9733
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 68,
+   "missing": 47
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.5462
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "core-d13-く": {
+  "id": "く",
+  "pigment": [
+   -1.44,
+   1.44,
+   -0.7839,
+   0.758
+  ],
+  "whole": [
+   -2.5,
+   2.5,
+   -1.763,
+   1.737
+  ],
+  "span": [
+   1.06,
+   1.06,
+   0.979,
+   0.979
+  ],
+  "grid": [
+   91,
+   65
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.154,
+   1.06,
+   0.8069,
+   0.172
+  ],
+  "warnings": 2,
+  "reasons": {
+   "missing": 423,
+   "slope": 242,
+   "break": 77
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "left": 0.1783,
+    "top": 0.1375
+   },
+   "minGapToWarning": 0.1375
+  },
+  "final": [
+   0.15,
+   0.15,
+   0.13,
+   0.13
+  ],
+  "trimmed": true
+ },
+ "core-b1-こ": {
+  "id": "こ",
+  "pigment": [
+   -2.0021,
+   2.0079,
+   -0.7722,
+   0.7366
+  ],
+  "whole": [
+   -2.9971,
+   3.0029,
+   -1.7178,
+   1.6822
+  ],
+  "span": [
+   0.995,
+   0.995,
+   0.9456,
+   0.9456
+  ],
+  "grid": [
+   108,
+   63
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   0.154,
+   0.995,
+   0.193,
+   0.8886
+  ],
+  "warnings": 3,
+  "reasons": {
+   "limit": 298,
+   "slope": 133,
+   "missing": 1271,
+   "break": 20
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "bottom": 0.186,
+    "left": 0.104
+   },
+   "minGapToWarning": 0.104
+  },
+  "final": [
+   0.15,
+   0.15,
+   0.13,
+   0.13
+  ],
+  "trimmed": true
+ },
+ "shield-d22-ふ": {
+  "id": "ふ",
+  "pigment": [
+   -0.96,
+   0.96,
+   -0.9178,
+   0.8909
+  ],
+  "whole": [
+   -2.629,
+   2.371,
+   -2.0274,
+   1.5726
+  ],
+  "span": [
+   1.669,
+   1.411,
+   1.1097,
+   0.6817
+  ],
+  "grid": [
+   91,
+   67
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.59,
+   1.411,
+   0.4209,
+   0.6817
+  ],
+  "warnings": 0,
+  "reasons": {
+   "slope": 139,
+   "offset": 640,
+   "break": 65
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "bottom": 0.1069
+   },
+   "minGapToWarning": 0.1069
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.41,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "shield-d22-ひ": {
+  "id": "ひ",
+  "pigment": [
+   -0.96,
+   0.96,
+   -0.9178,
+   0.8909
+  ],
+  "whole": [
+   -2.629,
+   2.371,
+   -2.0414,
+   1.5586
+  ],
+  "span": [
+   1.669,
+   1.411,
+   1.1237,
+   0.6677
+  ],
+  "grid": [
+   91,
+   67
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1.59,
+   1.411,
+   0.4349,
+   0.6677
+  ],
+  "warnings": 0,
+  "reasons": {
+   "offset": 759,
+   "slope": 80,
+   "break": 81
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {
+    "bottom": 0.1309
+   },
+   "minGapToWarning": 0.1309
+  },
+  "final": [
+   0.41,
+   0.41,
+   0.4,
+   0.41
+  ],
+  "trimmed": true
+ },
+ "shield-d22-ち": {
+  "id": "ち",
+  "pigment": [
+   -2.11,
+   2.11,
+   -0.6331,
+   0.6151
+  ],
+  "whole": [
+   -3,
+   3,
+   -1.509,
+   1.491
+  ],
+  "span": [
+   0.89,
+   0.89,
+   0.8759,
+   0.8759
+  ],
+  "grid": [
+   108,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   0.89,
+   0.89,
+   0.8759,
+   0.8759
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   0.89,
+   0.89,
+   0.8759,
+   0.8759
+  ],
+  "trimmed": false
+ },
+ "shield-d22-て": {
+  "id": "て",
+  "pigment": [
+   -1.16,
+   1.16,
+   -0.9383,
+   0.9311
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -2.0036,
+   1.9964
+  ],
+  "span": [
+   1.09,
+   1.09,
+   1.0653,
+   1.0653
+  ],
+  "grid": [
+   82,
+   74
+  ],
+  "wholeCandidate": false,
+  "trial": [
+   1,
+   0.154,
+   0.3768,
+   1.0653
+  ],
+  "warnings": 0,
+  "reasons": {
+   "offset": 461,
+   "slope": 222,
+   "break": 105
+  },
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": 0.2836
+  },
+  "final": [
+   0.15,
+   0.15,
+   0.13,
+   0.13
+  ],
+  "trimmed": true
+ },
+ "sabers-d3-1-お": {
+  "id": "お",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "trimmed": false
+ },
+ "sabers-d3-2-お": {
+  "id": "お",
+  "pigment": [
+   -1.215,
+   1.215,
+   -0.2284,
+   0.2338
+  ],
+  "whole": [
+   -2.25,
+   2.25,
+   -1.4973,
+   1.5027
+  ],
+  "span": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "grid": [
+   82,
+   57
+  ],
+  "wholeCandidate": true,
+  "trial": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "warnings": 0,
+  "reasons": {},
+  "support": {
+   "inside": {},
+   "band": {},
+   "sides": {},
+   "minGapToWarning": null
+  },
+  "final": [
+   1.035,
+   1.035,
+   1.2689,
+   1.2689
+  ],
+  "trimmed": false
+ }
+}

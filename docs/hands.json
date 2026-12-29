@@ -1,0 +1,176 @@
+{
+  "steps": 101,
+  "paths": [
+    {
+      "view": "left-arm",
+      "path": "Elbow",
+      "pairs": 56661,
+      "broad": 14125,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "Twist",
+      "pairs": 56661,
+      "broad": 13935,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "Out",
+      "pairs": 56661,
+      "broad": 15034,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "Pitch",
+      "pairs": 56661,
+      "broad": 16589,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "Wrist",
+      "pairs": 56661,
+      "broad": 14389,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "Lean",
+      "pairs": 56661,
+      "broad": 13229,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "Tilt",
+      "pairs": 56661,
+      "broad": 12486,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "Hand",
+      "pairs": 56661,
+      "broad": 13375,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "Index",
+      "pairs": 56661,
+      "broad": 13248,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "Grip",
+      "pairs": 56661,
+      "broad": 13293,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "arc",
+      "pairs": 56661,
+      "broad": 13400,
+      "hits": []
+    },
+    {
+      "view": "left-arm",
+      "path": "mixed",
+      "pairs": 56661,
+      "broad": 17021,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "Elbow",
+      "pairs": 56661,
+      "broad": 14125,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "Twist",
+      "pairs": 56661,
+      "broad": 13935,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "Out",
+      "pairs": 56661,
+      "broad": 15034,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "Pitch",
+      "pairs": 56661,
+      "broad": 16589,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "Wrist",
+      "pairs": 56661,
+      "broad": 14389,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "Lean",
+      "pairs": 56661,
+      "broad": 13229,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "Tilt",
+      "pairs": 56661,
+      "broad": 12486,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "Hand",
+      "pairs": 56661,
+      "broad": 13375,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "Index",
+      "pairs": 56661,
+      "broad": 13248,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "Grip",
+      "pairs": 56661,
+      "broad": 13293,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "arc",
+      "pairs": 56661,
+      "broad": 13400,
+      "hits": []
+    },
+    {
+      "view": "right-arm",
+      "path": "mixed",
+      "pairs": 56661,
+      "broad": 17021,
+      "hits": []
+    }
+  ],
+  "maxPinError": 6.355287432313019e-14,
+  "maxGuideError": 4.451537480371452e-14,
+  "minOverlap": 1.4045763508452467
+}

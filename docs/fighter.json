@@ -1,0 +1,83 @@
+{
+  "steps": 101,
+  "maxAxisError": 2.864289338439558e-14,
+  "axisTests": 14544,
+  "paths": [
+    {
+      "view": "core",
+      "driver": "fold",
+      "pairs": 35506,
+      "broad": 7346,
+      "hits": []
+    },
+    {
+      "view": "core",
+      "driver": "missiles",
+      "pairs": 41006,
+      "broad": 5858,
+      "hits": []
+    },
+    {
+      "view": "core",
+      "driver": "canopy",
+      "pairs": 41006,
+      "broad": 5927,
+      "hits": []
+    },
+    {
+      "view": "core",
+      "driver": "blockDoor",
+      "pairs": 35451,
+      "broad": 7226,
+      "hits": []
+    },
+    {
+      "view": "full",
+      "driver": "shutter",
+      "pairs": 763560,
+      "broad": 17595,
+      "hits": []
+    },
+    {
+      "view": "full",
+      "driver": "blockDoor",
+      "pairs": 763560,
+      "broad": 17382,
+      "hits": []
+    }
+  ],
+  "wingDraw": [
+    0,
+    5.564
+  ],
+  "pegChecks": [
+    {
+      "nozzle": "core-h39",
+      "tests": 64,
+      "inserted": 2.0269985961914188
+    },
+    {
+      "nozzle": "core-h38",
+      "tests": 64,
+      "inserted": 2.0269985961914188
+    }
+  ],
+  "seatOrientation": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      6.123233995736766e-17
+    ],
+    [
+      0,
+      -1,
+      -1.6653345369377348e-16
+    ]
+  ],
+  "linkRays": 54
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "RX-78-2-assembled",
+    "components": 318,
+    "groups": 14,
+    "triangles": 849720,
+    "bytes": 28309492,
+    "markings": 86,
+    "carriers": 54
+  },
+  {
+    "name": "RX-78-2-all-parts",
+    "components": 367,
+    "groups": 19,
+    "triangles": 1022373,
+    "bytes": 32884748,
+    "markings": 91,
+    "carriers": 58
+  }
+]

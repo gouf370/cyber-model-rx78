@@ -7,7 +7,7 @@ import {parts,groups,groupMap,materialName} from '../src/inventory.js';
 import {defaults,apply,shown} from '../src/rig.js';
 import {orientation,visibleBounds} from '../src/view.js';
 import {capture} from '../scripts/image.js';
-import {theme,metalNames} from '../src/raster.js';
+import {theme} from '../src/finish.js';
 import {palette,V,trans} from '../src/geometry/tools.js';
 import assert from 'node:assert/strict';
 const folder=process.argv[2]||'exports';
@@ -17,6 +17,7 @@ const basename=k=>path.join(folder,k);
 const data=[];
 function glb(name){
  root.updateMatrixWorld(true);
+ const pose={};
  const doc={asset:{version:'2.0',generator:'KITLAB · RX-78-2 model study'},scene:0,scenes:[{name,nodes:[]}],nodes:[],meshes:[],materials:[],bufferViews:[],accessors:[],buffers:[{byteLength:0}]};
  const chunks=[],index=new Map();
  const access=(values,type,components,target,bounds=false)=>{
@@ -33,11 +34,15 @@ function glb(name){
     return doc.accessors.push(ac)-1;
  };
  function mat(id,layer){
-   const ink=layer>1,cacheKey=id+(ink?' · 外表面印刷':'');
+   const ink=layer>1,cacheKey=id+(id==='film'?' · 透明底膜':ink?' · 外表面印刷':layer?' · 箔贴':'');
    if(index.has(cacheKey))return index.get(cacheKey);
-   const info=theme(id,{}),rgb=new T.Color(palette[id]).toArray(),shine=metalNames.has(id);
-   const material={name:cacheKey,pbrMetallicRoughness:{baseColorFactor:[...rgb,info.opacity],roughnessFactor:info.opacity<1?.22:shine?.38:.56,metallicFactor:shine?.28:.03},doubleSided:!ink};
-   if(info.opacity<1)material.alphaMode='BLEND';
+   const info=theme(id,{},layer),rgb=new T.Color(palette[id]).toArray();
+   // Interchange has no viewer-specific reflection pass. Leave the substrate
+   // visible below the cut film, with a subtle nominal coverage in glTF.
+   const alpha=id==='film'?.045:info.opacity;
+   const material={name:cacheKey,pbrMetallicRoughness:{baseColorFactor:[...rgb,alpha],
+      roughnessFactor:info.rough,metallicFactor:info.metal},doubleSided:!ink};
+   if(alpha<1)material.alphaMode='BLEND';
    if(info.glow)material.emissiveFactor=rgb.map(n=>n*info.glow*.7);
    const idx=doc.materials.push(material)-1;index.set(cacheKey,idx);return idx
  }
@@ -83,10 +88,11 @@ function glb(name){
       }
       assert(primitives.length);
       let world=p.node.matrixWorld;
+      pose[p.key]=world.toArray();
       const center=p.center.clone().applyMatrix4(world).sub(anchor).multiplyScalar(.001);
       const q=new T.Quaternion().setFromRotationMatrix(world).normalize();
       let node={name:label,mesh:doc.meshes.push({name:label,primitives})-1,translation:center.toArray(),rotation:q.toArray(),
-        extras:{part:p.key,group:g.key,runner:p.code,material:materialName(p),step:p.step,page:p.print,pdf_page:p.page,inside:p.inside,attachment:p.joint,markings:p.markings.map(m=>m.key)}};
+        extras:{part:p.key,group:g.key,runner:p.code,material:materialName(p),step:p.step,page:p.print,pdf_page:p.page,inside:p.inside,attachment:p.joint,markings:p.markings.filter(m=>markingKeys.has(m.key)).map(m=>m.key)}};
       parent.children.push(doc.nodes.push(node)-1)
    }
  }
@@ -96,6 +102,7 @@ function glb(name){
  bin.writeUInt32LE(binLen,0);bin.writeUInt32LE(0x004E4942,4);
  const bytes=Buffer.concat([h,json,Buffer.alloc(jsonPad,32),bin,...chunks]);
  fs.writeFileSync(basename(name+'.glb'),bytes);
+ fs.writeFileSync(basename(name+'.pose.json'),JSON.stringify(pose)+'\n');
  const report={name,components:doc.meshes.length,groups:doc.scenes[0].nodes.length,triangles:total,bytes:bytes.length,markings:markingKeys.size,carriers:owners.size};
  console.log(report);data.push(report);
 }
@@ -103,26 +110,41 @@ apply(defaults());glb('RX-78-2-assembled');
 capture(root,basename('RX-78-2-assembled.png'),{w:1024,h:1340,angle:[19,6],fill:.915,factor:2,quality:2});
 // Each group is rigidly re-oriented toward the user. No part is cloned or stretched.
 const transforms={};
+const panels=[];
+// Independent drawings at the 100% endpoint. Leave an inspection gap
+// in both the orthographic plate and the exported default front view.
 const layout={
- 'head':[-173,119],'chest':[-103,118],'core':[-16,116],'backpack':[57,119],'waist':[139,119],
- 'right-arm':[-174,17],'left-arm':[-129,17],'right-leg':[-76,17],'left-leg':[-19,17],
- 'right-foot':[42,45],'left-foot':[42,-12],
- 'shield':[103,9],'sabers':[166,-1],
- 'rifle':[-136,-79],'bazooka':[-113,-146],'napalm':[-37,-86],
- 'accessories':[149,-133],'javelin':[30,-122],'hammer':[87,-121]
+ 'head':[-218,184],'chest':[-130,184],'core':[-24,184],'backpack':[66,184],'waist':[174,184],
+ 'right-arm':[-214,53],'left-arm':[-145,53],'right-leg':[-76,53],'left-leg':[1,53],
+ 'right-foot':[78,91],'left-foot':[78,11],
+ 'shield':[149,53],'sabers':[220,16],
+ 'rifle':[-183,-80],'napalm':[-75,-80],'bazooka':[-141,-186],
+ 'javelin':[-6,-139],'hammer':[83,-139],'accessories':[218,-164]
 };
 for(let g of groups){
-  let st={...defaults(),view:g.key,explode:57};apply(st);
+  let st={...defaults(),view:g.key,explode:100};apply(st);
   let [x,y]=layout[g.key],angle=g.angle;
   const {center,box}=visibleBounds(root,...angle,p=>p.group===g.key,true);
-  let mat=trans(x,y+210,0).multiply(orientation(...angle)).multiply(trans(-center.x,-center.y,-center.z));
+  let mat=trans(x,y+260,0).multiply(orientation(...angle)).multiply(trans(-center.x,-center.y,-center.z));
   transforms[g.key]={m:mat.multiply(g.node.matrix),parts:g.parts.map(p=>p.node.matrix.clone())}
 }
 for(let g of groups){
   g.node.visible=true;g.node.matrix.copy(transforms[g.key].m);
-  g.parts.forEach((p,i)=>{p.node.visible=true;p.node.matrix.copy(transforms[g.key].parts[i]);for(let m of p.node.children)m.visible=true})
+  g.parts.forEach((p,i)=>{p.node.visible=true;p.node.matrix.copy(transforms[g.key].parts[i]);for(let m of p.node.children)m.visible=m.userData.layer!==4})
+}
+root.updateMatrixWorld(true);
+for(let g of groups){
+   const box=new T.Box3().setFromObject(g.node,true);
+   let minGap=Infinity;
+   for(let [name,b] of panels){
+     let x=Math.max(b.min.x-box.max.x,box.min.x-b.max.x);
+     let y=Math.max(b.min.y-box.max.y,box.min.y-b.max.y);
+     minGap=Math.min(minGap,Math.max(x,y));
+     assert(Math.max(x,y)>6,'Insufficient gap between '+name+' and '+g.key);
+   }
+   panels.push([g.key,box]);
 }
 assert.equal(parts.filter(shown).length,367);glb('RX-78-2-all-parts');
 capture(root,basename('RX-78-2-all-parts.png'),{w:1540,h:1440,angle:[0,0],fill:.946,factor:2,quality:2});
-assert.equal(data[0].components,318);assert.equal(data[1].components,367);assert.equal(data[1].markings,91);assert.equal(data[1].carriers,58);
+assert.equal(data[0].components,318);assert.equal(data[0].markings,86);assert.equal(data[0].carriers,54);assert.equal(data[1].components,367);assert.equal(data[1].markings,91);assert.equal(data[1].carriers,58);
 fs.writeFileSync(basename('summary.json'),JSON.stringify(data,null,2)+'\n')

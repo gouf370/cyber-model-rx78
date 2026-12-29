@@ -12,7 +12,7 @@ export function compareLayout(root){
    const w=view==='full'?976:1040,h=view==='full'?1840:view==='shield'?1380:666;
    apply({...defaults(),view,gear:false,stand:false,effects:'hide'});
    const cam=fit(root,w,h,[yaw,pitch],.94),mask=new Uint8Array(w*h);
-   raster(root,cam,w,h,{fast:true,mask,stampIDs});
+   raster(root,cam,w,h,{fast:true,pickOnly:true,mask,stampIDs});
    const sample=placements.map(({key,group,id})=>({key,group,id,x:0,y:0,n:0}));
    for(let i=0;i<mask.length;i++)if(mask[i]){
      const v=sample[mask[i]-1];v.x+=i%w;v.y+=Math.floor(i/w);v.n++;
@@ -41,7 +41,14 @@ export function compareLayout(root){
  }
  front.sequence('arm','BH','y');back.absent('B');
  front.sequence('chest','すこ');
- back.sequence('leg','あい');back.sequence('foot','あい');back.sequence('chest','ぬな');
+ // The paired callouts change sides below the ankle, P.23 rear view.
+ const calves=back.sequence('leg','あい'),ankles=back.sequence('foot','いあ');
+ for(let i=0;i<2;i++){
+   const outer=(i?1:-1);
+   assert((calves[i].x-.5)*outer>0&&calves[i].y<ankles[i].y);
+   assert((ankles[i].x-calves[i].x)*outer>0,'F2 should lie outboard of the upper calf marking')
+ }
+ back.sequence('chest','ぬな');
  const sh=take('shield',180);
  sh.sequence('shield','ひふ');sh.sequence('shield','ちふて','y');
  assert(sh.get('shield','て').x>.5);

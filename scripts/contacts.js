@@ -7,14 +7,26 @@ import {Matrix4,Vector3,Box3} from 'three';
 import fs from 'node:fs';
 import {fileURLToPath} from 'node:url';
 
-const cache=new Map();
+// Per-node BVH. Reuse an intersection only when all 16 coefficients of
+// the relative matrix match exactly. Never quantise a near-contact pose.
+const cache=new WeakMap(),lastCheck=new WeakMap();
 function hull(p){
- if(!cache.has(p)){
+ if(!cache.has(p.node)){
   const copy=mergeGeometries(p.node.children.filter(m=>!m.userData.layer).map(m=>m.geometry.clone()));
   copy.boundsTree=new MeshBVH(copy,{maxLeafTris:10});
-  cache.set(p,copy);
+  cache.set(p.node,copy);
  }
- return cache.get(p)
+ return cache.get(p.node)
+}
+export function intersects(a,b,m){
+ let seen=lastCheck.get(a.node);
+ if(!seen)lastCheck.set(a.node,seen=new WeakMap());
+ const entry=seen.get(b.node);
+ if(entry?.matrix.equals(m))return entry.hit;
+ const hit=hull(a).boundsTree.intersectsGeometry(hull(b),m);
+ if(entry){entry.matrix.copy(m);entry.hit=hit}
+ else seen.set(b.node,{matrix:m.clone(),hit});
+ return hit
 }
 export function contacts(root,state,predicate=()=>true,post=null){
  const st=apply(state);if(post)post(st);root.updateMatrixWorld(true);
@@ -30,7 +42,7 @@ export function contacts(root,state,predicate=()=>true,post=null){
    if(!a.world.intersectsBox(b.world))continue;
    broad++;
    m.copy(a.node.matrixWorld).invert().multiply(b.node.matrixWorld);
-   if(hull(a).boundsTree.intersectsGeometry(hull(b),m)){
+   if(intersects(a,b,m)){
      w.copy(a.world).intersect(b.world).getSize(v);
      touch.push([a.key,b.key,+Math.min(v.x,v.y,v.z).toFixed(2)]);
    }

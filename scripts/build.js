@@ -1,3 +1,4 @@
+import {bake,slices} from './bake.js';
 import {markPairs} from '../src/mark-panel.js';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,7 +18,7 @@ const out=offline?'artifacts':'dist';
 const files=new Map(),read=(name,enc)=>fs.readFileSync(name,enc);
 for(const id of ['cover',...groups.map(g=>g.key)])files.set('assets/'+id+'.png',read('static/assets/'+id+'.png'));
 for(const [file] of markPairs){
- for(const [v,path] of [['old','revision1/markings'],['new','markings']]){
+ for(const [v,path] of [['old','revision2/markings'],['new','markings']]){
    files.set('review/'+v+'-'+file+'.png',read('docs/'+path+'/'+file+'.png'))
  }
 }
@@ -34,8 +35,16 @@ for(const x of [0,90,180,24])for(const y of ['block','frame','detail']){
 for(const [id,font] of Object.entries({'barlow-bold':'barlow-condensed-latin-700-italic','barlow-semibold':'barlow-condensed-latin-600-normal','plex':'ibm-plex-mono-latin-500-normal'})){
  files.set('assets/'+id+'.woff2',read('node_modules/@fontsource/'+font.split('-latin')[0]+'/files/'+font+'.woff2'))
 }
-const licenses=['three','@fontsource/barlow-condensed','@fontsource/ibm-plex-mono'].map(p=>p+'\n'+read('node_modules/'+p+'/LICENSE','utf8')).join('\n\n');
+const licenses=['three','three-mesh-bvh','@fontsource/barlow-condensed','@fontsource/ibm-plex-mono'].map(p=>p+'\n'+read('node_modules/'+p+'/LICENSE','utf8')).join('\n\n');
+const names=[];
+const {files:blocks,version}=slices(bake());
+if(!offline){
+ for(const [path,blob] of blocks){
+   files.set(path,blob);names.push(path+'?v='+version)
+ }
+}
 const result=await build({
+ define:{__KITSLICES__:JSON.stringify(names)},
  entryPoints:['src/entry.js'],bundle:true,platform:'browser',target:['es2020','safari15','firefox105','chrome102'],write:false,minify:true,
  charset:'utf8',treeShaking:true,legalComments:'inline',format:'iife'
 });
@@ -48,7 +57,8 @@ if(offline){
  globalThis.__kitFiles=assets;
  css=css.replace(/url\("([^"]+)"\)/g,(_,p)=>'url("'+assets[p]+'")');
  const embedded=Object.fromEntries(Object.entries(assets).filter(([k])=>k.endsWith('.png')&&!k.endsWith('/cover.png')));
- script='<script>globalThis.__kitFiles='+JSON.stringify(embedded)+';\n'+js.replace(/<\/script/gi,'<\\/script')+'</script>\n<!--\n'+licenses.replaceAll('--','- -')+'\n-->';
+ const geometry=JSON.stringify(Array.from(blocks.values(),v=>v.toString('base64')));
+ script='<script>globalThis.__kitMesh='+geometry+';\n'+'globalThis.__kitFiles='+JSON.stringify(embedded)+';\n'+js.replace(/<\/script/gi,'<\\/script')+'</script>\n<!--\n'+licenses.replaceAll('--','- -')+'\n-->';
  text='<style>'+css+'</style>';
 }else{
  files.set('viewer.js',js);files.set('viewer.css',css);files.set('licenses.txt',licenses);
@@ -69,7 +79,7 @@ const html=`<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#121519">
-<meta name="description" content="按万代说明书 557 还原 MG 1/100 RX-78-2 高达 Ver.2.0 的 19 组零件。查看板号、三维拆解、装配步骤、建模过程与 91 处贴纸核对。">
+<meta name="description" content="按万代说明书 557 还原 MG 1/100 RX-78-2 高达 Ver.2.0 的 19 组零件。查看板号、三维拆解、装配步骤、建模过程、91 处说明书标记与 1 处作例加贴。">
 <title>RX-78-2 高达 Ver.2.0 · KITLAB 模型拆解台</title>
 <link rel="icon" href="${favicon}">
 ${text}

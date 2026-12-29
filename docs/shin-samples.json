@@ -1,0 +1,101 @@
+{
+ "source": "zv14",
+ "px": [
+  1000,
+  675
+ ],
+ "gridMM": 10,
+ "gridTicks": [
+  123,
+  219,
+  315,
+  411,
+  506,
+  602
+ ],
+ "J10": {
+  "crop": "181x231+497+333 at 3x",
+  "sideCentresX": [
+   180,
+   373
+  ],
+  "pivotAndStudsY": [
+   [
+    521,
+    411,
+    340
+   ],
+   [
+    521,
+    412,
+    339
+   ]
+  ],
+  "pxPerMM": 9.58,
+  "order": [
+   "pivot to first stud",
+   "pivot to second stud",
+   "stud pitch"
+  ],
+  "measurementsMM": [
+   [
+    11.482,
+    18.894,
+    7.411
+   ],
+   [
+    11.378,
+    18.998,
+    7.62
+   ]
+  ],
+  "averageMM": [
+   11.43,
+   18.946,
+   7.515
+  ],
+  "modelY": [
+   -4.07,
+   -15.446,
+   -22.936
+  ],
+  "adoptedMM": [
+   11.376,
+   18.866,
+   7.49
+  ],
+  "adoptedMinusReadingsMM": [
+   -0.054,
+   -0.08,
+   -0.025
+  ]
+ },
+ "J1": {
+  "crop": "174x101+652+70 fitted to 418x228",
+  "axis": "Y",
+  "fromPx": 112,
+  "toPx": 22,
+  "grid10mm": 75,
+  "estimatedMM": 12.0,
+  "adoptedMM": 11.534
+ },
+ "J2": {
+  "crop": "154x104+807+127 fitted to 511x349",
+  "axis": "X",
+  "fromPx": 158,
+  "toPx": 297,
+  "grid10mm": 108,
+  "estimatedMM": 12.87,
+  "adoptedMM": 12.473
+ },
+ "J8": {
+  "crop": "71x128+736+320 rotated 180 degrees, fitted to 310x604",
+  "axis": "Y",
+  "fromPx": 106,
+  "toPx": 286,
+  "grid10mm": 140,
+  "estimatedMM": 12.857,
+  "adoptedMM": 13.014
+ },
+ "caveat": "Manual grid readings. J1 and J2 use the assembled stroke envelope. Depth, wall sections and free travel remain estimates."
+}

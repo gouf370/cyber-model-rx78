@@ -1,0 +1,1997 @@
+{
+ "sheets": [
+  {
+   "layer": 1,
+   "name": "箔贴",
+   "designs": 3,
+   "issued": 3,
+   "mm": [
+    35.04409,
+    20.07687
+   ]
+  },
+  {
+   "layer": 3,
+   "name": "干转印",
+   "designs": 15,
+   "issued": 21,
+   "mm": [
+    60.60606,
+    50
+   ]
+  },
+  {
+   "layer": 2,
+   "name": "标记贴",
+   "designs": 28,
+   "issued": 76,
+   "mm": [
+    68.62222,
+    54.04444
+   ]
+  }
+ ],
+ "drawings": 46,
+ "issued": 100,
+ "guide": 91,
+ "example": 1,
+ "uncut": 24,
+ "trimmed": 47,
+ "minFilmCoverage": 0.9999996620216937,
+ "minClearBorder": 0.12999999999999978,
+ "stock": {
+  "ア": {
+   "layer": 1,
+   "n": 1,
+   "guide": [
+    "head-c4-ア"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "イ": {
+   "layer": 1,
+   "n": 1,
+   "guide": [
+    "head-c5-イ"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "ウ": {
+   "layer": 1,
+   "n": 1,
+   "guide": [
+    "head-c5-ウ"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "A": {
+   "layer": 3,
+   "n": 3,
+   "guide": [
+    "rifle-k20-a"
+   ],
+   "example": [
+    "shield-a17-a"
+   ],
+   "spare": 2
+  },
+  "B": {
+   "layer": 3,
+   "n": 3,
+   "guide": [
+    "left-arm-f13-b",
+    "bazooka-d1-b"
+   ],
+   "example": [],
+   "spare": 1
+  },
+  "C": {
+   "layer": 3,
+   "n": 1,
+   "guide": [
+    "bazooka-k19-c"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "D": {
+   "layer": 3,
+   "n": 1,
+   "guide": [
+    "bazooka-k8-d"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "E": {
+   "layer": 3,
+   "n": 1,
+   "guide": [
+    "napalm-g14-e"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "F": {
+   "layer": 3,
+   "n": 1,
+   "guide": [
+    "rifle-k20-f"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "G": {
+   "layer": 3,
+   "n": 1,
+   "guide": [
+    "bazooka-d1-g"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "H": {
+   "layer": 3,
+   "n": 2,
+   "guide": [
+    "right-arm-f13-h",
+    "left-arm-f13-h"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "I": {
+   "layer": 3,
+   "n": 2,
+   "guide": [
+    "right-arm-f13-i",
+    "left-arm-f13-i"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "J": {
+   "layer": 3,
+   "n": 1,
+   "guide": [],
+   "example": [],
+   "spare": 1
+  },
+  "K": {
+   "layer": 3,
+   "n": 1,
+   "guide": [
+    "chest-b8-k"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "L": {
+   "layer": 3,
+   "n": 1,
+   "guide": [
+    "chest-b8-l"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "M": {
+   "layer": 3,
+   "n": 1,
+   "guide": [
+    "core-a8-m"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "N": {
+   "layer": 3,
+   "n": 1,
+   "guide": [
+    "core-a8-n"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "O": {
+   "layer": 3,
+   "n": 1,
+   "guide": [
+    "chest-b8-o"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "あ": {
+   "layer": 2,
+   "n": 3,
+   "guide": [
+    "left-arm-e1-あ",
+    "left-leg-e5-あ",
+    "right-foot-f2-あ"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "い": {
+   "layer": 2,
+   "n": 3,
+   "guide": [
+    "right-arm-e1-い",
+    "right-leg-e6-い",
+    "left-foot-f2-い"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "う": {
+   "layer": 2,
+   "n": 4,
+   "guide": [
+    "backpack-g10-う",
+    "backpack-g10-う-2",
+    "right-foot-a16-う",
+    "left-foot-a16-う"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "え": {
+   "layer": 2,
+   "n": 4,
+   "guide": [
+    "head-d20-え",
+    "head-d19-え",
+    "right-leg-f5-え",
+    "left-leg-f7-え"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "お": {
+   "layer": 2,
+   "n": 6,
+   "guide": [
+    "right-arm-f10-お",
+    "left-arm-f10-お",
+    "right-foot-e3-お",
+    "left-foot-e3-お",
+    "sabers-d3-1-お",
+    "sabers-d3-2-お"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "か": {
+   "layer": 2,
+   "n": 5,
+   "guide": [
+    "chest-a20-か",
+    "chest-b8-か",
+    "chest-b8-か-2",
+    "backpack-g11-1-か",
+    "backpack-g11-2-か"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "き": {
+   "layer": 2,
+   "n": 5,
+   "guide": [
+    "right-arm-e2-き",
+    "left-arm-e2-き",
+    "right-leg-f12-き",
+    "left-leg-f12-き"
+   ],
+   "example": [],
+   "spare": 1
+  },
+  "く": {
+   "layer": 2,
+   "n": 5,
+   "guide": [
+    "right-arm-f13-く",
+    "left-arm-f13-く",
+    "core-d12-く",
+    "core-d13-く"
+   ],
+   "example": [],
+   "spare": 1
+  },
+  "け": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "left-foot-a16-け",
+    "left-foot-a15-け"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "こ": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "chest-a13-こ",
+    "core-b1-こ"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "さ": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "right-foot-a16-さ",
+    "right-foot-a15-さ"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "し": {
+   "layer": 2,
+   "n": 3,
+   "guide": [
+    "waist-e15-し",
+    "right-leg-f6-し",
+    "left-leg-f8-し"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "す": {
+   "layer": 2,
+   "n": 3,
+   "guide": [
+    "chest-a20-す",
+    "right-arm-g3-す",
+    "left-arm-g4-す"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "せ": {
+   "layer": 2,
+   "n": 3,
+   "guide": [
+    "right-arm-f10-せ",
+    "left-leg-f7-せ",
+    "left-leg-f12-せ"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "そ": {
+   "layer": 2,
+   "n": 3,
+   "guide": [
+    "left-arm-f10-そ",
+    "right-leg-f5-そ",
+    "right-leg-f12-そ"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "た": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "core-a12-た",
+    "core-a11-た"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "ち": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "shield-d22-ち"
+   ],
+   "example": [],
+   "spare": 1
+  },
+  "つ": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "right-foot-a14-つ",
+    "left-foot-a14-つ"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "て": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "shield-d22-て"
+   ],
+   "example": [],
+   "spare": 1
+  },
+  "と": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "chest-b4-と",
+    "chest-b4-と-2"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "な": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "chest-a20-な",
+    "right-foot-a15-な"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "に": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "right-leg-f9-に",
+    "left-leg-f9-に"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "ぬ": {
+   "layer": 2,
+   "n": 2,
+   "guide": [
+    "chest-a20-ぬ",
+    "right-foot-a15-ぬ"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "ね": {
+   "layer": 2,
+   "n": 1,
+   "guide": [
+    "waist-e14-ね"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "の": {
+   "layer": 2,
+   "n": 1,
+   "guide": [
+    "backpack-g10-の"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "は": {
+   "layer": 2,
+   "n": 3,
+   "guide": [
+    "chest-b7-は",
+    "chest-b7-は-2"
+   ],
+   "example": [],
+   "spare": 1
+  },
+  "ひ": {
+   "layer": 2,
+   "n": 1,
+   "guide": [
+    "shield-d22-ひ"
+   ],
+   "example": [],
+   "spare": 0
+  },
+  "ふ": {
+   "layer": 2,
+   "n": 1,
+   "guide": [
+    "shield-d22-ふ"
+   ],
+   "example": [],
+   "spare": 0
+  }
+ },
+ "laminates": {
+  "head-d20-え": {
+   "part": "head-d20",
+   "id": "え",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    2.78,
+    1.0722
+   ],
+   "borderLRBT": [
+    0.2,
+    0.15,
+    0.2,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.98022
+  },
+  "head-d19-え": {
+   "part": "head-d19",
+   "id": "え",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    2.78,
+    1.0722
+   ],
+   "borderLRBT": [
+    0.15,
+    0.2,
+    0.2,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.98022
+  },
+  "chest-a13-こ": {
+   "part": "chest-a13",
+   "id": "こ",
+   "paper": [
+    6,
+    3.4
+   ],
+   "fitted": [
+    6,
+    3.4
+   ],
+   "borderLRBT": [
+    0.995,
+    0.995,
+    0.94561,
+    0.94561
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.84284
+  },
+  "chest-a20-か": {
+   "part": "chest-a20",
+   "id": "か",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    4.5,
+    3
+   ],
+   "borderLRBT": [
+    1.035,
+    1.035,
+    1.2689,
+    1.2689
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.98128
+  },
+  "chest-a20-す": {
+   "part": "chest-a20",
+   "id": "す",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.66,
+    1.78199
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99498
+  },
+  "chest-a20-ぬ": {
+   "part": "chest-a20",
+   "id": "ぬ",
+   "paper": [
+    4.5,
+    4.4
+   ],
+   "fitted": [
+    2.881,
+    3.00154
+   ],
+   "borderLRBT": [
+    0.41,
+    0.241,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.82952
+  },
+  "chest-a20-な": {
+   "part": "chest-a20",
+   "id": "な",
+   "paper": [
+    4.5,
+    4
+   ],
+   "fitted": [
+    2.984,
+    3.03406
+   ],
+   "borderLRBT": [
+    0.254,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.82952
+  },
+  "chest-b8-か": {
+   "part": "chest-b8",
+   "id": "か",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    4.5,
+    3
+   ],
+   "borderLRBT": [
+    1.035,
+    1.035,
+    1.2689,
+    1.2689
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.99989
+  },
+  "chest-b8-か-2": {
+   "part": "chest-b8",
+   "id": "か",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    4.5,
+    3
+   ],
+   "borderLRBT": [
+    1.035,
+    1.035,
+    1.2689,
+    1.2689
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.99989
+  },
+  "chest-b7-は": {
+   "part": "chest-b7",
+   "id": "は",
+   "paper": [
+    5,
+    3.8
+   ],
+   "fitted": [
+    3.89,
+    2.61053
+   ],
+   "borderLRBT": [
+    0.41,
+    0.35,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "chest-b7-は-2": {
+   "part": "chest-b7",
+   "id": "は",
+   "paper": [
+    5,
+    3.8
+   ],
+   "fitted": [
+    3.84,
+    2.61053
+   ],
+   "borderLRBT": [
+    0.3,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "chest-b4-と": {
+   "part": "chest-b4",
+   "id": "と",
+   "paper": [
+    4.5,
+    4
+   ],
+   "fitted": [
+    3.08,
+    2.68946
+   ],
+   "borderLRBT": [
+    0.41,
+    0.35,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99942
+  },
+  "chest-b4-と-2": {
+   "part": "chest-b4",
+   "id": "と",
+   "paper": [
+    4.5,
+    4
+   ],
+   "fitted": [
+    3.08,
+    2.68946
+   ],
+   "borderLRBT": [
+    0.35,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99942
+  },
+  "backpack-g10-の": {
+   "part": "backpack-g10",
+   "id": "の",
+   "paper": [
+    5,
+    3.8
+   ],
+   "fitted": [
+    3.86,
+    2.5314
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "backpack-g10-う": {
+   "part": "backpack-g10",
+   "id": "う",
+   "paper": [
+    5,
+    3
+   ],
+   "fitted": [
+    5,
+    3
+   ],
+   "borderLRBT": [
+    1.02,
+    1.02,
+    0.94475,
+    0.94475
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "backpack-g10-う-2": {
+   "part": "backpack-g10",
+   "id": "う",
+   "paper": [
+    5,
+    3
+   ],
+   "fitted": [
+    5,
+    3
+   ],
+   "borderLRBT": [
+    1.02,
+    1.02,
+    0.94475,
+    0.94475
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "backpack-g11-1-か": {
+   "part": "backpack-g11-1",
+   "id": "か",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    4.5,
+    3
+   ],
+   "borderLRBT": [
+    1.035,
+    1.035,
+    1.2689,
+    1.2689
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.93449
+  },
+  "backpack-g11-2-か": {
+   "part": "backpack-g11-2",
+   "id": "か",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    4.5,
+    3
+   ],
+   "borderLRBT": [
+    1.035,
+    1.035,
+    1.2689,
+    1.2689
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.9415
+  },
+  "waist-e15-し": {
+   "part": "waist-e15",
+   "id": "し",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.4,
+    1.78199
+   ],
+   "borderLRBT": [
+    0.15,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "waist-e14-ね": {
+   "part": "waist-e14",
+   "id": "ね",
+   "paper": [
+    5,
+    6
+   ],
+   "fitted": [
+    5,
+    6
+   ],
+   "borderLRBT": [
+    1.16,
+    1.16,
+    1.49957,
+    1.49957
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "right-arm-f13-く": {
+   "part": "right-arm-f13",
+   "id": "く",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    5,
+    3.5
+   ],
+   "borderLRBT": [
+    1.06,
+    1.06,
+    0.97902,
+    0.97902
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "right-arm-f10-お": {
+   "part": "right-arm-f10",
+   "id": "お",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    3.25,
+    1.2822
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99935
+  },
+  "right-arm-f10-せ": {
+   "part": "right-arm-f10",
+   "id": "せ",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    6,
+    3
+   ],
+   "borderLRBT": [
+    0.51,
+    0.87,
+    0.98273,
+    0.98273
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.9895
+  },
+  "right-arm-e1-い": {
+   "part": "right-arm-e1",
+   "id": "い",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    5,
+    3.5
+   ],
+   "borderLRBT": [
+    1.025,
+    1.025,
+    0.94583,
+    0.94583
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.96888
+  },
+  "right-arm-e2-き": {
+   "part": "right-arm-e2",
+   "id": "き",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    3.18,
+    1.80195
+   ],
+   "borderLRBT": [
+    0.15,
+    0.15,
+    0.13,
+    0.13
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99997
+  },
+  "right-arm-g3-す": {
+   "part": "right-arm-g3",
+   "id": "す",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.66,
+    1.78199
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "left-arm-f13-く": {
+   "part": "left-arm-f13",
+   "id": "く",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    5,
+    3.5
+   ],
+   "borderLRBT": [
+    1.06,
+    1.06,
+    0.97902,
+    0.97902
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "left-arm-f10-お": {
+   "part": "left-arm-f10",
+   "id": "お",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    3.25,
+    1.2822
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99935
+  },
+  "left-arm-f10-そ": {
+   "part": "left-arm-f10",
+   "id": "そ",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    6,
+    3
+   ],
+   "borderLRBT": [
+    0.406,
+    0.974,
+    0.98273,
+    0.98273
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.99501
+  },
+  "left-arm-e1-あ": {
+   "part": "left-arm-e1",
+   "id": "あ",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    5,
+    3.5
+   ],
+   "borderLRBT": [
+    1.025,
+    1.025,
+    0.94583,
+    0.94583
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.96593
+  },
+  "left-arm-e2-き": {
+   "part": "left-arm-e2",
+   "id": "き",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    3.18,
+    1.80195
+   ],
+   "borderLRBT": [
+    0.15,
+    0.15,
+    0.13,
+    0.13
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99997
+  },
+  "left-arm-g4-す": {
+   "part": "left-arm-g4",
+   "id": "す",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.66,
+    1.78199
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "right-leg-f6-し": {
+   "part": "right-leg-f6",
+   "id": "し",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    6,
+    3
+   ],
+   "borderLRBT": [
+    1.08,
+    1.08,
+    1.019,
+    1.019
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.99378
+  },
+  "right-leg-f5-え": {
+   "part": "right-leg-f5",
+   "id": "え",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    4.5,
+    3
+   ],
+   "borderLRBT": [
+    1.035,
+    1.035,
+    1.2689,
+    1.2689
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.98339
+  },
+  "right-leg-f5-そ": {
+   "part": "right-leg-f5",
+   "id": "そ",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    6,
+    3
+   ],
+   "borderLRBT": [
+    0.406,
+    0.974,
+    0.98273,
+    0.98273
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.92908
+  },
+  "right-leg-f9-に": {
+   "part": "right-leg-f9",
+   "id": "に",
+   "paper": [
+    4.5,
+    3.5
+   ],
+   "fitted": [
+    2.88,
+    2.35365
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.98924
+  },
+  "right-leg-f12-き": {
+   "part": "right-leg-f12",
+   "id": "き",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    3.7,
+    2.36195
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.98238
+  },
+  "right-leg-f12-そ": {
+   "part": "right-leg-f12",
+   "id": "そ",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    5.43,
+    1.85454
+   ],
+   "borderLRBT": [
+    0.4,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.90913
+  },
+  "right-leg-e6-い": {
+   "part": "right-leg-e6",
+   "id": "い",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    3.25,
+    1.86835
+   ],
+   "borderLRBT": [
+    0.15,
+    0.15,
+    0.13,
+    0.13
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.96736
+  },
+  "left-leg-f8-し": {
+   "part": "left-leg-f8",
+   "id": "し",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    6,
+    3
+   ],
+   "borderLRBT": [
+    1.08,
+    1.08,
+    1.019,
+    1.019
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.99378
+  },
+  "left-leg-f7-え": {
+   "part": "left-leg-f7",
+   "id": "え",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    4.5,
+    3
+   ],
+   "borderLRBT": [
+    1.035,
+    1.035,
+    1.2689,
+    1.2689
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.98339
+  },
+  "left-leg-f7-せ": {
+   "part": "left-leg-f7",
+   "id": "せ",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    6,
+    3
+   ],
+   "borderLRBT": [
+    0.51,
+    0.87,
+    0.98273,
+    0.98273
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.95594
+  },
+  "left-leg-f9-に": {
+   "part": "left-leg-f9",
+   "id": "に",
+   "paper": [
+    4.5,
+    3.5
+   ],
+   "fitted": [
+    2.88,
+    2.35365
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.98945
+  },
+  "left-leg-f12-き": {
+   "part": "left-leg-f12",
+   "id": "き",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    3.7,
+    2.36195
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.98238
+  },
+  "left-leg-f12-せ": {
+   "part": "left-leg-f12",
+   "id": "せ",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    5.44,
+    1.85454
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.90898
+  },
+  "left-leg-e5-あ": {
+   "part": "left-leg-e5",
+   "id": "あ",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    3.25,
+    1.86835
+   ],
+   "borderLRBT": [
+    0.15,
+    0.15,
+    0.13,
+    0.13
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.96736
+  },
+  "right-foot-a16-う": {
+   "part": "right-foot-a16",
+   "id": "う",
+   "paper": [
+    5,
+    3
+   ],
+   "fitted": [
+    3.78,
+    1.93051
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.92032
+  },
+  "right-foot-a16-さ": {
+   "part": "right-foot-a16",
+   "id": "さ",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.81,
+    1.67067
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99805
+  },
+  "right-foot-a14-つ": {
+   "part": "right-foot-a14",
+   "id": "つ",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.56,
+    1.37051
+   ],
+   "borderLRBT": [
+    0.25,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.90862
+  },
+  "right-foot-a15-さ": {
+   "part": "right-foot-a15",
+   "id": "さ",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.75,
+    1.67067
+   ],
+   "borderLRBT": [
+    0.41,
+    0.35,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.9999
+  },
+  "right-foot-a15-ぬ": {
+   "part": "right-foot-a15",
+   "id": "ぬ",
+   "paper": [
+    4.5,
+    4.4
+   ],
+   "fitted": [
+    3.05,
+    3.00154
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99981
+  },
+  "right-foot-a15-な": {
+   "part": "right-foot-a15",
+   "id": "な",
+   "paper": [
+    4.5,
+    4
+   ],
+   "fitted": [
+    3.14,
+    3.03406
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99923
+  },
+  "right-foot-e3-お": {
+   "part": "right-foot-e3",
+   "id": "お",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    3.25,
+    1.2822
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99941
+  },
+  "right-foot-f2-あ": {
+   "part": "right-foot-f2",
+   "id": "あ",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    3.25,
+    1.86835
+   ],
+   "borderLRBT": [
+    0.15,
+    0.15,
+    0.13,
+    0.13
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99567
+  },
+  "left-foot-a16-う": {
+   "part": "left-foot-a16",
+   "id": "う",
+   "paper": [
+    5,
+    3
+   ],
+   "fitted": [
+    3.78,
+    1.93051
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.92032
+  },
+  "left-foot-a16-け": {
+   "part": "left-foot-a16",
+   "id": "け",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.81,
+    1.67067
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99965
+  },
+  "left-foot-a14-つ": {
+   "part": "left-foot-a14",
+   "id": "つ",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.61,
+    1.37051
+   ],
+   "borderLRBT": [
+    0.41,
+    0.3,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.88908
+  },
+  "left-foot-a15-け": {
+   "part": "left-foot-a15",
+   "id": "け",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.7,
+    1.67067
+   ],
+   "borderLRBT": [
+    0.3,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99991
+  },
+  "left-foot-e3-お": {
+   "part": "left-foot-e3",
+   "id": "お",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    3.25,
+    1.2822
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.99957
+  },
+  "left-foot-f2-い": {
+   "part": "left-foot-f2",
+   "id": "い",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    3.25,
+    1.86835
+   ],
+   "borderLRBT": [
+    0.15,
+    0.15,
+    0.13,
+    0.13
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 0.9957
+  },
+  "core-a12-た": {
+   "part": "core-a12",
+   "id": "た",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.66,
+    1.87336
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "core-d12-く": {
+   "part": "core-d12",
+   "id": "く",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    3.18,
+    1.80195
+   ],
+   "borderLRBT": [
+    0.15,
+    0.15,
+    0.13,
+    0.13
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "core-a11-た": {
+   "part": "core-a11",
+   "id": "た",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    4.66,
+    1.87336
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "core-d13-く": {
+   "part": "core-d13",
+   "id": "く",
+   "paper": [
+    5,
+    3.5
+   ],
+   "fitted": [
+    3.18,
+    1.80195
+   ],
+   "borderLRBT": [
+    0.15,
+    0.15,
+    0.13,
+    0.13
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "core-b1-こ": {
+   "part": "core-b1",
+   "id": "こ",
+   "paper": [
+    6,
+    3.4
+   ],
+   "fitted": [
+    4.31,
+    1.76878
+   ],
+   "borderLRBT": [
+    0.15,
+    0.15,
+    0.13,
+    0.13
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "shield-d22-ふ": {
+   "part": "shield-d22",
+   "id": "ふ",
+   "paper": [
+    5,
+    3.6
+   ],
+   "fitted": [
+    2.74,
+    2.62865
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "shield-d22-ひ": {
+   "part": "shield-d22",
+   "id": "ひ",
+   "paper": [
+    5,
+    3.6
+   ],
+   "fitted": [
+    2.74,
+    2.61865
+   ],
+   "borderLRBT": [
+    0.41,
+    0.41,
+    0.4,
+    0.41
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "shield-d22-ち": {
+   "part": "shield-d22",
+   "id": "ち",
+   "paper": [
+    6,
+    3
+   ],
+   "fitted": [
+    6,
+    3
+   ],
+   "borderLRBT": [
+    0.89,
+    0.89,
+    0.8759,
+    0.8759
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "shield-d22-て": {
+   "part": "shield-d22",
+   "id": "て",
+   "paper": [
+    4.5,
+    4
+   ],
+   "fitted": [
+    2.62,
+    2.12946
+   ],
+   "borderLRBT": [
+    0.15,
+    0.15,
+    0.13,
+    0.13
+   ],
+   "corner": 0.08829,
+   "coverage": 1,
+   "leastDot": 1
+  },
+  "sabers-d3-1-お": {
+   "part": "sabers-d3-1",
+   "id": "お",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    4.5,
+    3
+   ],
+   "borderLRBT": [
+    1.035,
+    1.035,
+    1.2689,
+    1.2689
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.37388
+  },
+  "sabers-d3-2-お": {
+   "part": "sabers-d3-2",
+   "id": "お",
+   "paper": [
+    4.5,
+    3
+   ],
+   "fitted": [
+    4.5,
+    3
+   ],
+   "borderLRBT": [
+    1.035,
+    1.035,
+    1.2689,
+    1.2689
+   ],
+   "corner": 0,
+   "coverage": 1,
+   "leastDot": 0.37388
+  }
+ }
+}

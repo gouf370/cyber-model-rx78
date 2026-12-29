@@ -1,7 +1,7 @@
 {
   "name": "rx-78-2-model-kit-lab",
   "private": true,
-  "version": "1.0.0",
+  "version": "3.0.0",
   "type": "module",
   "scripts": {
     "build": "node scripts/verify.js && node scripts/build.js",
@@ -9,23 +9,35 @@
     "offline": "node scripts/build.js --offline",
     "render": "node scripts/render.js",
     "check:gl": "node tests/gpu.js",
+    "audit:cuts": "node scripts/film-fit.js && node tests/stock.js && node tests/neighbours.js && node tests/laminate.js",
     "audit:contacts": "node scripts/audit.js",
+    "audit:plates": "node tests/explosion.js",
+    "calibrate:surfaces": "node scripts/finish-views.js",
+    "calibrate:plates": "node scripts/layout-parts.js",
+    "calibrate:poses": "node scripts/stop-surfaces.js && node scripts/compile-stops.js",
     "calibrate": "node scripts/calibrate.js && node scripts/assets.js",
     "audit:marks": "node scripts/marking-audit.js --strict --capture",
-    "review:marks": "node scripts/marking-review.js docs/markings 2"
+    "review:marks": "node scripts/marking-review.js docs/markings 2",
+    "check:parts": "node scripts/check-parts.js",
+    "check:hosted": "node tests/gestures.js --hosted",
+    "check:export": "node scripts/static-models.js artifacts/export && node tests/interchange.js artifacts/export",
+    "audit:ink": "node scripts/ink-metrics.js && node tests/lettering.js && node scripts/sheets.js",
+    "proofs": "node scripts/proofs.js",
+    "plates": "node scripts/marking-plates.js artifacts/print92"
   },
   "dependencies": {
-    "three": "0.180.0"
+    "three": "0.180.0",
+    "three-mesh-bvh": "0.9.2"
   },
   "devDependencies": {
     "@fontsource/barlow-condensed": "5.2.8",
     "@fontsource/ibm-plex-mono": "5.2.7",
     "@napi-rs/canvas": "0.1.87",
     "esbuild": "0.25.10",
+    "gltf-validator": "2.0.0-dev.3.10",
     "koffi": "2.15.2",
     "linkedom": "0.18.12",
-    "pngjs": "7.0.0",
-    "three-mesh-bvh": "0.9.2"
+    "pngjs": "7.0.0"
   },
   "engines": {
     "node": ">=22.12"

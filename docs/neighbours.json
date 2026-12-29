@@ -1,0 +1,14 @@
+{
+ "pairs": 51,
+ "close": [
+  [
+   "chest-a20-ぬ",
+   "chest-a20-な",
+   0.1700000762939453
+  ]
+ ],
+ "samples": 91,
+ "tested": 884470,
+ "broad": 5307,
+ "contacts": []
+}

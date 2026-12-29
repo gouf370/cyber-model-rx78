@@ -1,10 +1,13 @@
+import {adhesive} from './geometry/stock.js';
+import {proofIDs,sheets} from './geometry/proof.js';
+import {cyclePrint} from './proof-panel.js';
 import {findMark,prepareMarkViews,openingMark} from './mark-view.js';
-import {markTop,markList,markFilters,markControls,markFoot,markTitle,filteredMarks,markPairs,pairForMark} from './mark-panel.js';
+import {markTop,markList,markFilters,markControls,markFoot,markTitle,filteredMarks,markPairs,pairForMark,overviewFor} from './mark-panel.js';
 import {build} from './kit.js';
 import {buildStudy} from './geometry/study.js';
 import {groupMap,groups,byKey,parts,manual,match} from './inventory.js';
 import {defaults,apply,stage,shown,actions} from './rig.js';
-import {stepFor,steps,weapons,shields} from './steps.js';
+import {stepFor,steps,weapons,shields,plans} from './steps.js';
 import {flow} from './flow.js';
 import {angles} from './view.js';
 import {homeAngle,parseQuery,serialize,changeMotion,normalizeEquipment,resetObject,visitGroup,visitStep,visitFlow,visitMark,hideGroup,present,fitAngle,number} from './state.js';
@@ -78,9 +81,32 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
     s.modal=name;
     modal.dataset.panel=name.split(':')[0];modal.innerHTML=dialog(s,display?.engine);
     if(!modal.open)modal.showModal();
+    if(name==='prints')centerProof();
     if(name==='copy'){
        $('copy-url').value=copyText||shareURL();$('copy-url').focus();$('copy-url').select();
     }
+ }
+ function centerProof(){
+    const window=$('proof-window');
+    if(!window)return;
+    const target=window.querySelector('.paper-cell.picked');
+    if(target&&s.inkZoom>1&&target.getBoundingClientRect){
+      const item=target.getBoundingClientRect(),area=window.getBoundingClientRect();
+      window.scrollLeft=item.left-area.left+(item.width-window.clientWidth)*.5;
+      window.scrollTop=item.top-area.top+(item.height-window.clientHeight)*.5;
+      return
+    }
+    window.scrollLeft=(window.scrollWidth-window.clientWidth)*.5;
+    window.scrollTop=(window.scrollHeight-window.clientHeight)*.5;
+ }
+ function openProof(id,zoom=1,mode=modal.open?s.proofMode:'ink'){
+    if(!proofIDs.includes(id)||![1,2,4].includes(zoom))return;
+    if(id!==s.proof)s.imprint='';
+    s.proofMode=mode==='trim'&&!adhesive[id]?'ink':mode;
+    s.proof=id;s.inkZoom=zoom;
+    openDialog('prints');
+    $('proof-window').focus({preventScroll:true});
+    commit()
  }
  function closeDialog(returnFocus=true){
     if(modal.open)modal.close();
@@ -89,7 +115,7 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
  }
  function shareURL(){
    let current={...s};
-   if(!['recheck','refs','compare','ortho','guide','ledger','report'].includes(current.modal))current.modal='';
+   if(!['prints','recheck','refs','compare','ortho','guide','ledger','report'].includes(current.modal))current.modal='';
    return location.href.split(/[?#]/)[0]+serialize(current,display?.cam)
  }
  async function copyURL(){
@@ -165,7 +191,7 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
    f.innerHTML=icon(actual?'restore':'maximize',19);f.title=label;f.setAttribute('aria-label',label);
  }
  function draw({fit=true,pose=false,scroll='',renderList=true}={}){
-    hideToast();apply(s);header();
+    hideToast();contact(apply(s));header();
     if(renderList)renderCatalog({scroll});
     renderTools();
     display.update(fit,pose?s.angle:null);commit()
@@ -294,6 +320,21 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
     stageEl.classList.add('ready')
  }
 
+ function contact(st,slider){
+    if(!st.limit)return;
+    const {pair,changed,moves}=st.limit;
+    // Commit the pose that is on screen. An overrun should not leave an
+    // invisible target that reappears later when a second slider moves.
+    s.motions={...moves};
+    if(slider){
+      for(const k of new Set([...changed,slider])){
+         syncSlider('motion:'+k,Math.round(st.values[k]||0))
+      }
+    }
+    const k=changed.includes(slider)?slider:changed[0];
+    const position=k&&plans[k]?plans[k][0]+' '+Math.round(st.values[k]||0)+'%':'装备限位';
+    toast(position+' · '+pair.map(p=>p.code||'POM').join(' 靠近 '));
+ }
  function changeRange(field,value,finished=false){
     const key=fieldName(field);
     if(field==='explode')s.explode=number(value);
@@ -301,15 +342,22 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
     else if(field.startsWith('motion:'))changeMotion(s,key,value);
     else return;
     syncSlider(field,value);
+    if(key==='rail'||key==='leftShoulder'){
+       syncSlider('motion:leftShoulder',Math.round(stage(s).values.leftShoulder||0))
+    }
+    if(key==='hatch'||key==='blockDoor'){
+      for(const m of ['hatch','blockDoor'])syncSlider('motion:'+m,s.motions[m]||0)
+    }
     if(key==='fold'){
-       for(let k of ['canopy','missiles']){
+       for(let k of ['canopy','missiles','blockDoor']){
           syncSlider('motion:'+k,s.motions[k]||0);
           all('[data-range="motion:'+k+'"]').forEach(e=>{
-             e.disabled=s.motions.fold>0;e.closest('.range-row')?.classList.toggle('dim',e.disabled)
+             e.disabled=k==='blockDoor'?s.motions.fold!==100:s.motions.fold>0;e.closest('.range-row')?.classList.toggle('dim',e.disabled)
           })
        }
     }
-    apply(s);
+    const posed=apply(s);
+    if(key)contact(posed,key);
     let fit=field==='explode'||field!=='light'&&!display.zoomed;
     if(finished){header();commit()}
     display.update(fit,null,!finished)
@@ -342,13 +390,20 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
    s.mode=key;draw()
  }
  function gearProp(key,value){
+   // Keep a hand-set camera, including bookmarked views.
+   const prev=fitAngle(s),standard=display.angle().every((a,i)=>Math.abs(a-prev[i])<.01);
    s[key]=value;
    normalizeEquipment(s);s.motions={};s.part='';s.only=false;s.gear=true;
-   draw()
+   if(standard)s.angle=fitAngle(s);
+   draw({pose:standard})
  }
  function demo(key){
+   if(key==='light'||key==='surface'){
+     s.compare=key;s.compareAngle=0;s.wipe=true;s.divider=50;
+     openDialog('compare');commit();return
+   }
    if(key==='marks')return showMark(openingMark,false);
-   if(['recheck','refs','guide','ledger','ortho','compare','report'].includes(key)){openDialog(key);return}
+   if(['recheck','refs','guide','ledger','ortho','compare','report'].includes(key)){openDialog(key);commit();return}
    if(key==='antenna'){selectPart('head-d15');if(!s.only)toggleOnly();return}
    if(key==='side'||key==='back'){display.look(angles[key==='back'?'rear':'side']);closePhone();return}
    if(key==='mechanism'||key==='finish'){showTool(key==='mechanism'?'motion':'finish');return}
@@ -388,13 +443,32 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
  function act(action){
     if(!action)return;
     const [id,k]=action.split(':');
-    const dialogs=['ink-pair','modal','part-info','step-list','source','compare-part','compare-angle','ortho','copy','close-modal'];
+    const dialogs=['proof','proof-mode','proof-site','proof-pick','proof-stock','proof-tint','proof-step','proof-zoom','ink-pair','ink-scene','modal','part-info','step-list','source','compare-part','compare-angle','comparison','ortho','copy','close-modal'];
     if(modal.open&&!dialogs.includes(id))closeDialog(false);
     switch(id){
      case 'home':return goHome();
      case 'mark':{
         const keep=s.mark&&filteredMarks(s).some(m=>m.key===k);
         return showMark(k,!!keep);
+     }
+     case 'proof':return openProof(k);
+     case 'proof-step':return openProof(cyclePrint(s.proof,k==='prev'?-1:1));
+     case 'proof-zoom':return openProof(s.proof,+k);
+     case 'proof-mode':if(['sheet','trim','ink'].includes(k))return openProof(s.proof,1,k);return;
+     case 'proof-site':
+       if(findMark(k)?.id!==s.proof)return;
+       s.imprint=k;return openProof(s.proof,s.inkZoom,'trim');
+     case 'proof-pick':return openProof(k,1,'ink');
+     case 'proof-stock':{
+       const paper=sheets.find(g=>g.layer===+k);
+       if(paper)return openProof(paper.ids.includes(s.proof)?s.proof:paper.ids[0],1,'sheet');
+       return
+     }
+     case 'proof-tint':s.paperTone=!s.paperTone;return openProof(s.proof,s.inkZoom,'sheet');
+     case 'proof-mark':{
+        if(!findMark(k))return;
+        visitMark(s,k,false);s.macro=true;closePhone();
+        draw({pose:true,scroll:'mark'});ui.hit.focus();return
      }
      case 'ink-filter':return filterMarks(k);
      case 'ink-clear':return filterMarks('all',true);
@@ -408,7 +482,12 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
         s.angle=findMark(s.mark).readingAngle;
         return draw({pose:true,renderList:false})
      }
-     case 'ink-pair':s.recheck=markPairs[+k]?+k:0;openDialog('recheck');commit();return;
+     case 'ink-scene':{
+       const idx=overviewFor(+k);
+       if(idx<0)return;
+       s.fromPrint=+k;s.recheck=idx;openDialog('recheck');commit();return
+     }
+     case 'ink-pair':s.fromPrint=0;s.recheck=markPairs[+k]?+k:0;openDialog('recheck');commit();return;
      case 'tab':return jumpTab(k);
      case 'collapse':setSidebar(false);fitInPane();return;
      case 'expand':setSidebar(true);fitInPane();return;
@@ -470,14 +549,21 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
      case 'demo':return demo(k);
      case 'reset':return reset();
      case 'modal':{
-       if(k==='recheck')s.recheck=pairForMark(s.mark);
+       if(k==='prints'){s.imprint='';return openProof(findMark(s.mark)?.id||'H',1,'ink')}
+       if(k==='recheck'){s.fromPrint=0;s.recheck=pairForMark(s.mark)}
        openDialog(k);commit();return
      }
      case 'source':case 'part-info':case 'step-list':return openDialog(action);
      case 'close-modal':return closeDialog();
-     case 'compare-part':s.compare=k;s.compareAngle=0;return openDialog('compare');
-     case 'compare-angle':s.compareAngle=+k;return openDialog('compare');
-     case 'ortho':s.ortho=+k;return openDialog('ortho');
+     case 'comparison':{
+       if(s.modal!=='recheck'&&s.modal!=='compare')return;
+       s.wipe=k==='1';openDialog(s.modal);commit();
+       const el=$('wipe-range')||modal.querySelector('[data-action="comparison:0"]');
+       el?.focus({preventScroll:true});return
+     }
+     case 'compare-part':s.compare=k;s.compareAngle=0;openDialog('compare');commit();return;
+     case 'compare-angle':s.compareAngle=+k;openDialog('compare');commit();return;
+     case 'ortho':s.ortho=+k;openDialog('ortho');commit();return;
      case 'copy':return copyURL();
     }
  }
@@ -490,15 +576,50 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
    }
  });
  document.addEventListener('input',e=>{
-   if(e.target.id==='query')search(e.target.value);
+   if(e.target.id==='wipe-range'){
+     s.divider=Math.round(Math.max(0,Math.min(100,+e.target.value)));
+     $('wipe-box').style.setProperty('--divider',s.divider+'%');
+     e.target.setAttribute('aria-valuetext',s.divider+'% 位置');
+   }else if(e.target.id==='query')search(e.target.value);
    else if(e.target.dataset.range)changeRange(e.target.dataset.range,+e.target.value,false)
  });
  document.addEventListener('change',e=>{
-   if(e.target.dataset.range)changeRange(e.target.dataset.range,+e.target.value,true)
+   if(e.target.id==='wipe-range')commit();
+   else if(e.target.dataset.range)changeRange(e.target.dataset.range,+e.target.value,true)
  });
+ // Touch and pen use native scrolling. Grab with a mouse after magnifying.
+ let pan;
+ modal.addEventListener('pointerdown',event=>{
+    const el=event.target.closest('#proof-window');
+    if(!el||s.inkZoom===1||event.pointerType!=='mouse'||event.button!==0)return;
+    if(event.clientX-el.getBoundingClientRect().left>=el.clientWidth||event.clientY-el.getBoundingClientRect().top>=el.clientHeight)return;
+    pan={el,x:event.clientX+el.scrollLeft,y:event.clientY+el.scrollTop,id:event.pointerId,drag:false};
+    event.preventDefault()
+ });
+ modal.addEventListener('pointermove',event=>{
+    if(pan?.id!==event.pointerId||!pan)return;
+    if(!pan.drag){
+      const dx=pan.x-event.clientX-pan.el.scrollLeft,dy=pan.y-event.clientY-pan.el.scrollTop;
+      if(Math.hypot(dx,dy)<3)return;
+      pan.el.setPointerCapture(event.pointerId);pan.drag=true
+    }
+    pan.el.scrollLeft=pan.x-event.clientX;pan.el.scrollTop=pan.y-event.clientY
+ });
+ modal.addEventListener('pointerleave',()=>{if(!pan?.drag)pan=null});
+ for(let type of ['pointerup','pointercancel','lostpointercapture']){
+    modal.addEventListener(type,event=>{if(pan?.id===event.pointerId)pan=null})
+ }
  modal.addEventListener('cancel',e=>{e.preventDefault();closeDialog()});
  document.addEventListener('keydown',e=>{
-    if(modal.open)return;
+    if(modal.open){
+       if(s.modal==='prints'&&!e.ctrlKey&&!e.altKey&&!e.metaKey){
+          if(e.key==='['||e.key===']'){e.preventDefault();openProof(cyclePrint(s.proof,e.key==='['?-1:1))}
+          if(['=','+','-','0'].includes(e.key)){
+             e.preventDefault();openProof(s.proof,e.key==='0'?1:Math.max(1,Math.min(4,s.inkZoom*(e.key==='-'?.5:2))))
+          }
+       }
+       return
+    }
     if(e.key==='Escape'){
        if(document.documentElement.classList.contains('focus-screen')){document.documentElement.classList.remove('focus-screen');header()}
        else if(document.activeElement===$('query')&&s.query){search('')}
@@ -511,6 +632,7 @@ export function initApp({makeDisplay=createDisplay,model=null,study=null}={}){
     }
     if(e.key==='Enter'&&e.target.id==='query'){
        if(e.isComposing)return;
+       if(s.mark&&s.query.trim().normalize('NFKC').toUpperCase()==='J'){openProof('J');return}
        if(s.mark){let first=filteredMarks(s)[0];if(first){showMark(first.key);if(mobile())ui.hit.focus()}return}
        let first=parts.find(p=>match(p,s.query));if(first&&s.query.trim())selectPart(first.key);
        return

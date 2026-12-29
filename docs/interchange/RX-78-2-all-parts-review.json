@@ -1,0 +1,846 @@
+{
+ "name": "RX-78-2-all-parts",
+ "validator": "2.0.0-dev.3.10",
+ "numErrors": 0,
+ "numWarnings": 0,
+ "numInfos": 0,
+ "numHints": 0,
+ "triangles": 1022373,
+ "instances": 367,
+ "groups": 19,
+ "placements": 91,
+ "owners": 58,
+ "films": 71,
+ "maxTransform": 8.526512829121202e-14,
+ "groupGapMM": 10.15363555,
+ "views": [
+  {
+   "y": 0,
+   "pitch": 0,
+   "coverage": 97008,
+   "disagree": 0,
+   "meanAbs": 0
+  }
+ ],
+ "prints": [
+  {
+   "key": "head-c4-ア",
+   "coverage": 14908,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 12702,
+   "inside": 12702,
+   "iou": 1
+  },
+  {
+   "key": "head-c5-ウ",
+   "coverage": 22962,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 16888,
+   "inside": 16888,
+   "iou": 1
+  },
+  {
+   "key": "head-c5-イ",
+   "coverage": 27312,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 17948,
+   "inside": 17948,
+   "iou": 1
+  },
+  {
+   "key": "head-d20-え",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0.00000454,
+   "union": 2300,
+   "inside": 2300,
+   "iou": 1
+  },
+  {
+   "key": "head-d19-え",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2290,
+   "inside": 2290,
+   "iou": 1
+  },
+  {
+   "key": "chest-a13-こ",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2723,
+   "inside": 2723,
+   "iou": 1
+  },
+  {
+   "key": "chest-a20-か",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1734,
+   "inside": 1734,
+   "iou": 1
+  },
+  {
+   "key": "chest-a20-す",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3937,
+   "inside": 3937,
+   "iou": 1
+  },
+  {
+   "key": "chest-a20-ぬ",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 5480,
+   "inside": 5480,
+   "iou": 1
+  },
+  {
+   "key": "chest-a20-な",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3931,
+   "inside": 3931,
+   "iou": 1
+  },
+  {
+   "key": "chest-b8-か",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1549,
+   "inside": 1549,
+   "iou": 1
+  },
+  {
+   "key": "chest-b8-k",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 6060,
+   "inside": 6060,
+   "iou": 1
+  },
+  {
+   "key": "chest-b8-か-2",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1530,
+   "inside": 1530,
+   "iou": 1
+  },
+  {
+   "key": "chest-b8-l",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 6036,
+   "inside": 6036,
+   "iou": 1
+  },
+  {
+   "key": "chest-b8-o",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2073,
+   "inside": 2073,
+   "iou": 1
+  },
+  {
+   "key": "chest-b7-は",
+   "coverage": 53200,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 7484,
+   "inside": 7484,
+   "iou": 1
+  },
+  {
+   "key": "chest-b7-は-2",
+   "coverage": 53390,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 7507,
+   "inside": 7507,
+   "iou": 1
+  },
+  {
+   "key": "chest-b4-と",
+   "coverage": 49933,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2005,
+   "inside": 2005,
+   "iou": 1
+  },
+  {
+   "key": "chest-b4-と-2",
+   "coverage": 49933,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2005,
+   "inside": 2005,
+   "iou": 1
+  },
+  {
+   "key": "backpack-g10-の",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 7887,
+   "inside": 7887,
+   "iou": 1
+  },
+  {
+   "key": "backpack-g10-う",
+   "coverage": 54786,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3351,
+   "inside": 3351,
+   "iou": 1
+  },
+  {
+   "key": "backpack-g10-う-2",
+   "coverage": 54786,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3347,
+   "inside": 3347,
+   "iou": 1
+  },
+  {
+   "key": "backpack-g11-1-か",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1734,
+   "inside": 1734,
+   "iou": 1
+  },
+  {
+   "key": "backpack-g11-2-か",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1734,
+   "inside": 1734,
+   "iou": 1
+  },
+  {
+   "key": "waist-e15-し",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2579,
+   "inside": 2579,
+   "iou": 1
+  },
+  {
+   "key": "waist-e14-ね",
+   "coverage": 46360,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1671,
+   "inside": 1671,
+   "iou": 1
+  },
+  {
+   "key": "right-arm-f13-i",
+   "coverage": 52820,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 5771,
+   "inside": 5771,
+   "iou": 1
+  },
+  {
+   "key": "right-arm-f13-h",
+   "coverage": 55011,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 4517,
+   "inside": 4517,
+   "iou": 1
+  },
+  {
+   "key": "right-arm-f13-く",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3696,
+   "inside": 3696,
+   "iou": 1
+  },
+  {
+   "key": "right-arm-f10-お",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2454,
+   "inside": 2454,
+   "iou": 1
+  },
+  {
+   "key": "right-arm-f10-せ",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3094,
+   "inside": 3094,
+   "iou": 1
+  },
+  {
+   "key": "right-arm-e1-い",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1728,
+   "inside": 1728,
+   "iou": 1
+  },
+  {
+   "key": "right-arm-e2-き",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 7230,
+   "inside": 7230,
+   "iou": 1
+  },
+  {
+   "key": "right-arm-g3-す",
+   "coverage": 49444,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3578,
+   "inside": 3578,
+   "iou": 1
+  },
+  {
+   "key": "left-arm-f13-b",
+   "coverage": 32825,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3319,
+   "inside": 3319,
+   "iou": 1
+  },
+  {
+   "key": "left-arm-f13-h",
+   "coverage": 54883,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 4517,
+   "inside": 4517,
+   "iou": 1
+  },
+  {
+   "key": "left-arm-f13-i",
+   "coverage": 52820,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 5771,
+   "inside": 5771,
+   "iou": 1
+  },
+  {
+   "key": "left-arm-f13-く",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3696,
+   "inside": 3696,
+   "iou": 1
+  },
+  {
+   "key": "left-arm-f10-お",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2462,
+   "inside": 2462,
+   "iou": 1
+  },
+  {
+   "key": "left-arm-f10-そ",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3124,
+   "inside": 3124,
+   "iou": 1
+  },
+  {
+   "key": "left-arm-e1-あ",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1723,
+   "inside": 1723,
+   "iou": 1
+  },
+  {
+   "key": "left-arm-e2-き",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 7230,
+   "inside": 7230,
+   "iou": 1
+  },
+  {
+   "key": "left-arm-g4-す",
+   "coverage": 49444,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3592,
+   "inside": 3592,
+   "iou": 1
+  },
+  {
+   "key": "right-leg-f6-し",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2078,
+   "inside": 2078,
+   "iou": 1
+  },
+  {
+   "key": "right-leg-f5-え",
+   "coverage": 50605,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1096,
+   "inside": 1096,
+   "iou": 1
+  },
+  {
+   "key": "right-leg-f5-そ",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3080,
+   "inside": 3080,
+   "iou": 1
+  },
+  {
+   "key": "right-leg-f9-に",
+   "coverage": 54896,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 5423,
+   "inside": 5423,
+   "iou": 1
+  },
+  {
+   "key": "right-leg-f12-き",
+   "coverage": 53183,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 5203,
+   "inside": 5203,
+   "iou": 1
+  },
+  {
+   "key": "right-leg-f12-そ",
+   "coverage": 49470,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3542,
+   "inside": 3542,
+   "iou": 1
+  },
+  {
+   "key": "right-leg-e6-い",
+   "coverage": 52719,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3489,
+   "inside": 3489,
+   "iou": 1
+  },
+  {
+   "key": "left-leg-f8-し",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2083,
+   "inside": 2083,
+   "iou": 1
+  },
+  {
+   "key": "left-leg-f7-え",
+   "coverage": 50605,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1089,
+   "inside": 1089,
+   "iou": 1
+  },
+  {
+   "key": "left-leg-f7-せ",
+   "coverage": 53124,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3103,
+   "inside": 3103,
+   "iou": 1
+  },
+  {
+   "key": "left-leg-f9-に",
+   "coverage": 54896,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 5426,
+   "inside": 5426,
+   "iou": 1
+  },
+  {
+   "key": "left-leg-f12-き",
+   "coverage": 53183,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 5202,
+   "inside": 5202,
+   "iou": 1
+  },
+  {
+   "key": "left-leg-f12-せ",
+   "coverage": 49414,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3530,
+   "inside": 3530,
+   "iou": 1
+  },
+  {
+   "key": "left-leg-e5-あ",
+   "coverage": 52719,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3493,
+   "inside": 3493,
+   "iou": 1
+  },
+  {
+   "key": "right-foot-a16-う",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 10615,
+   "inside": 10615,
+   "iou": 1
+  },
+  {
+   "key": "right-foot-a16-さ",
+   "coverage": 52290,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3368,
+   "inside": 3368,
+   "iou": 1
+  },
+  {
+   "key": "right-foot-a14-つ",
+   "coverage": 50635,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3208,
+   "inside": 3208,
+   "iou": 1
+  },
+  {
+   "key": "right-foot-a15-さ",
+   "coverage": 49464,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3502,
+   "inside": 3502,
+   "iou": 1
+  },
+  {
+   "key": "right-foot-a15-ぬ",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 5500,
+   "inside": 5500,
+   "iou": 1
+  },
+  {
+   "key": "right-foot-a15-な",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3951,
+   "inside": 3951,
+   "iou": 1
+  },
+  {
+   "key": "right-foot-e3-お",
+   "coverage": 50910,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2447,
+   "inside": 2447,
+   "iou": 1
+  },
+  {
+   "key": "right-foot-f2-あ",
+   "coverage": 51919,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 4224,
+   "inside": 4224,
+   "iou": 1
+  },
+  {
+   "key": "left-foot-a16-う",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 10615,
+   "inside": 10615,
+   "iou": 1
+  },
+  {
+   "key": "left-foot-a16-け",
+   "coverage": 52290,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3378,
+   "inside": 3378,
+   "iou": 1
+  },
+  {
+   "key": "left-foot-a14-つ",
+   "coverage": 50142,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3162,
+   "inside": 3162,
+   "iou": 1
+  },
+  {
+   "key": "left-foot-a15-け",
+   "coverage": 50146,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3436,
+   "inside": 3436,
+   "iou": 1
+  },
+  {
+   "key": "left-foot-e3-お",
+   "coverage": 50910,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2456,
+   "inside": 2456,
+   "iou": 1
+  },
+  {
+   "key": "left-foot-f2-い",
+   "coverage": 51919,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 4235,
+   "inside": 4235,
+   "iou": 1
+  },
+  {
+   "key": "core-a12-た",
+   "coverage": 54618,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3788,
+   "inside": 3788,
+   "iou": 1
+  },
+  {
+   "key": "core-d12-く",
+   "coverage": 54128,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 7292,
+   "inside": 7292,
+   "iou": 1
+  },
+  {
+   "key": "core-a11-た",
+   "coverage": 54618,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3788,
+   "inside": 3788,
+   "iou": 1
+  },
+  {
+   "key": "core-d13-く",
+   "coverage": 54128,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 7292,
+   "inside": 7292,
+   "iou": 1
+  },
+  {
+   "key": "core-a8-m",
+   "coverage": 45269,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 6865,
+   "inside": 6865,
+   "iou": 1
+  },
+  {
+   "key": "core-a8-n",
+   "coverage": 45269,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 6872,
+   "inside": 6872,
+   "iou": 1
+  },
+  {
+   "key": "core-b1-こ",
+   "coverage": 45873,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 4852,
+   "inside": 4852,
+   "iou": 1
+  },
+  {
+   "key": "shield-d22-ふ",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 5717,
+   "inside": 5717,
+   "iou": 1
+  },
+  {
+   "key": "shield-d22-ひ",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 5783,
+   "inside": 5783,
+   "iou": 1
+  },
+  {
+   "key": "shield-d22-ち",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2306,
+   "inside": 2306,
+   "iou": 1
+  },
+  {
+   "key": "shield-d22-て",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 4172,
+   "inside": 4172,
+   "iou": 1
+  },
+  {
+   "key": "rifle-k20-a",
+   "coverage": 27970,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3319,
+   "inside": 3319,
+   "iou": 1
+  },
+  {
+   "key": "rifle-k20-f",
+   "coverage": 29288,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1505,
+   "inside": 1505,
+   "iou": 1
+  },
+  {
+   "key": "napalm-g14-e",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2169,
+   "inside": 2169,
+   "iou": 1
+  },
+  {
+   "key": "bazooka-d1-b",
+   "coverage": 45575,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3082,
+   "inside": 3082,
+   "iou": 1
+  },
+  {
+   "key": "bazooka-d1-g",
+   "coverage": 32356,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2260,
+   "inside": 2260,
+   "iou": 1
+  },
+  {
+   "key": "bazooka-k19-c",
+   "coverage": 55100,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 3372,
+   "inside": 3372,
+   "iou": 1
+  },
+  {
+   "key": "bazooka-k8-d",
+   "coverage": 47712,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 2145,
+   "inside": 2145,
+   "iou": 1
+  },
+  {
+   "key": "sabers-d3-1-お",
+   "coverage": 37643,
+   "disagree": 0,
+   "meanAbs": 0,
+   "union": 1423,
+   "inside": 1423,
+   "iou": 1
+  },
+  {
+   "key": "sabers-d3-2-お",
+   "coverage": 37643,
+   "disagree": 0,
+   "meanAbs": 0.00000664,
+   "union": 1408,
+   "inside": 1408,
+   "iou": 1
+  }
+ ]
+}

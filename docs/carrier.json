@@ -1,0 +1,310 @@
+{
+  "samples": 4343,
+  "pairs": 2801740,
+  "broad": 23873,
+  "intersections": 0,
+  "paths": [
+    {
+      "name": "unit",
+      "pairs": 1010,
+      "broad": 237,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "unit napalm-g12-1",
+      "pairs": 1010,
+      "broad": 135,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "unit napalm-g12-2",
+      "pairs": 1010,
+      "broad": 135,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "unit napalm-g14",
+      "pairs": 1010,
+      "broad": 161,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "unit napalm-g13",
+      "pairs": 1010,
+      "broad": 210,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "unit napalm-g15",
+      "pairs": 1010,
+      "broad": 161,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "unit tray",
+      "pairs": 1010,
+      "broad": 0,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "unit spread napalm",
+      "pairs": 1010,
+      "broad": 0,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14",
+      "pairs": 7070,
+      "broad": 501,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 napalm-g12-1",
+      "pairs": 7070,
+      "broad": 353,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 napalm-g12-2",
+      "pairs": 7070,
+      "broad": 353,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 napalm-g14",
+      "pairs": 7070,
+      "broad": 225,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 napalm-g13",
+      "pairs": 7070,
+      "broad": 346,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 napalm-g15",
+      "pairs": 7070,
+      "broad": 273,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 rifle-k1",
+      "pairs": 7070,
+      "broad": 476,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 rifle-k4",
+      "pairs": 7070,
+      "broad": 486,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 rifle-k17",
+      "pairs": 7070,
+      "broad": 494,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 rifle-k15",
+      "pairs": 7070,
+      "broad": 501,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 rifle-k13",
+      "pairs": 7070,
+      "broad": 501,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 rifle-k14",
+      "pairs": 7070,
+      "broad": 501,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 tray",
+      "pairs": 7070,
+      "broad": 0,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 spread napalm",
+      "pairs": 7070,
+      "broad": 0,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 spread rifle",
+      "pairs": 7070,
+      "broad": 454,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "step14 spread rifle+napalm",
+      "pairs": 7070,
+      "broad": 0,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm",
+      "pairs": 156550,
+      "broad": 1146,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm napalm-g12-1",
+      "pairs": 156550,
+      "broad": 760,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm napalm-g12-2",
+      "pairs": 156550,
+      "broad": 972,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm napalm-g14",
+      "pairs": 156550,
+      "broad": 760,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm napalm-g13",
+      "pairs": 156550,
+      "broad": 725,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm napalm-g15",
+      "pairs": 156550,
+      "broad": 803,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm rifle-k1",
+      "pairs": 156550,
+      "broad": 1048,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm rifle-k4",
+      "pairs": 156550,
+      "broad": 1077,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm rifle-k17",
+      "pairs": 156550,
+      "broad": 1128,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm rifle-k15",
+      "pairs": 156550,
+      "broad": 1144,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm rifle-k13",
+      "pairs": 156550,
+      "broad": 1117,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm rifle-k14",
+      "pairs": 156550,
+      "broad": 1144,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm tray",
+      "pairs": 156550,
+      "broad": 193,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm spread napalm",
+      "pairs": 156550,
+      "broad": 279,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm spread rifle",
+      "pairs": 156550,
+      "broad": 856,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "arm spread rifle+napalm",
+      "pairs": 156550,
+      "broad": 202,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "grip 51",
+      "pairs": 7070,
+      "broad": 501,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "grip 100",
+      "pairs": 7070,
+      "broad": 501,
+      "intersections": 0,
+      "first": null
+    },
+    {
+      "name": "carry",
+      "pairs": 161600,
+      "broad": 3014,
+      "intersections": 0,
+      "first": null
+    }
+  ],
+  "maxSlip": 3.056159864571352e-14
+}

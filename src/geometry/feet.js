@@ -1,167 +1,37 @@
-import {pocket} from './pocket.js';
-import {stamp} from './marks.js';
-import {factory,sub,box,loft,shape,side,flat,rings,rod,cyl,tube,disk,ball,strut,sides,motion,slide,polyhedron,shell,oct,D} from './tools.js';
+// 7(1–6). The arch and the short toe fold about separate axes. Both
+// rods at the front share a ball, and the other pair is behind the ankle.
+import {factory,sides,motion} from './tools.js';
 import {footHome,which} from './joints.js';
+import {ankle,ankleHome,bootBall,ankleTravel,cuffAxis} from './ankle.js';
+import {skeleton,frontPin,rearPin,lastPin} from './sole.js';
+import {redShoe,uppers} from './shoes.js';
+import {guards} from './cuffs.js';
 
-// p.14–15. The heel, ball and tip can be inspected separately from below.
-// Sections are defined from heel to toe: Z, bottom/top elevation, bottom/top width.
-function lengthwise(p,c,rr){
-  const q=sub(p,[0,0,0],[90,0,0]);
-  rings(q,c,rr.map(([z,a,b,w,v,k=.24])=>{
-    let h=w*.5,t=v*.5;
-    return [[-t+k,z,-b],[t-k,z,-b],[t,z,-b+k],[h,z,-a-k],[h-k,z,-a],[-h+k,z,-a],[-h,z,-a-k],[-t,z,-b+k]]
-  }),29)
-}
-export function feet(){for(let s of sides)foot(s)}
-function foot(s){
-  const key=which(s),rest=footHome(s),P=factory(key+'-foot',rest);
-  const toe=motion(key+'Toe',[0,3.31,20.86],'x',-24);
-  const heel=motion(key+'Heel',[0,5.11,1.08],'x',25);
-  const guard=motion(key+'Cuff',[0,16.56,0],'x',-15);
-  const H=factory(key+'-foot',rest,[heel]);
-  const T=factory(key+'-foot',rest,[toe]);
-  const G=factory(key+'-foot',rest,[guard]);
-  let p=P('J18',[0,3,5],{joint:'脚掌主框锁住足底双环和后跟铰链'});
-  flat(p,'graphite',[[-5.84,-5.76],[5.84,-5.76],[6.36,3.81],[8.53,6.36],[8.76,17.42],[6.16,21.13],[-6.16,21.13],[-8.76,17.42],[-8.53,6.36],[-6.36,3.81]],4.48,3.33,.37);
-  box(p,'iron',0,6.58,4.71,12.42,3.29,12.56,.52);
-  tube(p,'carbon',0,8.64,0,5.76,3.53,5.46);
-  for(let f of sides)box(p,'alloy',f*4.82,7.74,11.38,3.55,3.31,7.56,.62);
-  p=H('J24',[0,1,-10],{joint:'横轴穿入 J18，带动后跟上下屈曲'});
-  tube(p,'graphite',0,5.11,1.08,2.27,1.53,16.46,'x');
-  for(let f of sides){
-    box(p,'iron',f*6.16,5.4,-2.89,3.22,4.59,7.69,.65);
-    cyl(p,'steel',f*6.99,5.08,-5.76,1.07,4.19);
-  }
-  box(p,'graphite',0,4.75,-6.51,12.62,2.92,3.05,.26);
-  p=P('PC5',[0,9,1],{joint:'脚掌球形软套，连接 J8'});
-  tube(p,'rubber',0,8.28,0,3.87,2.64,5.38);
-  cyl(p,'rubber',0,5.76,0,3.76,.9);
-  p=P('J19',[0,-10,3],{joint:'沿 J18 底面装入，双圆环向下'});
-  box(p,'carbon',0,2.21,5.54,10.06,2.73,21.09,.51);
-  for(let z of [.47,10.63]){
-    tube(p,'graphite',0,1.16,z,4.59,3.76,1.76,'y',32);
-    tube(p,'steel',0,.59,z,4.26,3.94,.37,'y',32);
-    cyl(p,'rubber',0,.86,z,3.79,.63,'y',3.79,32);
-    tube(p,'iron',0,.71,z,3.31,2.92,.76);
-    tube(p,'alloy',0,.69,z,2.11,1.77,.52);
-    cyl(p,'carbon',0,.49,z,1.73,.42);
-    for(let j=0;j<6;j++){
-      let n=sub(p,[0,.88,z],[0,j*60,0]);
-      box(n,'graphite',0,0,2.78,.72,.46,1.76,.09);
-    }
-  }
-  // The red mouldings have U openings. Each side wall meets the moulded flange at the rear or tip.
-  p=H('A16',[0,-9,-10],{joint:'后跟红色底板套入 J24 外侧'});
-  lengthwise(p,'red',[[-9.48,0,3.87,13.67,12.82],[-8.82,0,4.08,15.14,13.99],[-5.82,0,4.24,19.58,18.22],[-4.91,0,4.31,19.84,18.53]]);
-  for(let n of sides){
-    let g=sub(p,[7.48*n,0,0]);
-    lengthwise(g,'red',[[-5.12,0,4.3,4.92,3.74],[.53,0,4.72,5.46,4.52],[.99,0,4.59,5.36,4.37]]);
-    box(p,'vermilion',n*7.21,.21,-4.88,3.47,.47,6.21,.17);
-    cyl(p,'maroon',n*7.16,.03,-6.33,.76,.29);
-    cyl(p,'carbon',n*7.16,.044,-6.33,.41,.21);
-    cyl(p,'maroon',n*7.64,.03,-.58,1.42,.19);
-    cyl(p,'graphite',n*7.64,.053,-.58,1.19,.17);
-    box(p,'crimson',4.03*n,.04,-7.33,.91,.18,2.57,.13);
-  }
-  stamp(p,'う','红色后跟正后方',[0,1.96,-9.48],2.47,[0,180,0]);
-  stamp(p,s>0?'け':'さ','红色后跟外侧',[s*9.99,1.79,-1.91],3.81,[-6,s*90,0,'YXZ']);
-  p=H('F3',[0,7,-12],{joint:'从上方罩住后跟两侧'});
-  lengthwise(p,'white',[[-9.07,3.94,7.86,13.21,12.49],[-6.08,4.11,8.81,18.47,16.47],[-4.42,4.21,9.06,18.46,15.74],[.89,4.66,9.21,18.72,16.47]]);
-  for(let n of sides)box(p,'white',7.3*n,8.19,-2.21,1.41,2.04,6.14,.29);
-  for(let n of sides){
-    p=P(n<0?'J21':'J20',[n*12,1,10],{joint:'前掌连杆固定在 J18 两侧'});
-    side(p,'graphite',[[1.37,4.64],[4.12,8.42],[17.53,7.37],[21.31,4.42],[20.47,2.13],[3.66,1.77]],n*6.84,3.14,.3);
-    tube(p,'steel',n*7.28,3.31,20.86,1.82,.93,2.36,'x');
-    for(let i=0;i<3;i++)box(p,'iron',8.23*n,5.31,6.52+i*3.84,1.92,3.81,1.37,.22);
-    p=H(n<0?'J23':'J22',[n*13,2,-6],{joint:'后掌连杆绕后跟铰链旋转'});
-    box(p,'graphite',n*6.11,5.31,-2.47,2.91,2.77,6.63,.36);
-    tube(p,'alloy',n*7.68,5.11,1.08,1.41,.69,1.73,'x');
-    cyl(p,'steel',n*6.98,6.45,-5.38,1.24,1.63);
-  }
-  p=T('J25',[0,2,17],{joint:'脚尖轴压入前掌连杆'});
-  cyl(p,'iron',0,3.31,20.86,1.19,17.4,'x');
-  box(p,'graphite',0,3.91,23.28,12.61,3.24,4.55,.53);
-  for(let n of sides)box(p,'alloy',n*4.37,3.91,24.96,2.26,2.44,3.27,.37);
-  p=T('A14',[0,-6,17],{joint:'单独的红色脚尖，随 J25 抬起'});
-  lengthwise(p,'red',[[21.03,0,6.59,22.3,18.99],[26.91,0,6.72,22.36,17.13],[30.44,.12,2.38,16.83,15.17],[31.3,.41,.94,15.11,14.81,.14]]);
-  for(let n of sides){
-    box(p,'vermilion',4.86*n,.14,25.52,3.93,.34,6.98,.16);
-    box(p,'crimson',4.86*n,.032,24.13,2.99,.14,.36,.046)
-  }
-  stamp(p,'つ','红色脚尖外侧',[s*10.76,1.81,23.96],4.33,[-19,89*s,1.5*s,'YXZ']);
-  p=P('A15',[0,-11,9],{joint:'前掌红色底板，保留脚底内构开口'});
-  for(let n of sides){
-    let g=sub(p,[7.81*n,0,0]);
-    let a=[ [1.24,0,4.75,5.18,4.17],[3.31,0,4.93,5.79,4.56],[15.98,0,6.14,6.49,4.85] ];
-    lengthwise(g,'red',a);
-    box(p,'vermilion',n*7.64,.09,11.68,4.42,.28,7.71,.11);
-    cyl(p,'maroon',n*7.29,.022,13.54,.91,.28);
-    cyl(p,'carbon',n*7.29,.04,13.54,.47,.2);
-    cyl(p,'maroon',n*7.82,.023,4.26,1.59,.21);
-    cyl(p,'graphite',n*7.82,.061,4.26,1.29,.19);
-  }
-  lengthwise(p,'red',[[15.74,0,6.13,22.12,20.63],[20.86,0,6.56,22.33,19.12]]);
-  box(p,'crimson',0,.01,18.94,3.41,.17,1.56,.08);
-  stamp(p,s>0?'け':'さ','前掌外侧',[s*10.93,1.89,17.98],3.86,[-12,s*90,0,'YXZ']);
-  if(s<0){
-    stamp(p,'ぬ','右前掌内侧靠脚尖',[10.81,2.19,12.26],1.92,[-8,91,0,'YXZ']);
-    stamp(p,'な','右前掌内侧靠脚跟',[10.61,2.19,8.97],1.93,[-8,91,0,'YXZ']);
-  }
-  p=P('F1',[0,9,12],{joint:'覆盖前掌，后缘留出踝部结构'});
-  lengthwise(p,'white',[[1.22,4.71,9.19,18.87,16.29],[5.25,4.97,12.16,19.28,16.12],[9.43,5.38,12.71,19.84,15.61],[14.19,5.82,11.32,20.29,15.12],[20.66,6.43,10.07,19.18,14.57],[25.71,6.59,7.49,17.48,15.87,.16],[26.9,6.66,6.99,17.07,16.15,.06]]);
-  box(p,'carbon',0,12.37,8.79,5.82,.98,7.42,.14);
-  for(let n of sides){
-    p=P('J2',[n*9,6,9],{joint:'从脚背上方插入，外套 J1'});
-    for(let k of sides)rod(p,'nickel',[n*3.58+k*.91,10.22,7.42],[n*3.51+k*.91,18.77,4.12],.71);
-    ball(p,'steel',n*3.58,10.45,7.31,1.4);
-    p=P('J1',[n*12,13,5],{joint:'缸体连接 J6 与 J2'});
-    for(let k of sides)rod(p,'alloy',[n*3.53+k*1.09,15.02,5.51],[n*3.52+k*1.09,20.11,3.89],1.04);
-    box(p,'graphite',n*3.52,19.89,3.86,4.59,1.97,2.89,.27);
-  }
-
-  p=P('J8',[0,8,-2],{joint:'下端球头连接 PC5，上端接入 J6'});
-  ball(p,'iron',0,8.88,0,2.82);
-  cyl(p,'steel',0,12.41,0,2.24,5.93);
-  tube(p,'graphite',0,15.89,0,3.75,2.25,7.46,'x');
-  p=P('J6',[0,15,-1],{joint:'脚踝轴座，与小腿 J10 对接'});
-  box(p,'graphite',0,17.36,0,10.33,8.12,8.38,.97);
-  box(p,'iron',0,20.27,0,11.44,4.76,10.39,.85);
-  tube(p,'alloy',0,22.13,0,4.13,2.11,2.88);
-  for(let j=0;j<3;j++)box(p,'carbon',0,18.25+j*1.52,-4.4,6.37,1.05,1.68,.13);
-  p=P('J7',[s*13,6,0],{joint:'贯穿轴座，固定踝部两侧'});
-  cyl(p,'iron',0,16.56,0,2.23,17.98,'x');
-  for(let n of sides){
-    tube(p,'graphite',n*6.63,16.56,0,4.14,2.26,2.56,'x');
-    tube(p,'steel',n*7.78,16.56,0,3.55,2.61,1.24,'x');
-  }
-  p=G('J17',[0,4,15],{joint:'踝部护圈内侧的转动托架'});
-  for(let n of sides){
-    tube(p,'graphite',n*8.36,16.56,0,4.49,2.37,1.51,'x');
-    strut(p,'iron',[n*8.36,16.11,0],[n*8.42,14.14,10.54],1.48,3.58,.17);
-  }
-  box(p,'graphite',0,14.25,10.76,17.66,3.29,1.73,.33);
-  p=G('E3',[0,8,22],{joint:'踝部前护圈以两侧圆盖为轴抬起'});
-  // The front trapezoid sits lower than either side. The upper edge slopes gently forward.
-  const band=[
-    [[-9.81,12.63,1.81],[9.81,12.63,1.81],[10.61,10.86,11.67],[7.46,10.13,15.26],[-7.46,10.13,15.26],[-10.61,10.86,11.67]],
-    [[-9.89,12.94,1.7],[9.89,12.94,1.7],[10.66,11.09,11.84],[7.58,10.37,15.4],[-7.58,10.37,15.4],[-10.66,11.09,11.84]],
-    [[-9.51,19.97,2.27],[9.51,19.97,2.27],[9.31,17.88,10.07],[6.67,17.45,13.12],[-6.67,17.45,13.12],[-9.31,17.88,10.07]],
-    [[-9.29,20.15,2.37],[9.29,20.15,2.37],[9.14,18.03,10.05],[6.67,17.61,12.93],[-6.67,17.61,12.93],[-9.14,18.03,10.05]]
-  ];
-  // Convert each perimeter into a U section open at the back.
-  const rim=sub(p,[0,1.17,.51]);
-  stamp(rim,'お','踝甲前缘',[s*1.54,11.6,15.09],2.41,[-17,0,0]);
-  rings(rim,'white',band.map(a=>a.slice(1).concat(a.slice(0,1)).concat(a.slice(1).concat(a.slice(0,1)).reverse().map(([x,y,z])=>[x-Math.sign(x)*1.32,y,z>4?z-1.49:z]))),33);
-  for(let n of sides) {
-    p=G(n>0?'E10':'E11',[n*18,0,0],{joint:'凹槽朝外，装在踝部横轴端面'});
-    cyl(p,'white',n*10.11,16.56,0,4.67,3.99,[n,0,0],4.29,36);
-    tube(p,'white',n*12.298,16.56,0,4.35,3.56,.727,'x',36);
-    cyl(p,'alloy',n*12.109,16.56,0,3.57,.088,'x',3.57,36);
-    const cap=cyl(p,'white',n*12.311,16.56,0,3.412,.471,[n,0,0],3.336,36);
-    pocket(cap,[n*12.546,16.56,0],[0,n*90,n*51],6.49,.892,.33,{floor:'off',wall:'seam',reach:.177,radius:.109});
-  }
-  p=P('F2',[0,6,-19],{joint:'从踝部后面扣入，顶端凹槽向上'});
-  stamp(p,s>0?'あ':'い','后踝护甲下缘',[s*2.88,13.46,-7.69],2.58,[0,180,0]);
-  shape(p,'white',[[-6.94,9.66],[6.94,9.66],[6.99,15.41],[5.68,20.35],[4,20.35],[4,15.73],[-4,15.73],[-4,20.35],[-5.68,20.35],[-6.99,15.41]],-6.23,2.91,.27);
-  for(let n of sides)side(p,'white',[[-6.69,9.65],[.21,10.63],[2.05,14.66],[1.71,19.88],[-5.37,20.33]],n*6.16,1.78,.36);
+export const arches={arch:21.085,toe:-24.817,heel:21.173,cuff:-16.892,lift:-10.908,rearPitch:10.852,rearHeel:11.346};
+export function feet(){
+ for(let s of sides){
+   const key=which(s),rest=footHome(s),name=key+'-foot';
+   const ankleTurn=motion(key+'Ankle',bootBall,'x',ankleTravel);
+   const ankleBase=[ankleTurn];
+   const guard={...motion(key+'Cuff',cuffAxis,'x',arches.cuff),base:arches.lift};
+   const arch=motion(key+'Arch',frontPin,'x',arches.arch);
+   const heel=motion(key+'Heel',rearPin,'x',arches.heel);
+   const toe=motion(key+'Toe',lastPin,'x',arches.toe);
+   const P=factory(name,ankleHome(s)),S=factory(name,rest,ankleBase);
+   const H=factory(name,rest,[heel,...ankleBase]),F=factory(name,rest,[arch,...ankleBase]);
+   const T=factory(name,rest,[toe,arch,...ankleBase]);
+   const G=factory(name,ankleHome(s),[guard]);
+   skeleton(S,H,F,T);
+   redShoe(s,H,F,T);
+   uppers(H,F);
+   ankle(s,P,S,ankleTurn);
+   // The rear clip and the front hoop seat on the same axle. The
+   // clearance under the shin is shared by the two movements of the
+   // sole. Estimate F2's follow-through, without distorting the clip.
+   const R=factory(name,ankleHome(s),[
+      motion(key+'Ankle',cuffAxis,'x',arches.rearPitch),
+      motion(key+'Heel',cuffAxis,'x',arches.rearHeel)
+   ]);
+   guards(s,G,R);
+ }
 }

@@ -1,0 +1,6604 @@
+{
+ "edition": "MG 1/100 RX-78-2 ガンダム Ver.2.0 · 2008-07-26",
+ "manual": {
+  "id": 557,
+  "catalog": "2028924",
+  "cover": "0155520",
+  "jan": [
+   "4543112555205",
+   "4573102615831"
+  ],
+  "file": "557.pdf",
+  "bytes": 3785660,
+  "sha256": "0b26ab7c86a8abd6ce2274c0ee69fa93e3d1484da0f77da7a39dc3e29ef073ac",
+  "pdfSpreads": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "closeRead": [
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "note": "建模修订第 3 轮。搜索记录是查找时使用的实际词组，包含事后证伪的拼法和版本猜测。证据按原文与图中可见部分判断。images 为选用的校准或旁证照片索引，不随代码分发原始照片。图号为本项目索引，另列原站地址或文内文件名。每个来源可覆盖多个观察点，分组用途并非声称每张照片都含全部特征。",
+ "discovery": {
+  "engine": "Yahoo! JAPAN 検索",
+  "parameter": "p",
+  "successfulQueries": 293,
+  "groups": [
+   {
+    "ids": [
+     0,
+     17
+    ],
+    "topics": "套件、量尺、素组、头部、原纸与肩甲",
+    "queries": [
+     "バンダイ MG 1/100 RX-78-2ガンダム Ver2.0 2028924 0155520 取扱説明書 公式 2008",
+     "MG \"ガンダム Ver.2.0\" \"全高\" 模型実測 頭頂 サイズ 定規 1/100",
+     "MG 1/100 RX-78-2 ガンダム Ver.2.0 素組み レビュー 真横 後ろ 可動 つや",
+     "MG RX-78-2 Gundam 2.0 straight build side rear close-up calipers height MG 2008",
+     "MG 元祖 高达 2.0 素组 正面 背面 身高 实测 发色 细节 RX-78-2",
+     "MG RX-78-2 ガンダム Ver.2.0 デカール 付属 マーキングシール 台紙 開封 大きい 写真 2008 -水転写",
+     "MG ガンダム Ver.2.0 付属 転写 デカール 「WHITE BASE」 102 肩 ガンダムデカール 実物",
+     "MG 1/100 RX-78-2 \"ver 2.0\" Gundam dry transfer sticker decal sheet scan 2008 kit \"GUNDAM\" close up",
+     "ガンプラ MG RX-78-2ガンダム Ver.2.0 レビュー 付属シール ランナー site:gundamsblog.net",
+     "MG ガンダム Ver.2.0 顔 頭部 バルカン ダクト マスク D17 素組み 拡大",
+     "MG ガンダム Ver.2.0 シールド 裏 覗き窓 胸 ダクト 黄 B8 コックピット 開閉 組み立て",
+     "MG 1/100 RX-78-2 ガンダム Ver.2.0 素組み 脚部 スネ 膝 足裏 ランドセル バーニア 接写",
+     "MG RX-78-2 2.0 ガンダム 素組み サーベル クリアパーツ コアファイター キャノピー 光沢 表面",
+     "MG ガンダムver2.0 マーキング 仮組み デカール E.F.S.F 102 作製 完成 貼ってみた",
+     "MG ガンダム Ver.2.0 ビームライフル ハイパーバズーカ スーパーナパーム シール デカール 拡大",
+     "MG RX-78-2 2.0 Ver.2.0 컴플리트 마킹 데칼 건담 사진 어깨 백팩 달롱넷",
+     "万代 MG RX-78-2 2.0 贴纸 刮贴 原盒 转印贴 细节 图样 警示字 说明书",
+     "MG 1/100 ガンダムVer.2.0 ガンダムデカール 未使用 マーキングシール 付属品 2.0 譲 写真 -水転写"
+    ]
+   },
+   {
+    "ids": [
+     18,
+     39
+    ],
+    "topics": "原纸、警示文字、模型开盒与成品",
+    "queries": [
+     "MG ガンダム Ver.2.0 腕部 手首 肘 指 手のひら 付属 レビュー パチ組み 可動 合わせ目",
+     "MG RX-78-2 ver 2.0 原盒 成品 刮贴 组装 2008 \"万代\" site:78dm.net",
+     "MG ガンダムver.2.0 付属シール ガンダムデカール マーキング 2008年7月 パーツ 検品 -rg -一番くじ -3.0",
+     "\"MG\" \"ガンダムVer.2.0\" \"デカール\" シール 2008 完成 付属 -RG -一番くじ -水転写 -リアルタイプ",
+     "MG RX 78-2 ガンダムver.2.0 デカール 表示 シールのみ \"シール\" 開封 2008 付属 -RG -一番くじ site:auctions.yahoo.co.jp",
+     "MG Gundam RX-78-2 (2.0) decals \"runners\" dry transfer unboxing 2008 blogspot scan review 1/100 -RG -3.0",
+     "\"MG\" \"RX-78-2\" \"2.0\" 2008 sticker decal Gundam dry sheet 1/100 blogspot gunpla unboxing wordpress -RG",
+     "MG RX-78-2 퍼스트 건담 2.0 데칼 2008 드라이 1/100 가조립 씰 문양 -RG",
+     "MG 1/100 ガンダムVer.2.0 素組み 付属シール  FRONT REAR 102 乾式 デカール 2008 ガンプラ -RG before:2014-01-01",
+     "RX-78-2 ガンダム Ver2.0 \"MG\" \"全高\" 本体 組み立て ブログ 実寸 測ってみた 18cm -RG -3.0",
+     "MG 1/100 RX-78-2 ガンダム Ver2.0 印刷 2008 シール \"CAUTION\" E.F.S.F. 102 \"WHITE BASE\" デカール -RG",
+     "\"PULL HANDLE\" \"JETTISON\" \"ガンダム\" コーション 転写 CANOPY ガンプラ",
+     "ガンプラ MG \"PULL HANDLE\" \"CANOPIES\" \"RESCUE\" ガンダム マーキング シール コアファイター",
+     "MG ガンダム2.0 \"マーキングシール\" デカール \"コアファイター\" \"RESCUE\" コーション 2008 付属 バンダイ",
+     "ガンプラ \"ガンダム\" \"sp ARMY\" ガンダムデカール エンブレム ガンダム Ver.2.0 MG",
+     "\"MG\" \"ガンダムver.2.0\" 付属 マーキングシール 102 2008 \"完成\" デカール 写真 コックピット ハッチ 開閉 ガンプラ -rg",
+     "バンダイ \"RX-78-2\" ガンダム \"MG\" \"ver.2.0\" 白 文字 102 ザク \"胸\" \"デカール\" 素組み 完成 ハッチ 2.0 -rg",
+     "MG RX-78-2 ガンダムVer.2.0 \"デカール\" 開封 付属品 原紙 アップ 1/100 2008年 レビュー 駿河屋 旧キット",
+     "\"MG 1/100\" ガンダムVer2.0 素組み デカール済み コアファイター 全塗装 ガンプラ RX78-2 ver 2.0 手作り -rg",
+     "\"ガンダムデカール\" \"No.52\" RX-78-2 ガンダム ver.2.0 展開 大きさ 実物 シート 水転写式 1/100 メモ 画像",
+     "\"Gundam Decal\" 52 MG 1/100 RX 78-2 2.0 2008 \"GD\" sheet scan E.F.S.F WHITE BASE 102",
+     "ガンダムデカール No.52 MG ガンダム Ver.2.0用 パッケージ 画像 1999 シール"
+    ]
+   },
+   {
+    "ids": [
+     40,
+     54
+    ],
+    "topics": "核心战机、舱盖、背包和喷口",
+    "queries": [
+     "MG ガンダム Ver.2.0 1/100 2008 コアファイター キャノピー 開閉 H40 C1 可動 ヒンジ 変形",
+     "MG ガンダムVer.2.0 コアファイター キャノピー スライド 開閉 座席 回転 改造なし キャノピ 2.0 素組み 写真",
+     "MG ガンダムver.2.0 \"コアファイター\" \"キャノピー\" 開閉 2008年 ガンダム２．０ コアブロック レビュー -RG -3.0",
+     "MG RX-78-2 v2.0 2008 Gundam Core Fighter cockpit hinge open canopy pilot parts review plastic closeup H40",
+     "MG ガンダムVer2.0 コアファイター キャノピー 開いた “コックピット” site:robot.watch.impress.co.jp",
+     "MG 1/100 ガンダムVer.2.0 2008 背部 バックパック バーニア ノズル G9 背面 ガンプラ 写真",
+     "MG 1/100 RX-78-2 ガンダム Ver.2.0 ビームジャベリン 先端 クリア 槍 武器 セイバー 2008 素組み レビュー クリアピンク",
+     "MG RX-78-2 ガンダム Ver.2.0 足裏 スリッパ つま先 膝 フレーム 可動 かかと 1/100 素組み 足首 レビュー -RG -一番くじ",
+     "MG ガンダムVer.2.0 \"ハンドパーツ\" 指 手首 肩アーマー 1/100 素組み 指の可動 分割",
+     "MG ガンダムVer.2.0 ハイパーバズーカ ビームライフル 銃口 合わせ目 シールド 可動 1/100 バンダイ 素組み 2008 レビュー 付属武器",
+     "MG ガンダムVer.2.0 \"ランドセル\" ビーム サーベル 可動 取付け 内側 外側 ガンプラ 2008",
+     "MG ガンダムVer.2.0 ランドセル 基部 \"サーベル\" 開く 角度 取り付け 可動 バックパック 収納 1/100 レビュー RX-78-2 ガンダム -RG -3.0",
+     "MG ガンダムver2.0 サーベルラック 可動 基部 背中 背面 素組 RX78 2008 ビームサーベル 写真 左右",
+     "Gundam MG RX-78-2 Ver 2.0 beam saber backpack movable rack swivel 2008 review hinge MG2.0",
+     "MG RX78-2 Ver2.0 건담 2.0 백팩 빔사벨 가동 리뷰 달롱넷"
+    ]
+   },
+   {
+    "ids": [
+     55,
+     66
+    ],
+    "topics": "机构、武器与挂架",
+    "queries": [
+     "site:robot.watch.impress.co.jp \"ガンダム\" \"Ver.2.0\" 2009 腕 武装 素組 マスターグレード その2",
+     "site:watch.impress.co.jp ガンプラ MG　ガンダムVer.2.0 第2回 腕部 後編　ロボット 素組 2009年4月　RX78",
+     "\"ロボット\" \"ガンダム\" \"後編\" MG \"Ver.2.0\" 2009 素組　腕 脚 バンダイ ガンダム site:robot.watch.impress.co.jp",
+     "MG ガンダムVer2.0 手パーツ \"手のひら\" 親指 ディテール パーツ ガンプラ 2008 1/100 RX78-2",
+     "MG 1/100 ガンダム Ver.2.0 RX-78-2 I19 F13 肩のアーマー 肩 内側 可動 二の腕 手のひら 手首 マーキング",
+     "MG RX-78-2 ガンダム Ver.2.0 \"シールド裏\" \"ビームライフル\" マウント 画像 素組み Ver2.0",
+     "MG 1/100 ガンダム RX-78-2 Ver.2.0 盾 裏面 ライフル 収納 接続 シールド ジョイント バックパック 仮組み -3.0",
+     "MG RX-78-2 Gundam 2.0 shield storage carrying beam rifle on shield mount images 2008 kit Master Grade",
+     "MG ガンダム 2.0 シールド \"収納\" フォアグリップ ライフル 角穴 腕 武装",
+     "MG RX-78-2 Ver2.0 ガンダム膝関節 脚部 組み立て 膝 装甲 足裏 足首 ふくらはぎ パーツレビュー 素組み",
+     "MG 1/100 ガンダム ver2.0 ガンダムハンマー ビームジャベリン 穂先 ハッチ 脚部 ガンダムハンマー トゲ",
+     "MGガンダムVer.2.0 \"シールドに\" \"ライフル\" \"シールド裏\" -RG 2008 バンダイ"
+    ]
+   },
+   {
+    "ids": [
+     67,
+     84
+    ],
+    "topics": "腰部、四肢与脚踝",
+    "queries": [
+     "MG 1/100 ガンダム ver2.0 手首 盾 シールド 取付 画像 裏側 手首 添わせ",
+     "MG RX-78-2 2.0 ガンダム バズーカ 担ぐ グリップ 可動 素組み 肩",
+     "ガンダム Ver.2.0 ハイパー・バズーカ 取り付け ビームライフル 腰 背中 収納 MG 1/100 2008 -3.0",
+     "MG ガンダム Ver.2.0 ビーム・ライフル \"フォアグリップ\" 可動 取付 パーツ ポーズ グリップ 2.0 2008",
+     "MG 1/100 ガンダム ver2.0 腰部 リアアーマー パーツ レビュー バズーカ マウント スカート 裏側",
+     "RX-78-2 MG 2.0 beam spear javelin tip clear details close-up pink effect beam saber SB1",
+     "MG 1/100 ガンダム Ver.2.0 2008 ふくらはぎ 膝関節 ホイール 裏側 J9 J12 ダンパー パンタグラフ 脚",
+     "MG ガンダム Ver.2.0 足首 アンクルアーマー 足裏 前後可動 かかと シリンダー 2008 ガンプラ",
+     "MG RX-78-2 Ver 2.0 knee pistons frame articulation bent leg calf details assembly 2008 review link",
+     "MGガンダム Ver.2.0 ふくらはぎ 溝 段落ち ひざパーツ ヒザアーマー J11 連動 膝立ち 製作",
+     "MG ガンダム Ver.2.0 腰部 フンドシ 耐熱フィルム 冷却装置 展開 リアスカート 裏側 2008 ガンプラ",
+     "MG 1/100 RX-78-2 ガンダム Ver2.0 腰パーツ組み立て 股関節 H26 H32 E14 サイドアーマー 2008",
+     "MG Gundam Ver 2.0 2008 waist armor joints rear skirts open heat shield cooling RX-78-2 assembly",
+     "MG ガンダム Ver.2.0 2008 足底 モールド 足裏 バーニア カカト ツマ先 折り曲げ J18 J24 J25 塗装",
+     "RX-78-2 MG Gundam ver 2.0 foot bottom thrusters toe folding foot articulation heel review J1 J2 2008",
+     "MG RX‐78‐2 ガンダム Ver.2.0 アンクルアーマー 足首 シリンダー つま先 折りたたみ ガンプラ 組み立て 2008",
+     "ＭＧ ガンダムＶｅｒ.2.0 ビームジャベリン 透明 クリア パーツ 先端 組み立て 成型色 2008",
+     "MG 1/100 RX-78-2 ガンダム Ver.2.0 ガンダムハンマー チェーン 鉄球 先端 トゲ ガンプラ 2008 レビュー"
+    ]
+   },
+   {
+    "ids": [
+     85,
+     98
+    ],
+    "topics": "特效件、透明件、机翼及人偶",
+    "queries": [
+     "MG Gundam RX-78-2 ver.2.0 beam saber javelin effect clear spikes hammer parts color build review 2008",
+     "MG ガンダム Ver2.0 ビーム サーベル SB1 ジャベリン 透明クリアー 無色 シャフト 2008 素組み レビュー",
+     "MG ガンダム Ver2.0 コアファイター 製作 主翼 尾翼 連動 A8 B3 ガンプラ 組み立て 2008年",
+     "MG RX-78-2 ガンダム Ver.2.0 1/100 コア・ファイター コア・ブロック 主翼 折り畳み 素組み 真上 底 裏側",
+     "MG RX-78-2 Gundam Ver.2.0 transformation core fighter underside wing folding photo detail 2008 review 1/100",
+     "1/100 MG コアファイター ガンダム Ver.2.0 全長 mm 寸法 2008 ガンプラ コアブロック",
+     "MG ガンダム Ver2.0 コアファイター 後ろ 機首 変形 仕組み 垂直尾翼 アーム H41 座席 回転 製作日記",
+     "MG 1/100 RX-78-2 ガンダム Ver.2.0 アムロ フィギュア 立ち パイロット スーツ 全身 付属 ２体 D5 D24",
+     "「MG ガンダム Ver.2.0」フィギュア 塗装 パイロット ガンダム 2008年 白 アムロ フラウ",
+     "MG 1/100 RX-78-2 Gundam Ver 2.0 figure scale pilot included unpainted two minifigures pilot suit",
+     "MG 1/100 ガンダム Ver.2.0 H19 ジョイント アクションベース 股間 接続 取り付け パーツ",
+     "MG ガンダム Ver.2.0 台座 ディスプレイ ジョイント パーツ アクションベース 穴 股間 写真 2008年",
+     "MG 1/100 ガンダム Ver.2.0 ガンプラ フィギュア セイラ アムロ スーツ ミニフィギュア 付属",
+     "ガンプラ ガンダム Ver.2.0 MG 胸のマーキング \"ARM\" ガンダムデカール 連邦軍 2008 デカール 左胸"
+    ]
+   },
+   {
+    "ids": [
+     99,
+     117
+    ],
+    "topics": "标记文字和随盒转印纸",
+    "queries": [
+     "ガンダム RX-78-2 MG 2.0 ガンダムデカール HYPer BAZOOKA 英語 シール 胸マーク 連邦 \"ARM\" 何て書いてある",
+     "Gundam RX-78-2 Ver.2.0 MG Gunpla small \"ARM\" chest transfer EFSF white base chest 102",
+     "ガンダム RX-78-2 MG Ver.2.0 シール 付属 1/100 マーキングシール 警告 文字 大きさ メルカリ 未使用 2008",
+     "1/100 MG RX-78-2 ガンダムver.2.0 マーキングシールのみ ガンダムデカールのみ 余剰 部品取り 2008 Yahoo!オークション -RG -3.0",
+     "MG RX-78-2 ガンダム Ver.2.0 ホイルシール 3枚 ステッカー 1/100 付属 デカール 2008 site:jp.mercari.com/item",
+     "1/100 ガンダム Ver.2.0 コアファイター PULL HANDLE シール ハッチ 文字 近接 撮影 コーション",
+     "万代 1/100 MG RX-78-2 元祖高达 2.0 原装 胶贴 刮贴 印花 英文字 胸口 102 干贴 扫描 大图",
+     "MG 1/100 ガンダム Ver.2.0 付属 「マーキングシール」貼った コーション 文字 拡大 マクロ写真 102 -ガンダムMk",
+     "「ガンダムVer.2.0」1/100 シール マーキングシール 肩 胸 文字 貼り方 超接写 -Mk-II -ゲルググ",
+     "RX-78-2 ガンダム ver2.0 1/100 MG 付属 シールのみ デカールのみ 2008 出品",
+     "「MG RX-78-2 ガンダム Ver.2.0」 素組 スミ入れ 付属シール ドライデカール リアルタイプ ブログ",
+     "MG ガンダム ver.2.0 付属シール  ドライデカール 貼りました コアファイター 胸 センサー 1/100 ブログ",
+     "RX-78-2 MG Ver.2.0 コアファイター シール 注意書き PULL HANDLE TO JETTISON CANOPY ガンダムデカール",
+     "MG RX-78-2 ガンダムVer.2.0 site:bandai-hobby.net デカール 052 文字 注意 コーション 貼り付け",
+     "Gundam Ver 2.0 master grade Gunpla RX-78-2 foil stickers dry transfers Applied Close up Photo 1/100 2008 labels",
+     "MG RX-78-2 ver.2.0 ガンダム 文字 デカール スキャン ガンダム Ver 2.0 1/100 部品 1999 ガンダムスタイル ファースト",
+     "1/100 반다이 MG 퍼스트 건담 2.0 버전 씰 건식 데칼 리뷰 사진 큰 2008",
+     "1/100 MG RX-78-2 ver.2.0 贴纸 刮贴 胶贴 胸口 细节 盒内 素组  细节特写 文字 2008",
+     "ガンプラ MG RX-78-2 ガンダム Ver.2.0 組み立て マーキングシール 2008 付属 デカール 102 site:blogs.yahoo.co.jp OR site:ameblo.jp OR site:blog.fc2.com"
+    ]
+   },
+   {
+    "ids": [
+     118,
+     137
+    ],
+    "topics": "原纸实拍、转印成品与英文微字",
+    "queries": [
+     "ガンダム Ver.2.0 MG 「シール」 「貼りました」 102 「ガンダムデカール」 ver2 完成品 拡大 -Mk-II -ザク -RG",
+     "機動戦士ガンダム 1/100 MG RX78-2 Ver.2.0 「マーキングシール」 単品 出品 パーツ 売り ジャンク 画像",
+     "ガンプラ 「1/100 MG ガンダムVer.2.0」  完成 マーキングシール ドライデカール 接写 -rg -3.0 -ガンダムMk",
+     "Gundam Ver 2.0 1/100 box contents Foil 102 stickers gunpla Master Grade transfer review blog photo old box 2008 Flickr",
+     "Master Grade RX-78-2 Ver. 2.0 1/100 sticker sheet \"Marking Seal\" PE GD52 photos dry transfers Unboxing",
+     "MG ガンダム Ver2.0 ガンダムデカール 小さい文字 文字 読めない 1/100 ガンダム 大きさ 拡大",
+     "素組み ガンダム Ver.2.0 MG 転写シール マーキングシール RX-78-2 完成 102 site:blog.goo.ne.jp OR site:blog.livedoor.jp OR site:blog.fc2.com",
+     "RX-78-2 元祖 高达 2.0 刮贴 贴纸 102 高达 2.0 说明书 site:78dm.net OR site:dalong.net",
+     "MG R X 78-2 模型 钢弹 ver2.0 开盒 贴纸 刮贴 完成 全贴纸 部分 2008 台湾",
+     "퍼스트 건담 mg 2.0 RX-78-2 데칼 작업 건식 스티커 102 코어파이터 가조립 리뷰 사진 site:blog.naver.com OR site:tistory.com",
+     "1/100 ガンダムver2.0 コアファイター 塗装なし 付属デカール 素組み 「シール」  クローズアップ",
+     "ガンプラ ガンダム2.0 ハイパーバズーカ 付属シール 貼り付け 「マーキングシール」完成 RX-78-2 ver.2.0 MG 2008 site:ameblo.jp OR site:blog.fc2.com OR site:seesaa.net",
+     "ガンダムデカール 「ARM」 「ガンダムver.2.0」 シール 左胸 マーキング 右肩 RX-78 番号 O",
+     "\"op ARM\" ガンダム シール マーキング MG ガンダム 2.0 デカール",
+     "MG RX-78-2 Ver.2.0 Decal \"sp ARM\" marking transfers Gundam",
+     "RX-78-2 marking \"op ARM\" decals  102 MG gundam 2.0 kokpit plate efsf ARM",
+     "RX-78-2 chest marking MG Gundam \"A.R.M\" decal 102 2.0 white base 転写シール",
+     "\"MG 1/100 RX-78-2\" \"CANOPIES\" \"RESCUE\" box warning markings gundam",
+     "機動戦士ガンダム ガンプラ ガンダム2.0 付属 「マーキングシール」「印刷」「文字」 ルーペ 読めない",
+     "ガンプラ 「よく見ると」「マーキング」「ガンダムVer.2.0」 文字 ガンダムデカール コーションマーク"
+    ]
+   },
+   {
+    "ids": [
+     138,
+     153
+    ],
+    "topics": "胸前标记和救援标识复查",
+    "queries": [
+     "MG ガンダム Ver.2.0 付属デカール 拡大 アップ ハイパーバズーカ 頭部 マーキング ハッチ site:blog.naver.com",
+     "퍼스트 건담 2.0 1/100 MG \"건식 데칼\" 마킹씰 어깨 가슴 마무리 접사 스티커 site:blog.naver.com -3.0",
+     "1/100 MG RX-78-2 「건식데칼」 2.0 퍼스트건담 데칼 근접 촬영 완성 가조립 site:tistory.com OR site:m.blog.naver.com",
+     "RX-78-2 MG 1/100 元祖 刮贴 转印 2.0 盾 眼 贴纸 印刷 贴纸 近拍 标志 字样",
+     "ガンダムVer.2.0 「A.RAY」 デカール 左胸 アムロ 1/100 MG ガンダム",
+     "ガンダム 2.0 ガンプラ 「A.RAY」 ガンダムデカール アムロ 名前 胸 付属 マーキングシール",
+     "RX-78-2 \"sp A.RAY\" decal MG gundam",
+     "RX-78-2 \"ep A.RAY\" decal MG Gundam model 1/100",
+     "RX-78-2 \"cp A.RAY\" ガンプラ デカール 2.0 ガンダム",
+     "「A.RAY」 ガンダムデカール MG 転写  ガンダム Ver2.0 2.0 シール アムロ",
+     "ガンプラ 「アムロの名前」「デカール」 MG ガンダムVer.2.0 左胸 コクピット付近 マーキングシール",
+     "RX-78-2 \"A.RAY\" 2.0 1/100 MG decal gunpla armor cockpit markings \"A. Ray\"",
+     "MG v2.0 Gundam sticker \"Amuro\" chest dry transfer A.RAY decal \"op A.RAY\" RX78 inspection reviews",
+     "건담 2.0 1/100 건식 데칼 \"A.RAY\" 퍼스트 아무로 흉부 스티커",
+     "高达 2.0 胸前 阿姆罗 \"A.RAY\" 贴纸 刮贴 初代 钢弹 MG 1/100 肩",
+     "「A.RAY」 「デカール」ガンプラ 1/100 アムロ専用機 「左胸」 1/100 MG サイン"
+    ]
+   },
+   {
+    "ids": [
+     154,
+     158
+    ],
+    "topics": "F2 开口、脚踝后方和前掌俯仰",
+    "queries": [
+     "\"ガンダム Ver.2.0\" \"MG\" 足首 F2 パーツ 後ろ アンクルガード アンクルアーマー 組み立て 2008 -RG",
+     "\"MG\" RX-78-2 \"Ver.2.0\" アンクルガード かかと 足の甲 後方 レビュー -RG -1/144",
+     "\"MG ガンダム Ver.2.0\" 足首 組み立て 踵 脚部 シリンダー アンクル 2008 ランナー F 画像",
+     "MG RX-78-2 Gundam ver.2.0 Bandai 1/100 2008 F runner ankle rear armor heel assembly close up back piston Part F2 -RG",
+     "MG 1/100 퍼스트 건담 2.0 발목 발 조립 F 런너 실린더 뒷모습 -RG"
+    ]
+   },
+   {
+    "ids": [
+     159,
+     168
+    ],
+    "topics": "随盒原纸与微字清晰度复查",
+    "queries": [
+     "MG RX-78-2 Ver.2.0 2008 original foil and dry decal rub transfers markings on paper \"sheet\" closeup scan Gundam 1/100 -water -rg",
+     "MG ガンダム ver.2.0 2008 1/100 開封 マーキングシール ガンダムデカール 文字 拡大 コーション 接写 付属品 足",
+     "\"MG RX-78-2\" \"Ver.2.0\" マーキングシール テトロン 文字 画像 デカール 読める ガンダム キット 2008",
+     "バンダイ MG ガンダムver.2.0 付属 マーキングシール 画像 拡大 ガンダムデカール シール 001 即決 2008 -RG site:auctions.yahoo.co.jp",
+     "MG 퍼스트건담 2.0 마킹씰 건식 데칼 접사 확대 겨드랑이 데칼 작업 RX-78-2 가조립 -RG",
+     "건담 Ver.2.0 \"데칼\" \"마킹씰\" MG RX-78 가조립 부속 씰 오픈 박스접사 확대 파츠 -RG",
+     "\"MG\" \"ファーストガンダム\" \"Ver.2.0\" \"マーキングシール\" 転写 シール 完成編 レビュー 作業 1/100 -RG -3.0",
+     "MG 1/100 RX-78-2 ガンダム ver2.0 ハイパーバズーカ 「HYPER BAZOOKA」 付属 マーキングシール 付属デカール -RG",
+     "元祖高达 MG 2.0 RX78 贴纸 细节 放大 警告标识 刮贴 素组 盒贴 1/100 高达2.0 模型 转印贴纸 细节 2008",
+     "MG RX78-2 2.0 1/100 warning decal placement marking stickers \"HYPER BAZOOKA\" WHITE BASE 2008 Gundam decals high resolution photo unboxing"
+    ]
+   },
+   {
+    "ids": [
+     169,
+     174
+    ],
+    "topics": "步骤 14 的五个塑料件、筒壁与分解顺序",
+    "queries": [
+     "MG RX-78-2 ガンダム Ver.2.0 スーパーナパーム 14 G12 G13 G14 装着 分割 ギミック 2008",
+     "MG ガンダム Ver.2.0 スーパーナパーム 組み立て 4発 分解 ビーム ライフル マーキングシール 取り付け",
+     "\"MG\" \"スーパーナパーム\" \"Ver.2.0\" ガンダム 1/100 裏側 パーツ 4発 弾倉 レビュー 取り付け グリップ",
+     "MG Gundam RX78-2 Ver 2.0 kit 1/100 original G12 G13 decals \"Super Napalm\" parts build barrel",
+     "MG 건담 2.0 가조립 슈퍼 네이팜 조립 부품 빔라이플 디테일 1/100 2008 리뷰",
+     "MG 元祖高达 2.0 超级凝固汽油弹 筒 细节 刮贴 模型 拼装 素组 RX78 1/100"
+    ]
+   },
+   {
+    "ids": [
+     175,
+     181
+    ],
+    "topics": "Ver.2.0 头盔、脸颊进气孔、面罩、下巴和颈部",
+    "queries": [
+     "MG RX-78-2 ガンダム ver.2.0 1/100 2008 素組み 頭部アップ 頬ダクト フェイス 下顎 ツインアイ 頬あて 口 への字 拡大 レビュー -rg",
+     "MG ガンダムver.2.0 頭部 製作 \"ダクト\" 頬 黒 下から 頭部の組み立て バルカン ダクト ヘルメット 1/100",
+     "MG RX-78-2 ガンダム Ver.2.0 頭部 マスク スリット くまどり 頬 嵌め込み メット頬当て 頭部フレーム -RG 製作記",
+     "\"MG\" \"ガンダムVer.2.0\" 1/100 \"頭部の組み立て\" マスク ダクト 仮組み 裏側 頬 2008",
+     "MG RX-78-2 ver.2.0 Gundam 2008 1/100 unpainted head build in progress close-up vents cheeks face helmet Vulcan assembly under chin",
+     "MG 퍼스트건담 2.0 머리 조립 헤드 접사 RX-78-2 마스크 볼 덕트 쌩얼 옆모습 가조립",
+     "MG 1/100 元祖高达 RX78-2 2.0 头雕 头部 正侧 特写 面罩 素组 开盒 百叶窗 面颊 内构 头盔"
+    ]
+   },
+   {
+    "ids": [
+     182,
+     187
+    ],
+    "topics": "颈甲 G6、双杆 H12、D16 与帽檐",
+    "queries": [
+     "MG RX-78-2 ガンダム Ver.2.0 1/100 製作 ヘッド 構造 首パーツ 2本のシリンダー 首 取り付け 首関節 2008 H12 G6",
+     "ガンダム MG ver.2.0 頭部 1/100 \"首の\" RX-78-2 二重関節 首カバー パーツ バルカン砲 分割 ガンダム 2008 素組み",
+     "1/100 RX-78-2 MG ver.2.0 バルカン砲 頭部製作 ピンバイス 開口 前頭部 ひさし -RG",
+     "MG RX-78-2 Gundam 2.0 2008 head assembly double piston neck cover fork armor pics under view build chin D16",
+     "MG 퍼스트건담 2.0 목 관절 머리 분할 조립기 건담 목 가동 턱 발칸 MG 1/100 RX-78-2",
+     "MG ガンダム 2.0 1/100 首 シリンダー バルカン site:miffyburian.blog.fc2.com 改修 頭部 穴あけ"
+    ]
+   },
+   {
+    "ids": [
+     188,
+     194
+    ],
+    "topics": "D16 开口方向、头框内壁、H15 和 H16 组合",
+    "queries": [
+     "MG ガンダム Ver.2.0 組み立て H15 H16 頭 フレーム 頭蓋骨",
+     "MG RX-78-2 Ver.2.0 頭部フレーム 後頭部 分解 制作 頭の中",
+     "MG ガンダム2.0 バルカン パーツ クリア ツインアイ 頭部 仮組み 骨格",
+     "MG ガンダム Ver.2.0 頭部製作 シリンダー モールド 頭内部 2008",
+     "MG RX-78-2 Gundam ver.2.0 skull head inner frame vulcan part photos build 2008 original",
+     "MG RX78 2.0 머리 프레임 헤드 조립 발칸 퍼스트 건담 뒷면",
+     "MG 1/100 元祖高达2.0 头部骨架 火神炮 后脑勺 头部组装 过程"
+    ]
+   },
+   {
+    "ids": [
+     195,
+     203
+    ],
+    "topics": "上下球轴、杆端及护套内壁",
+    "queries": [
+     "MG ガンダム Ver2.0 首 シリンダー 首パーツ 中に入る 顎 H12 組み立て",
+     "MG RX-78-2 ガンダム Ver.2.0 『首のシリンダー』可動 ギミック 上を向く 頭部",
+     "MG ガンダムVer.2.0 首関節 シリンダー 内側 バーツ 首可動 組立 1/100 2008",
+     "MG ガンダム ver2.0 首 周り ピストン シリンダー 可動 G6 H14 H12",
+     "MG RX 78 2 Ver 2.0 neck pistons fit inside the neck collar range Gundam 2008 joints kit model",
+     "MG Gundam RX-78-2 Ver.2.0 head neck pistons installing chin not fitting inside collar MG 2008 -RG",
+     "MG 퍼스트 건담 Ver 2.0 목 실린더 목관절 고개 가동 피스톤",
+     "MG 元祖高达2.0 头部 脖子 液压杆 颈部 活塞 可动 安装 2008",
+     "MG RX-78-2 Ver.2.0 首シリンダー 可動 ファースト 頭部 合わせ目 H14"
+    ]
+   },
+   {
+    "ids": [
+     204,
+     209
+    ],
+    "topics": "A5 颈圈、PC3、装配姿态",
+    "queries": [
+     "MG RX-78-2 ガンダムVer.2.0 えり 黄色 パーツ A5 襟 首 接続 取り付け 写真",
+     "MG ガンダム Ver2.0 胸部 襟 首 首回り 黄色 2008 組み立て",
+     "MGガンダム Ver.2.0 襟 首 周り パーツ 胸 ダクト A5",
+     "MG Gundam Ver 2.0 yellow collar neck PC3 chest assembled head off photo review kit -RG",
+     "MG 건담 퍼스트 2.0 노란 목 칼라 가슴 조립 PC3",
+     "MG 1/100 元祖高达2.0 颈部 项圈 黄色 胸部 结构 组装 2008"
+    ]
+   },
+   {
+    "ids": [
+     210,
+     216
+    ],
+    "topics": "C4 眼箔、C5 两端红窗和素组反射",
+    "queries": [
+     "\"MG\" \"ガンダム Ver.2.0\" RX-78-2 頭部 ホイルシール ツインアイ 光り カメラ 2008 -RG -3.0",
+     "MG ガンダム Ver.2.0 アップ 素組み カメラアイ ホイルシール 反射 頭 顔写真 RX-78-2 1/100 -RG",
+     "\"RX-78-2\" \"Ver.2.0\" \"ツインアイ\" MG 2008 キット 素組み 頭部 写真 シール 金 Ｃ４パーツ",
+     "MG RX-78-2 ver.2.0 foil stickers 1/100 Gundam 2008 kit head assembly close up camera eyes gold foil reflection straight build -RG -3.0",
+     "MG 퍼스트 건담 2.0 머리 스티커 눈 호일씰 헤드 가조립 트윈아이 카메라 2008 RX-78-2 -RG",
+     "MG 高达 元祖2.0 1/100 素组 头部 金色 眼贴 反射 镜头贴 2008 RX-78-2 -RG",
+     "MG ガンダム ver2.0 頭部 左右 眼のシール 接写 ホイルシール 2008 素組 肩 レビュー 目つき カメラ部"
+    ]
+   },
+   {
+    "ids": [
+     217,
+     221
+    ],
+    "topics": "K19 两对支脚、C 的位置与下缘留白",
+    "queries": [
+     "\"MG\" \"RX-78-2\" \"Ver.2.0\" ハイパーバズーカ 作例 デカール 転写 ガンダム 2008 武器 1/100 連邦軍 マーク",
+     "\"MG ガンダム Ver.2.0\" バズーカ グリップ 取り付け マーキング 完成写真 ガンダムデカール 製作日記 2008 バズーカ",
+     "MG RX-78-2 가조립 2.0 \"하이퍼 바주카\" 습식 건식 데칼 2008 원판 완성 연방군 마크",
+     "MG RX78-2 2.0 Gundam 1/100 hyper bazooka EFSF decal anchor 2008 gunpla 2.0 detail completed build -RG",
+     "MG元祖 2.0 高达 2008 火箭筒 贴纸 原装转印 联邦 白色标识 78-2 素组 细节 1/100"
+    ]
+   },
+   {
+    "ids": [
+     222,
+     226
+    ],
+    "topics": "F1 脚背内缘、J3 球头、踝部连接与弯脚时的遮挡",
+    "queries": [
+     "MG ガンダム Ver.2.0 足首 甲 F1 裏面 スジボリ 組立 2008 分割 写真 1/100 -RG",
+     "MG RX-78-2 ver.2.0 ガンダム 足裏 つま先 裏 F1 前足 装甲 裏打ち 製作記 2008",
+     "MG ガンダム ver.2.0 2008 マスターグレード 1/100 関節 J3 球 股関節 太もも 組み立て 裏側 円",
+     "MG RX-78-2 2.0 Gundam 1/100 2008 build foot top armor underside F1 hip joint J3 closeup -RG",
+     "MG 퍼스트 건담 2.0 발등 부품 발바닥 고관절 조립 건프라 2008 원판 RX-78-2 -RG"
+    ]
+   },
+   {
+    "ids": [
+     227,
+     231
+    ],
+    "topics": "F10 肘口、E12 膝甲内壁和 D18 帽檐",
+    "queries": [
+     "MG ガンダム Ver.2.0 上腕部 F10 関節 肘 白い装甲 クリアランス 組み立て 2008 MG RX-78-2",
+     "MG ガンダム Ver.2.0 1/100 膝アーマー E12 内側 可動 フレーム 素組み 2008 RX-78-2",
+     "MG RX-78-2 ver2.0 elbow upper armor HG cutout E12 knee inside original kit manual F10 double joint gundam -RG",
+     "MG RX-78-2 건담 2.0 조립 팔꿈치 상박 장갑 무릎 장갑 안쪽 건프라 2008",
+     "MG ガンダム Ver.2.0 頭部 ひさし 帽子 額 D18 ツインアイ 素組み 1/100 バルカン -RG"
+    ]
+   },
+   {
+    "ids": [
+     232,
+     236
+    ],
+    "topics": "标记贴预切线、透明留边与修边",
+    "queries": [
+     "MG RX-78-2 ガンダム Ver.2.0 マーキングシール テトロン 余白 カット 貼る 付属シール 2008",
+     "MG RX-78-2 Ver.2.0 ガンダム 付属マーキングシール 透明 ふち 余白 縁 作例 1/100 キット レビュー -3.0 -RG",
+     "MG RX-78-2 Gundam Ver 2.0 2008 sticker sheet clear edges sticker silvering original Bandai marking sticker transparent film no water slide",
+     "MG 퍼스트건담 2.0 씰 부착 테트론 데칼 테두리 어깨 가슴 RX-78-2 2008",
+     "MG 元祖 高达 RX-78-2 2.0 胶贴 边缘 透明 原装 标识 胶贴 2008 未消光 实物 大龙"
+    ]
+   },
+   {
+    "ids": [
+     237,
+     241
+    ],
+    "topics": "持枪姿态、肘部屈曲和肩甲间隙",
+    "queries": [
+     "MG RX-78-2 Ver.2.0 ライフル 肘 可動 握り 武器 角度 肩 2008 1/100 腕",
+     "MG ガンダム Ver.2.0 肩 関節 肘 可動 ビームライフル 前腕 2008 ポージング 持ち手",
+     "MG 1/100 rx78 2.0 beam rifle aiming pose elbow shoulder double joint 2008 Bandai MG review range of motion articulation",
+     "MG 퍼스트 건담 2.0 빔 라이플 자세 팔꿈치 가동성 무장",
+     "MG 1/100 元祖 高达 2.0 素组 持枪 肘关节 肩甲 干涉 可动 2008"
+    ]
+   },
+   {
+    "ids": [
+     242,
+     246
+    ],
+    "topics": "肩扛姿势、K2 与 K3 的握把枢轴及活动余量",
+    "queries": [
+     "MG 1/100 RX-78-2 ガンダム Ver.2.0 ハイパーバズーカ 砲身 担ぐ グリップ 肩 手首",
+     "MG RX-78-2 Ver.2.0 ガンダム バズーカ グリップ 可動 肩干渉 持たせる 2008 素組み",
+     "MG RX-78-2 ガンダム 2.0 ハイパー バズーカ 可動 K2 K3 肘 1/100",
+     "MG RX-78-2 2.0 bazooka holds movable grip shoulder arm range straight build 2008 1/100",
+     "MG 건담 2.0 바주카 그립 어깨 가동성 무장 자세 1/100"
+    ]
+   },
+   {
+    "ids": [
+     247,
+     251
+    ],
+    "topics": "小腿标记贴、箭头与踝甲",
+    "queries": [
+     "MG RX-78-2 ガンダム Ver.2.0 1/100 ふくらはぎ マーキングシール 完成 脚部 デカール E5 E6 2008",
+     "ガンプラ MG 1/100 ガンダム Ver.2.0 アンクルアーマー ふくらはぎ マーキングシール あ い 取説どおり",
+     "MG RX-78-2 ver 2.0 decal calf close up ankle detail rear markings 1/100 straight build 2008",
+     "MG 건담 2.0 1/100 종아리 발목 순정 데칼 마킹씰 완성 작례",
+     "万代 MG RX-78-2 2.0 1/100 初代 高达 原盒 贴纸 小腿 后侧 脚踝 贴纸 细节 成品"
+    ]
+   },
+   {
+    "ids": [
+     252,
+     256
+    ],
+    "topics": "膝后框架、E5 与 E6 邻接",
+    "queries": [
+     "MG RX-78-2 ガンダム Ver.2.0 脚部 ふくらはぎ ひざ裏 フレーム J10 J15 リンク 後ろ",
+     "MG 1/100 ガンダム Ver.2.0 スネ 脚部 レビュー ひざ関節 Jパーツ 装甲 裏側 組み立て 2008",
+     "MG 1/100 RX-78-2 ガンダム ver2.0 組立 脚部 E5 E6 後ろ ふくらはぎ スリット 膝関節 内側",
+     "MG RX-78-2 gundam version 2.0 1/100 calves knee parts rear joint outside armor frame incompletion",
+     "MG 건담 2.0 RX-78-2 종아리 무릎 부품 조립 1/100 후면"
+    ]
+   },
+   {
+    "ids": [
+     257,
+     261
+    ],
+    "topics": "E4 膝盖圆片与 J13–J16 轴端",
+    "queries": [
+     "MG 1/100 RX-78-2 ガンダム Ver.2.0 膝 丸 モールド E4 パーツ 外装 方向 取付 丸い部分",
+     "MG ガンダム Ver.2.0 製作 ひざ 横 マイナスモールド 脚 E4 円形 カバー",
+     "MGガンダムVer.2.0 膝 パーツ 裏 組み立て 膝関節 脚フレーム ガンプラ ブログ 2008 -RG",
+     "MG RX-78-2 ver.2.0 parts runner E-4 knee cap armor closeup hinge peg master grade knee circular gray joint",
+     "MG RX-78-2 2.0 E4 膝关节 圆盘 分色 组装 1:100 78"
+    ]
+   },
+   {
+    "ids": [
+     262,
+     267
+    ],
+    "topics": "腿部内外两层、G7 后板、G1 与 G2 卡槽、F6 与 F8 回边",
+    "queries": [
+     "MG RX-78-2 ガンダム Ver.2.0 製作 脚部 内部フレーム G1 G2 G7 G8 下腿 ふくらはぎ 裏 中央",
+     "MG 1/100 RX-78-2 ガンダムver2.0 スネ ふくらはぎ パーツ 分割 フレーム G7 組み立て 内部メカ",
+     "ガンプラ MG ガンダム Ver.2.0 RX78-2 太もも 裏 膝関節 ひざ裏 ガンプラ ブログ 2008 膝装甲",
+     "건담 mg rx-78-2 ver.2.0 프레임 하체 종아리 내부 조립 사진 정강이 장갑",
+     "MG RX 78-2 Gundam 2.0 2008 WIP lower leg mechanical inner frame shin armor calf plates build",
+     "万代 MG RX78 2.0 高达 1/100 2008 小腿 组装 骨架 腿部 G7 分件 背面"
+    ]
+   },
+   {
+    "ids": [
+     268,
+     272
+    ],
+    "topics": "G8 正面中缝、长窗、侧托和膝盖内甲",
+    "queries": [
+     "MG ガンダム Ver.2.0 G8 ひざ カバー パーツ RX-78-2 膝フレーム プロトタイプガンダム",
+     "ガンダム RX78-2 ガンダム Ver2.0 MG 膝 膝アーマー 膝のフレーム ふくらはぎ 製作 2008 -RG",
+     "MG RX-78-2 Ver.2.0 G8 part knee outer armor internal frame front view prototype knee -RG 1/100 Gundam 2008 build",
+     "MG 1/100 건담 2.0 RX78-2 무릎 프레임 전면부 조립 프로토타입 건담",
+     "MG 元祖高达 RX-78-2 2.0 内构 膝盖 护膝 骨架 G8 图解 评测 -RG"
+    ]
+   },
+   {
+    "ids": [
+     273,
+     277
+    ],
+    "topics": "J10 胫梁正面、J11 连片、G8 下沿和 J6 顶部",
+    "queries": [
+     "MG RX-78-2 ガンダム Ver.2.0 すね フレーム ひざ 腿 組立 2008",
+     "MG ガンダム Ver2.0 J10 J11 J12 すね 組立 フレーム 2008 RX-78",
+     "MG 1/100 rx 78 2 ver 2.0 inner frame knee mechanism shin legs piston WIP",
+     "万代 MG 2.0 元祖 高达 小腿 骨架 安装 J10 RX-78-2",
+     "MG 퍼스트 건담 2.0 다리 프레임 정강이 조립 실린더"
+    ]
+   },
+   {
+    "ids": [
+     278,
+     282
+    ],
+    "topics": "J6 插座、J10 扁舌与踝轴，核实 J1 在前后两侧",
+    "queries": [
+     "\"MG\" ガンダム Ver.2.0 1/100 足首 連結 足 フレーム J6 2008 RX-78-2",
+     "MG ガンダム 2.0 組立 足首 J6 J7 J8 すね 内部フレーム 可動 軸",
+     "MG ガンダム Ver.2.0 足首 ピストンシリンダー 組み立て 穴 スリット",
+     "MG Gundam RX-78-2 ver 2.0 ankle piston J6 J10 foot socket leg pegs 1/100",
+     "MG RX-78-2 2.0 다리 조립 발목 실린더 내부 프레임 1/100"
+    ]
+   },
+   {
+    "ids": [
+     283,
+     292
+    ],
+    "topics": "武器、盾牌和腿部的微字、随盒贴合照、NO STEP 与 WINDOW 复查",
+    "queries": [
+     "MG ガンダム ver.2.0 2008 マーキング super napalm ビームライフル 文字 ブログ 素組み デカール シールド アップ 1/100 -RG",
+     "MG RX-78-2 ガンダムVer.2.0 デカール シール 注意書き コーション 盾 WINDOW バズーカ 1/100 -RG",
+     "site:flickr.com \"RX-78-2\" \"ver 2.0\" \"decals\" master grade macro small stickers closeup \"MG\" Gundam 2008 gunpla",
+     "RX78 2.0 MG WHITE BASE 102 gunpla put on stickers macro \"window\" shield shoulder \"NO STEP\" dry rub gundam 1/100",
+     "MG 1/100 Gundam RX-78-2 2.0 \"HYPER BAZOOKA\" \"CAUTION\" sticker scan RX78 2008 素組 シールド 貼",
+     "萬代 MG 1/100 RX 78-2 元祖鋼彈 2.0 原廠膠貼 上貼紙 完成 特寫 肩 頭 背部 腿 腳 原盒 開盒",
+     "MG 퍼스트 건담 ver 2.0 1/100 마킹씰 건식데칼 붙이고 실드 다리 스티커 확대사진 리뷰 RX78-2 2008",
+     "MG 1/100 ガンダム Ver.2.0 \"マーキング\" \"シール\" 2008 開封 素組 作例 シール アップ ランナー その３ -RG -Mk-II before:2013-01-01",
+     "Мастер грейд Гандам 1/100 RX-78-2 v2.0 декали стикеры Gundam 2008 переводные крупным планом",
+     "MG Gundam 2.0 RX-78-2 photo original included marking seal clear close up full size 1/100 2008 stickering factory yellow warning label dry decal before:2015-01-01"
+    ]
+   }
+  ],
+  "direct": [
+   "https://manual.bandai-hobby.net/?freeword=2028924",
+   "https://ganpura-t.com/?s=MG%20%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0%20Ver.2.0",
+   "https://gundamsblog.net/?s=MG%20%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0%20Ver.2.0",
+   "https://www.dalong.net/reviews/mg/mg_cata_e.htm"
+  ],
+  "limits": "另有两次检索返回 429，未用作证据。部分站点图链可能要求从原文进入。"
+ },
+ "sources": {
+  "manual": {
+   "url": "https://manual.bandai-hobby.net/menus/detail/557",
+   "name": "万代说明书库 557",
+   "use": "身份、发售与封面。"
+  },
+  "catalog": {
+   "url": "https://manual.bandai-hobby.net/?freeword=2028924",
+   "name": "厂家品番检索",
+   "use": "2028924 与 557 的对应。"
+  },
+  "bandai": {
+   "url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4543112555205000&grp_id=5325",
+   "name": "BANDAI SPIRITS 商品目录",
+   "use": "等级、日期与装备。"
+  },
+  "557.pdf": {
+   "url": "https://manual.bandai-hobby.net/pdf/557.pdf",
+   "name": "组装说明书 12 个跨页",
+   "use": "主依据。PDF 页序从 1 起计，P. 表示印刷页。"
+  },
+  "sg": {
+   "url": "https://schizophonic9.com/re9/mg_gundamver2.html",
+   "name": "ガンプラの山を崩せ",
+   "use": "素组对照图只取 Ver.2.0 部分。素色、外形、开孔、背面、武器及透明件。"
+  },
+  "rw": {
+   "url": "https://robot.watch.impress.co.jp/cda/column/2009/04/09/1702.html",
+   "name": "Robot Watch · 第一回",
+   "use": "成型色、头部、胸甲和战机的分解照片。"
+  },
+  "rw2": {
+   "url": "https://robot.watch.impress.co.jp/cda/column/2009/04/15/1711.html",
+   "name": "Robot Watch · 第二回",
+   "use": "四肢、手指、武器、站姿人偶量尺。"
+  },
+  "dl": {
+   "url": "https://www.dalong.net/reviews/mg/m111/m111_i.htm",
+   "name": "Dalong · M111 分件",
+   "use": "核对流道、分件、安装前轮廓和原纸。"
+  },
+  "dp": {
+   "url": "https://www.dalong.net/reviews/mg/m111/m111_p.htm",
+   "name": "Dalong · M111 评测",
+   "use": "MG 2.0 装配后、贴好后的多视角、关节与收纳细节。额外贴法和渗线分开判断。"
+  },
+  "pm": {
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/",
+   "name": "ぷらもっち · W23",
+   "use": "同版组装与内构，涂装及细修不作为素组固有特征。"
+  },
+  "pc": {
+   "url": "https://gunplapocchi.com/mg-gundam-ver2/",
+   "name": "ガンプラ ポッチ",
+   "use": "素组、附属品、核心战机与透明特效件。"
+  },
+  "gt": {
+   "url": "https://ganpura-t.com/mg-gundam-ver2/",
+   "name": "ガンプラ父ちゃん",
+   "use": "正侧背、展示转接件及人物。"
+  },
+  "am": {
+   "url": "https://ameblo.jp/bunny-says/entry-12653402119.html",
+   "name": "bunny-says 制作例",
+   "use": "同版贴后肩部、面罩、后腰与盾牌。盾前加贴只在作例层出现，排除做旧、刻意磨损和改色。"
+  },
+  "toriko": {
+   "url": "https://hobbynotoriko.yumenogotoshi.com/mg-gundam-ver2.0.html",
+   "name": "ホビーの虜",
+   "use": "剑座、背包安装、盾牌背面。"
+  },
+  "ken": {
+   "url": "https://snapfit.web.fc2.com/a-column/2008/a-000262.htm",
+   "name": "SNAPFIT 2008 机构说明",
+   "use": "正文分段核对连杆、滑块、双轴与收纳关系。"
+  },
+  "katana": {
+   "url": "https://www.gunplablog.com/archives/gunpla/08750mg_rx782_v/",
+   "name": "GUNPLA BLOG · MG RX-78-2 Ver.2.0",
+   "use": "制作过程及分色前的结构，排除额外打磨痕迹和改造。"
+  },
+  "gun": {
+   "url": "https://gunmod88.blogspot.com/2017/10/gundam-review-mg-1100-rx-78-2-gundam.html",
+   "name": "gunmod88 · MG 1/100 Ver.2.0",
+   "use": "切割垫与分总成近照，网格旁证尺寸，不能代替卡尺。"
+  },
+  "zvw35": {
+   "url": "https://zvw35.blog.fc2.com/blog-entry-591.html",
+   "name": "原纸与网格近照",
+   "use": "标记贴、箔贴及干转印的尺寸主依据。三张纸分别读格。标记贴七列的预切直线在反光下可辨。"
+  },
+  "ptmask": {
+   "url": "https://m.blog.naver.com/ptmask/222185974609",
+   "name": "ptmask · Gundam & G-Fighter",
+   "use": "作者说明使用随盒贴纸并沿形状修过边。仅作修边工法依据，留边按本模型的可用面积估算。只取能在本版原纸确认的图案，排除 G-Fighter 部分、裁边、全涂装、偏光膜、翼尖改色和粉色标枪。"
+  },
+  "godknowsyou": {
+   "url": "https://m.blog.naver.com/godknowsyou/220190351240",
+   "name": "另一个贴后作例",
+   "use": "比对胸口小标。其他贴花和加工过的箔面排除。"
+  },
+  "vertony": {
+   "url": "https://vertony.net/unboxing-mg-rx-78-2-gundam-ver-2-0/",
+   "name": "Ver.2.0 开箱",
+   "use": "分件、随盒材料旁证。"
+  },
+  "dend": {
+   "url": "https://dendero.blog.jp/archives/17998450.html",
+   "name": "でんでろの消失",
+   "use": "无色透明标枪的旁证。"
+  },
+  "baby": {
+   "url": "https://babytheendgunpla.blogspot.com/2011/01/mg-rx-78-2-gundam-20.html",
+   "name": "babytheendgunpla",
+   "use": "透明特效件的附加核对。"
+  },
+  "mif": {
+   "url": "https://miffyburian.blog.fc2.com/blog-entry-1336.html",
+   "name": "miffyburian",
+   "use": "站姿人偶衣着。上色、细修排除。"
+  },
+  "mu": {
+   "url": "https://mu-la.net/2019/05/12/mg-1-100-%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0-ver-2-0-rx-78-2-gundam-ver-2-0-%E6%94%B9%E4%BF%AE%E5%85%A8%E5%A1%97%E8%A3%85%E5%AE%8C%E6%88%90%E5%93%81/",
+   "name": "mu-la",
+   "use": "干转印肩章组合旁证。改造、混用贴花、涂装与底色排除。"
+  },
+  "gg": {
+   "url": "https://gundam-official.com/product/pbd-2042713",
+   "name": "另售产品目录",
+   "use": "水贴材料另列，不能代替随盒原纸。"
+  },
+  "mec9": {
+   "url": "https://www.mech9.com/2010/09/mg-rx-78-2-gundam-ver-20-construction.html",
+   "name": "说明书翻译与上色例",
+   "use": "有色扉页或涂装示意不决定无色透明塑料的本色。"
+  },
+  "partsref": {
+   "url": "https://manual.bandai-hobby.net/menus/detail/1585",
+   "name": "说明书库 1585",
+   "use": "排除另一版本。"
+  },
+  "mria": {
+   "url": "https://m.blog.naver.com/mria0352/223315329279",
+   "name": "对比机体",
+   "use": "Ver.3.0，排除。"
+  },
+  "gblog": {
+   "url": "https://gundamsblog.net/?s=MG%20%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0%20Ver.2.0",
+   "name": "其他版本检索",
+   "use": "透明限定色排除。"
+  },
+  "addendum": {
+   "url": "https://gundam-official.com/news/i/news/publications/news_gunpla_20080728_1706p",
+   "name": "官方刊物页",
+   "use": "杂志附录与随盒配件分开。"
+  },
+  "mifi": {
+   "url": "https://miffyburian.blog.fc2.com/blog-entry-1325.html",
+   "name": "miffyburian · 贴花阶段",
+   "use": "混用水贴，排除。"
+  },
+  "cookieA": {
+   "url": "https://eunclove.tistory.com/552",
+   "name": "eunclove · 가조립-2",
+   "use": "素组记录，不用于辨认微字。"
+  },
+  "cookieB": {
+   "url": "https://eunclove.tistory.com/577",
+   "name": "eunclove · 가조립",
+   "use": "同版素组，无贴后可读文字。"
+  },
+  "mb1304": {
+   "url": "https://miffyburian.blog.fc2.com/blog-entry-1304.html",
+   "name": "miffyburian · 制作 4",
+   "use": "G14 八角孔与轮廓、曲折的接合缝。切削、后加工和第二套展示配置不作套件设定。"
+  },
+  "mb1330": {
+   "url": "https://miffyburian.blog.fc2.com/blog-entry-1330.html",
+   "name": "miffyburian · 制作 30",
+   "use": "G12 双联件长短、连接桥、G14 与枪管间距。作例涂装排除，E 以随盒转印纸和 M111 为准。"
+  },
+  "apochi": {
+   "url": "https://gunplapocchi.com/mg-gundam-ver2/",
+   "name": "ポッチのガンプラ＋ · MG 1/100 RX-78-2 ガンダム Ver.2.0",
+   "use": "手掌与握把的定位榫配合。对照步枪后端在肩前的姿态、肩甲与手腕的相对转角。"
+  },
+  "awm": {
+   "url": "https://fudoushin.wordpress.com/mg/mggundam20/",
+   "name": "ガンプラ命 · MG Gundam 2.0",
+   "use": "前臂和肘部有独立行程。作者提到火箭筒只能用一处卡槽，容易脱手。空手深屈肘与装枪时的极限分开处理，照片未给实际挡位角。"
+  },
+  "diesite": {
+   "url": "https://hjweb.jp/article/553299/",
+   "name": "Hobby Japan · 贴纸种类与贴法",
+   "use": "一般制作工法。仅用于区分预切标记贴和转印，不作尺寸依据。"
+  },
+  "kneeMif": {
+   "url": "https://miffyburian.blog.fc2.com/blog-entry-1329.html",
+   "name": "miffyburian · 制作 29",
+   "use": "腿部装配与屈膝。已喷涂，仅对照分件与相邻关系。"
+  },
+  "mb1302": {
+   "url": "https://miffyburian.blog.fc2.com/blog-entry-1302.html",
+   "name": "miffyburian · 制作 2",
+   "use": "腿部组装中的膝后、后侧筋板和小腿关节。忽略打磨和新增刻线。"
+  },
+  "plamochi": {
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/",
+   "name": "ぷらもっち · MG ガンダム Ver.2.0",
+   "use": "同版素组。C4、C5 未覆箔，前后透明度不同，眼片在红衬与额檐下呈暗灰。参照头颊、肩口、臂肘与整备中的武器。"
+  },
+  "mb1325": {
+   "url": "https://miffyburian.blog.fc2.com/blog-entry-1325.html",
+   "name": "miffyburian · 制作 25",
+   "use": "武器底漆后贴标。另售水贴及重复制作，两只枪筒都贴了白锚，仅补看 K19 柱与锚尖的相对位置。"
+  },
+  "mb1328": {
+   "url": "https://miffyburian.blog.fc2.com/blog-entry-1328.html",
+   "name": "miffyburian · 制作 28",
+   "use": "箔贴用法与眼窗。该例切去部分黑底，按说明书和原纸核实。"
+  },
+  "sk63": {
+   "url": "https://souraku.jp/home/newpage63.html",
+   "name": "創楽 · かんたん製作日誌 ②頭部の組立",
+   "use": "2008 年 7 月 MG Ver.2.0 按顺序素组。用 C4 和五处透孔辨型。后两张为渗线或消光，摄影机没贴红箔，均不作为默认配色。"
+  },
+  "ken262": {
+   "url": "https://snapfit.web.fc2.com/a-column/2008/a-000262.htm",
+   "name": "健さんのプラモコラム 262 · MG ガンダム Ver.2.0",
+   "use": "上下球头、宽颈及抬头时才露出的双杆。只用对应 MG 2.0 的正文和照片。"
+  },
+  "kaka2": {
+   "url": "https://kakakumag.com/hobby/?id=15266",
+   "name": "価格.comマガジン · 歴代MG「ナナハチ」頭部比較／後編",
+   "use": "只取 Ver.2.0 分节的四视图与拆件近照。核对短帽檐、五个贯通格栅、颈甲对下巴双油缸的遮挡和双口缝。该图组未画摄像机外的其他标记，贴标另查 P.23。"
+  },
+  "ew90": {
+   "url": "https://ewaczone.web.fc2.com/index90.htm",
+   "name": "ewac zone · MG ガンダム Ver.2.0",
+   "use": "面罩外侧被削小、重刻脸颊线，作者明确说明改造，排除。"
+  }
+ },
+ "images": {
+  "sg3": {
+   "source": "sg",
+   "px": [
+    800,
+    348
+   ],
+   "use": "原纸与实物贴标种类，B、I、G。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2002.jpg"
+  },
+  "sg17": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组及比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2062.jpg"
+  },
+  "sg18": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组及比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2063.jpg"
+  },
+  "sg19": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组及比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2064.jpg"
+  },
+  "sg20": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组及比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2065.jpg"
+  },
+  "sg21": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组及比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2066.jpg"
+  },
+  "sg22": {
+   "source": "sg",
+   "px": [
+    1200,
+    636
+   ],
+   "use": "三头比较仅取中间的 2.0。sg23 为正面开孔的坐标依据。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2043.jpg"
+  },
+  "sg23": {
+   "source": "sg",
+   "px": [
+    1200,
+    456
+   ],
+   "use": "三头比较仅取中间的 2.0。sg23 为正面开孔的坐标依据。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2045.jpg"
+  },
+  "sg24": {
+   "source": "sg",
+   "px": [
+    1200,
+    514
+   ],
+   "use": "三头比较仅取中间的 2.0。sg23 为正面开孔的坐标依据。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2046.jpg"
+  },
+  "sg25": {
+   "source": "sg",
+   "px": [
+    1200,
+    481
+   ],
+   "use": "三头比较仅取中间的 2.0。sg23 为正面开孔的坐标依据。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2044.jpg"
+  },
+  "sg26": {
+   "source": "sg",
+   "px": [
+    500,
+    571
+   ],
+   "use": "胸甲、背包、步枪与腰部。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2071.jpg"
+  },
+  "sg28": {
+   "source": "sg",
+   "px": [
+    500,
+    571
+   ],
+   "use": "胸甲、背包、步枪与腰部。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2073.jpg"
+  },
+  "sg30": {
+   "source": "sg",
+   "px": [
+    500,
+    438
+   ],
+   "use": "胸甲、背包、步枪与腰部。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2075.jpg"
+  },
+  "sg31": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "胸甲、背包、步枪与腰部。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2076.jpg"
+  },
+  "sg32": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "胸甲、背包、步枪与腰部。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2077.jpg"
+  },
+  "sg33": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "胸甲、背包、步枪与腰部。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2067.jpg"
+  },
+  "sg34": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "胸甲、背包、步枪与腰部。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2068.jpg"
+  },
+  "sg35": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "胸甲、背包、步枪与腰部。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2069.jpg"
+  },
+  "sg48": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2034.jpg"
+  },
+  "sg49": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2042.jpg"
+  },
+  "sg50": {
+   "source": "sg",
+   "px": [
+    1000,
+    770
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2027.jpg"
+  },
+  "sg51": {
+   "source": "sg",
+   "px": [
+    1000,
+    695
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2028.jpg"
+  },
+  "sg54": {
+   "source": "sg",
+   "px": [
+    1000,
+    875
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2038.jpg"
+  },
+  "sg55": {
+   "source": "sg",
+   "px": [
+    1000,
+    875
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2039.jpg"
+  },
+  "sg56": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2041.jpg"
+  },
+  "sg57": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2040.jpg"
+  },
+  "sg58": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2083.jpg"
+  },
+  "sg59": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2084.jpg"
+  },
+  "sg60": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2085.jpg"
+  },
+  "sg61": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2086.jpg"
+  },
+  "sg62": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2087.jpg"
+  },
+  "sg63": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2088.jpg"
+  },
+  "sg64": {
+   "source": "sg",
+   "px": [
+    1300,
+    1039
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2047.jpg"
+  },
+  "sg65": {
+   "source": "sg",
+   "px": [
+    1300,
+    1022
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2048.jpg"
+  },
+  "sg66": {
+   "source": "sg",
+   "px": [
+    1300,
+    1034
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2049.jpg"
+  },
+  "sg67": {
+   "source": "sg",
+   "px": [
+    1100,
+    1082
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2096.jpg"
+  },
+  "sg68": {
+   "source": "sg",
+   "px": [
+    1200,
+    920
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2097.jpg"
+  },
+  "sg69": {
+   "source": "sg",
+   "px": [
+    1200,
+    930
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2098.jpg"
+  },
+  "sg72": {
+   "source": "sg",
+   "px": [
+    900,
+    1154
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2099.jpg"
+  },
+  "sg73": {
+   "source": "sg",
+   "px": [
+    800,
+    455
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2100.jpg"
+  },
+  "sg74": {
+   "source": "sg",
+   "px": [
+    800,
+    529
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2128.jpg"
+  },
+  "sg75": {
+   "source": "sg",
+   "px": [
+    1100,
+    865
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2101.jpg"
+  },
+  "sg76": {
+   "source": "sg",
+   "px": [
+    1200,
+    934
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2103.jpg"
+  },
+  "sg77": {
+   "source": "sg",
+   "px": [
+    1000,
+    1168
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2104.jpg"
+  },
+  "sg78": {
+   "source": "sg",
+   "px": [
+    1200,
+    826
+   ],
+   "use": "四肢关节、装备与透明件。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2102.jpg"
+  },
+  "sg70": {
+   "source": "sg",
+   "px": [
+    800,
+    623
+   ],
+   "use": "武器对照。混排图取 sg70 上、71 左、79–80 左、86–87 上或左。sg86 给 K19 下侧支脚与整圈的可见高度比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2089.jpg"
+  },
+  "sg71": {
+   "source": "sg",
+   "px": [
+    800,
+    485
+   ],
+   "use": "武器对照。混排图取 sg70 上、71 左、79–80 左、86–87 上或左。sg86 给 K19 下侧支脚与整圈的可见高度比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2090.jpg"
+  },
+  "sg79": {
+   "source": "sg",
+   "px": [
+    800,
+    714
+   ],
+   "use": "武器对照。混排图取 sg70 上、71 左、79–80 左、86–87 上或左。sg86 给 K19 下侧支脚与整圈的可见高度比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2093.jpg"
+  },
+  "sg80": {
+   "source": "sg",
+   "px": [
+    800,
+    720
+   ],
+   "use": "武器对照。混排图取 sg70 上、71 左、79–80 左、86–87 上或左。sg86 给 K19 下侧支脚与整圈的可见高度比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2094.jpg"
+  },
+  "sg81": {
+   "source": "sg",
+   "px": [
+    600,
+    686
+   ],
+   "use": "武器对照。混排图取 sg70 上、71 左、79–80 左、86–87 上或左。sg86 给 K19 下侧支脚与整圈的可见高度比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2095.jpg"
+  },
+  "sg82": {
+   "source": "sg",
+   "px": [
+    600,
+    430
+   ],
+   "use": "武器对照。混排图取 sg70 上、71 左、79–80 左、86–87 上或左。sg86 给 K19 下侧支脚与整圈的可见高度比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2105.jpg"
+  },
+  "sg86": {
+   "source": "sg",
+   "px": [
+    900,
+    647
+   ],
+   "use": "武器对照。混排图取 sg70 上、71 左、79–80 左、86–87 上或左。sg86 给 K19 下侧支脚与整圈的可见高度比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2091.jpg"
+  },
+  "sg87": {
+   "source": "sg",
+   "px": [
+    900,
+    642
+   ],
+   "use": "武器对照。混排图取 sg70 上、71 左、79–80 左、86–87 上或左。sg86 给 K19 下侧支脚与整圈的可见高度比例。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2092.jpg"
+  },
+  "pose114": {
+   "source": "sg",
+   "px": [
+    900,
+    699
+   ],
+   "use": "标枪透明头冠。取 pose120 可见的三条短刃。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2114.jpg"
+  },
+  "pose120": {
+   "source": "sg",
+   "px": [
+    800,
+    540
+   ],
+   "use": "标枪透明头冠。取 pose120 可见的三条短刃。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2120.jpg"
+  },
+  "pose121": {
+   "source": "sg",
+   "px": [
+    1000,
+    602
+   ],
+   "use": "标枪透明头冠。取 pose120 可见的三条短刃。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2121.jpg"
+  },
+  "pose122": {
+   "source": "sg",
+   "px": [
+    1200,
+    916
+   ],
+   "use": "标枪透明头冠。取 pose120 可见的三条短刃。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2122.jpg"
+  },
+  "pose123": {
+   "source": "sg",
+   "px": [
+    900,
+    1319
+   ],
+   "use": "标枪透明头冠。取 pose120 可见的三条短刃。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2123.jpg"
+  },
+  "sgH95": {
+   "source": "sg",
+   "px": [
+    600,
+    686
+   ],
+   "use": "手和武器姿态。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2095.jpg"
+  },
+  "sgH96": {
+   "source": "sg",
+   "px": [
+    1100,
+    1082
+   ],
+   "use": "手和武器姿态。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2096.jpg"
+  },
+  "sgH99": {
+   "source": "sg",
+   "px": [
+    900,
+    1154
+   ],
+   "use": "手和武器姿态。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2099.jpg"
+  },
+  "sgH100": {
+   "source": "sg",
+   "px": [
+    800,
+    455
+   ],
+   "use": "手和武器姿态。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2100.jpg"
+  },
+  "sil61": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组姿势与外轮廓。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2061.jpg"
+  },
+  "sil62": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组姿势与外轮廓。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2062.jpg"
+  },
+  "sil63": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组姿势与外轮廓。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2063.jpg"
+  },
+  "sil64": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组姿势与外轮廓。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2064.jpg"
+  },
+  "sil65": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组姿势与外轮廓。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2065.jpg"
+  },
+  "sil66": {
+   "source": "sg",
+   "px": [
+    600,
+    800
+   ],
+   "use": "素组姿势与外轮廓。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2066.jpg"
+  },
+  "sil67": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "素组姿势与外轮廓。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2067.jpg"
+  },
+  "sil68": {
+   "source": "sg",
+   "px": [
+    500,
+    375
+   ],
+   "use": "素组姿势与外轮廓。",
+   "url": "https://schizophonic9.com/re9/mg_gundamver2068.jpg"
+  },
+  "j_body": {
+   "source": "dl",
+   "px": [
+    565,
+    650
+   ],
+   "use": "内架、头部、胸部。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_j_body.jpg"
+  },
+  "j_head": {
+   "source": "dl",
+   "px": [
+    600,
+    409
+   ],
+   "use": "内架、头部、胸部。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_j_head.jpg"
+  },
+  "d_08": {
+   "source": "dp",
+   "px": [
+    637,
+    650
+   ],
+   "use": "I 上、下及小字。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_08.jpg"
+  },
+  "dp8": {
+   "source": "dp",
+   "px": [
+    600,
+    545
+   ],
+   "use": "头部、肩背 H、胸前 K、腿和脚。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_09.jpg"
+  },
+  "dp9": {
+   "source": "dp",
+   "px": [
+    673,
+    650
+   ],
+   "use": "头部、肩背 H、胸前 K、腿和脚。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_10.jpg"
+  },
+  "dp10": {
+   "source": "dp",
+   "px": [
+    457,
+    650
+   ],
+   "use": "头部、肩背 H、胸前 K、腿和脚。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_11.jpg"
+  },
+  "dp11": {
+   "source": "dp",
+   "px": [
+    493,
+    600
+   ],
+   "use": "头部、肩背 H、胸前 K、腿和脚。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_12.jpg"
+  },
+  "dp12": {
+   "source": "dp",
+   "px": [
+    546,
+    600
+   ],
+   "use": "头部、肩背 H、胸前 K、腿和脚。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_13.jpg"
+  },
+  "dp13": {
+   "source": "dp",
+   "px": [
+    700,
+    511
+   ],
+   "use": "头部、肩背 H、胸前 K、腿和脚。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_14.jpg"
+  },
+  "dp17": {
+   "source": "dp",
+   "px": [
+    700,
+    304
+   ],
+   "use": "武器侧面、F、E、火箭筒、盾背 WINDOW。dp27 能看到白锚两尖和两支脚之间的灰色留白。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_18.jpg"
+  },
+  "dp19": {
+   "source": "dp",
+   "px": [
+    700,
+    513
+   ],
+   "use": "武器侧面、F、E、火箭筒、盾背 WINDOW。dp27 能看到白锚两尖和两支脚之间的灰色留白。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_20.jpg"
+  },
+  "dp23": {
+   "source": "dp",
+   "px": [
+    550,
+    479
+   ],
+   "use": "武器侧面、F、E、火箭筒、盾背 WINDOW。dp27 能看到白锚两尖和两支脚之间的灰色留白。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_24.jpg"
+  },
+  "dp27": {
+   "source": "dp",
+   "px": [
+    800,
+    338
+   ],
+   "use": "武器侧面、F、E、火箭筒、盾背 WINDOW。dp27 能看到白锚两尖和两支脚之间的灰色留白。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_28.jpg"
+  },
+  "dp36": {
+   "source": "dp",
+   "px": [
+    600,
+    607
+   ],
+   "use": "武器侧面、F、E、火箭筒、盾背 WINDOW。dp27 能看到白锚两尖和两支脚之间的灰色留白。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_37.jpg"
+  },
+  "dp66": {
+   "source": "dp",
+   "px": [
+    650,
+    502
+   ],
+   "use": "垂尾 WB 和翼面 NO STEP。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_65.jpg"
+  },
+  "dp70": {
+   "source": "dp",
+   "px": [
+    530,
+    550
+   ],
+   "use": "垂尾 WB 和翼面 NO STEP。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_69.jpg"
+  },
+  "dp72": {
+   "source": "dp",
+   "px": [
+    650,
+    614
+   ],
+   "use": "垂尾 WB 和翼面 NO STEP。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_71.jpg"
+  },
+  "d10": {
+   "source": "dp",
+   "px": [
+    673,
+    650
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_10.jpg"
+  },
+  "d15": {
+   "source": "dp",
+   "px": [
+    486,
+    600
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_15.jpg"
+  },
+  "d16": {
+   "source": "dp",
+   "px": [
+    393,
+    650
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_16.jpg"
+  },
+  "d21": {
+   "source": "dp",
+   "px": [
+    650,
+    556
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_21.jpg"
+  },
+  "d22": {
+   "source": "dp",
+   "px": [
+    800,
+    448
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_22.jpg"
+  },
+  "d32": {
+   "source": "dp",
+   "px": [
+    600,
+    405
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_32.jpg"
+  },
+  "d40": {
+   "source": "dp",
+   "px": [
+    481,
+    600
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_40.jpg"
+  },
+  "d41": {
+   "source": "dp",
+   "px": [
+    700,
+    522
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_41.jpg"
+  },
+  "d42": {
+   "source": "dp",
+   "px": [
+    800,
+    199
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_42.jpg"
+  },
+  "d43": {
+   "source": "dp",
+   "px": [
+    600,
+    491
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_43.jpg"
+  },
+  "d44": {
+   "source": "dp",
+   "px": [
+    650,
+    562
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_44.jpg"
+  },
+  "d45": {
+   "source": "dp",
+   "px": [
+    650,
+    617
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_45.jpg"
+  },
+  "d47": {
+   "source": "dp",
+   "px": [
+    555,
+    650
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_47.jpg"
+  },
+  "d48": {
+   "source": "dp",
+   "px": [
+    330,
+    700
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_48.jpg"
+  },
+  "d49": {
+   "source": "dp",
+   "px": [
+    334,
+    700
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_49.jpg"
+  },
+  "d50": {
+   "source": "dp",
+   "px": [
+    331,
+    650
+   ],
+   "use": "整机、步枪、盾、标枪、锤链和背装。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_50.jpg"
+  },
+  "d72": {
+   "source": "dp",
+   "px": [
+    562,
+    600
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_72.jpg"
+  },
+  "d73": {
+   "source": "dp",
+   "px": [
+    650,
+    496
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_73.jpg"
+  },
+  "d74": {
+   "source": "dp",
+   "px": [
+    550,
+    379
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_74.jpg"
+  },
+  "d75": {
+   "source": "dp",
+   "px": [
+    600,
+    481
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_75.jpg"
+  },
+  "d76": {
+   "source": "dp",
+   "px": [
+    650,
+    418
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_76.jpg"
+  },
+  "d77": {
+   "source": "dp",
+   "px": [
+    600,
+    556
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_77.jpg"
+  },
+  "d78": {
+   "source": "dp",
+   "px": [
+    550,
+    527
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_78.jpg"
+  },
+  "d79": {
+   "source": "dp",
+   "px": [
+    550,
+    545
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_79.jpg"
+  },
+  "d80": {
+   "source": "dp",
+   "px": [
+    650,
+    536
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_80.jpg"
+  },
+  "d81": {
+   "source": "dp",
+   "px": [
+    650,
+    509
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_81.jpg"
+  },
+  "d82": {
+   "source": "dp",
+   "px": [
+    650,
+    562
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_82.jpg"
+  },
+  "d83": {
+   "source": "dp",
+   "px": [
+    474,
+    600
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_83.jpg"
+  },
+  "d84": {
+   "source": "dp",
+   "px": [
+    467,
+    600
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_84.jpg"
+  },
+  "d85": {
+   "source": "dp",
+   "px": [
+    700,
+    526
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_85.jpg"
+  },
+  "d86": {
+   "source": "dp",
+   "px": [
+    326,
+    650
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_86.jpg"
+  },
+  "d87": {
+   "source": "dp",
+   "px": [
+    431,
+    600
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_87.jpg"
+  },
+  "d88": {
+   "source": "dp",
+   "px": [
+    387,
+    600
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_88.jpg"
+  },
+  "d89": {
+   "source": "dp",
+   "px": [
+    676,
+    600
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_89.jpg"
+  },
+  "d90": {
+   "source": "dp",
+   "px": [
+    647,
+    600
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_90.jpg"
+  },
+  "d91": {
+   "source": "dp",
+   "px": [
+    550,
+    498
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_91.jpg"
+  },
+  "d92": {
+   "source": "dp",
+   "px": [
+    636,
+    550
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_92.jpg"
+  },
+  "d93": {
+   "source": "dp",
+   "px": [
+    600,
+    567
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_93.jpg"
+  },
+  "d94": {
+   "source": "dp",
+   "px": [
+    522,
+    600
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_94.jpg"
+  },
+  "d95": {
+   "source": "dp",
+   "px": [
+    700,
+    422
+   ],
+   "use": "战机折叠、舱盖内外、舷侧 こ 与腰部图案。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_95.jpg"
+  },
+  "d102": {
+   "source": "dp",
+   "px": [
+    500,
+    503
+   ],
+   "use": "格栅结构、舱盖、K / L、O、こ 及贴后情况。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_102.jpg"
+  },
+  "d103": {
+   "source": "dp",
+   "px": [
+    600,
+    435
+   ],
+   "use": "格栅结构、舱盖、K / L、O、こ 及贴后情况。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_103.jpg"
+  },
+  "d104": {
+   "source": "dp",
+   "px": [
+    664,
+    550
+   ],
+   "use": "格栅结构、舱盖、K / L、O、こ 及贴后情况。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_104.jpg"
+  },
+  "d105": {
+   "source": "dp",
+   "px": [
+    650,
+    514
+   ],
+   "use": "格栅结构、舱盖、K / L、O、こ 及贴后情况。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_105.jpg"
+  },
+  "d106": {
+   "source": "dp",
+   "px": [
+    650,
+    511
+   ],
+   "use": "格栅结构、舱盖、K / L、O、こ 及贴后情况。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_106.jpg"
+  },
+  "d107": {
+   "source": "dp",
+   "px": [
+    564,
+    600
+   ],
+   "use": "格栅结构、舱盖、K / L、O、こ 及贴后情况。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_107.jpg"
+  },
+  "d108": {
+   "source": "dp",
+   "px": [
+    600,
+    558
+   ],
+   "use": "格栅结构、舱盖、K / L、O、こ 及贴后情况。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_108.jpg"
+  },
+  "d109": {
+   "source": "dp",
+   "px": [
+    650,
+    566
+   ],
+   "use": "格栅结构、舱盖、K / L、O、こ 及贴后情况。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_109.jpg"
+  },
+  "d110": {
+   "source": "dp",
+   "px": [
+    650,
+    494
+   ],
+   "use": "格栅结构、舱盖、K / L、O、こ 及贴后情况。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_110.jpg"
+  },
+  "d111": {
+   "source": "dp",
+   "px": [
+    600,
+    406
+   ],
+   "use": "格栅结构、舱盖、K / L、O、こ 及贴后情况。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_111.jpg"
+  },
+  "d112": {
+   "source": "dp",
+   "px": [
+    600,
+    553
+   ],
+   "use": "H17、领口和 A26，H43、H26 与警示字。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_112.jpg"
+  },
+  "d113": {
+   "source": "dp",
+   "px": [
+    620,
+    550
+   ],
+   "use": "H17、领口和 A26，H43、H26 与警示字。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_113.jpg"
+  },
+  "d114": {
+   "source": "dp",
+   "px": [
+    750,
+    493
+   ],
+   "use": "H17、领口和 A26，H43、H26 与警示字。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_114.jpg"
+  },
+  "d115": {
+   "source": "dp",
+   "px": [
+    650,
+    593
+   ],
+   "use": "H17、领口和 A26，H43、H26 与警示字。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_115.jpg"
+  },
+  "d116": {
+   "source": "dp",
+   "px": [
+    650,
+    505
+   ],
+   "use": "H17、领口和 A26，H43、H26 与警示字。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_116.jpg"
+  },
+  "d117": {
+   "source": "dp",
+   "px": [
+    650,
+    496
+   ],
+   "use": "H17、领口和 A26，H43、H26 与警示字。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_117.jpg"
+  },
+  "d118": {
+   "source": "dp",
+   "px": [
+    600,
+    578
+   ],
+   "use": "H17、领口和 A26，H43、H26 与警示字。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_118.jpg"
+  },
+  "d119": {
+   "source": "dp",
+   "px": [
+    600,
+    481
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_119.jpg"
+  },
+  "d120": {
+   "source": "dp",
+   "px": [
+    558,
+    600
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_120.jpg"
+  },
+  "d121": {
+   "source": "dp",
+   "px": [
+    565,
+    600
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_121.jpg"
+  },
+  "d122": {
+   "source": "dp",
+   "px": [
+    460,
+    550
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_122.jpg"
+  },
+  "d126": {
+   "source": "dp",
+   "px": [
+    700,
+    592
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_126.jpg"
+  },
+  "d127": {
+   "source": "dp",
+   "px": [
+    495,
+    600
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_127.jpg"
+  },
+  "d128": {
+   "source": "dp",
+   "px": [
+    678,
+    700
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_128.jpg"
+  },
+  "d129": {
+   "source": "dp",
+   "px": [
+    511,
+    550
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_129.jpg"
+  },
+  "d130": {
+   "source": "dp",
+   "px": [
+    516,
+    550
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_130.jpg"
+  },
+  "d131": {
+   "source": "dp",
+   "px": [
+    720,
+    700
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_131.jpg"
+  },
+  "d132": {
+   "source": "dp",
+   "px": [
+    800,
+    635
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_132.jpg"
+  },
+  "d133": {
+   "source": "dp",
+   "px": [
+    393,
+    700
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_133.jpg"
+  },
+  "d134": {
+   "source": "dp",
+   "px": [
+    364,
+    700
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_134.jpg"
+  },
+  "d135": {
+   "source": "dp",
+   "px": [
+    336,
+    700
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_135.jpg"
+  },
+  "d136": {
+   "source": "dp",
+   "px": [
+    359,
+    700
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_136.jpg"
+  },
+  "d137": {
+   "source": "dp",
+   "px": [
+    368,
+    700
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_137.jpg"
+  },
+  "d138": {
+   "source": "dp",
+   "px": [
+    397,
+    700
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_138.jpg"
+  },
+  "d139": {
+   "source": "dp",
+   "px": [
+    611,
+    650
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_139.jpg"
+  },
+  "d140": {
+   "source": "dp",
+   "px": [
+    589,
+    650
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_140.jpg"
+  },
+  "d141": {
+   "source": "dp",
+   "px": [
+    493,
+    550
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_141.jpg"
+  },
+  "d142": {
+   "source": "dp",
+   "px": [
+    455,
+    550
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_142.jpg"
+  },
+  "d143": {
+   "source": "dp",
+   "px": [
+    700,
+    602
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_143.jpg"
+  },
+  "d144": {
+   "source": "dp",
+   "px": [
+    421,
+    650
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_144.jpg"
+  },
+  "d145": {
+   "source": "dp",
+   "px": [
+    584,
+    600
+   ],
+   "use": "膝甲、胫骨、腿架、脚底双环与分缝。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_145.jpg"
+  },
+  "d123": {
+   "source": "dp",
+   "px": [
+    466,
+    550
+   ],
+   "use": "F2 上方开口和两边凹线、CAUTION 位置、E10 / E11 斜槽与后跟抬起的状态。作例渗线单独看。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_123.jpg"
+  },
+  "d124": {
+   "source": "dp",
+   "px": [
+    600,
+    515
+   ],
+   "use": "F2 上方开口和两边凹线、CAUTION 位置、E10 / E11 斜槽与后跟抬起的状态。作例渗线单独看。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_124.jpg"
+  },
+  "d125": {
+   "source": "dp",
+   "px": [
+    600,
+    545
+   ],
+   "use": "F2 上方开口和两边凹线、CAUTION 位置、E10 / E11 斜槽与后跟抬起的状态。作例渗线单独看。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_125.jpg"
+  },
+  "d147": {
+   "source": "dp",
+   "px": [
+    650,
+    570
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_147.jpg"
+  },
+  "d148": {
+   "source": "dp",
+   "px": [
+    600,
+    526
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_148.jpg"
+  },
+  "d149": {
+   "source": "dp",
+   "px": [
+    600,
+    537
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_149.jpg"
+  },
+  "d150": {
+   "source": "dp",
+   "px": [
+    457,
+    650
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_150.jpg"
+  },
+  "d151": {
+   "source": "dp",
+   "px": [
+    528,
+    600
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_151.jpg"
+  },
+  "d152": {
+   "source": "dp",
+   "px": [
+    441,
+    650
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_152.jpg"
+  },
+  "d153": {
+   "source": "dp",
+   "px": [
+    496,
+    600
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_153.jpg"
+  },
+  "d157": {
+   "source": "dp",
+   "px": [
+    600,
+    559
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_157.jpg"
+  },
+  "d158": {
+   "source": "dp",
+   "px": [
+    600,
+    550
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_158.jpg"
+  },
+  "d159": {
+   "source": "dp",
+   "px": [
+    455,
+    550
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_159.jpg"
+  },
+  "d160": {
+   "source": "dp",
+   "px": [
+    585,
+    600
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_160.jpg"
+  },
+  "d161": {
+   "source": "dp",
+   "px": [
+    534,
+    550
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_161.jpg"
+  },
+  "d164": {
+   "source": "dp",
+   "px": [
+    583,
+    550
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_164.jpg"
+  },
+  "d165": {
+   "source": "dp",
+   "px": [
+    700,
+    503
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_165.jpg"
+  },
+  "d166": {
+   "source": "dp",
+   "px": [
+    535,
+    550
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_166.jpg"
+  },
+  "d167": {
+   "source": "dp",
+   "px": [
+    492,
+    550
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_167.jpg"
+  },
+  "d168": {
+   "source": "dp",
+   "px": [
+    466,
+    500
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_168.jpg"
+  },
+  "d169": {
+   "source": "dp",
+   "px": [
+    449,
+    650
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_169.jpg"
+  },
+  "d170": {
+   "source": "dp",
+   "px": [
+    445,
+    650
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_170.jpg"
+  },
+  "d171": {
+   "source": "dp",
+   "px": [
+    464,
+    650
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_171.jpg"
+  },
+  "d172": {
+   "source": "dp",
+   "px": [
+    487,
+    650
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_172.jpg"
+  },
+  "d173": {
+   "source": "dp",
+   "px": [
+    564,
+    600
+   ],
+   "use": "背架、手、腕、髋部和脚踝、露出轴件及活塞。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_173.jpg"
+  },
+  "d154": {
+   "source": "dp",
+   "px": [
+    612,
+    600
+   ],
+   "use": "d154 双销和 E4 键槽，d155 正面 G8 中缝、两级侧托和长窗，d156 G1、G2 后侧凹槽和开口，d162 去掉外层框架后露出 G7 的卡耳和 J10 小销。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_154.jpg"
+  },
+  "d155": {
+   "source": "dp",
+   "px": [
+    506,
+    650
+   ],
+   "use": "d154 双销和 E4 键槽，d155 正面 G8 中缝、两级侧托和长窗，d156 G1、G2 后侧凹槽和开口，d162 去掉外层框架后露出 G7 的卡耳和 J10 小销。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_155.jpg"
+  },
+  "d156": {
+   "source": "dp",
+   "px": [
+    633,
+    650
+   ],
+   "use": "d154 双销和 E4 键槽，d155 正面 G8 中缝、两级侧托和长窗，d156 G1、G2 后侧凹槽和开口，d162 去掉外层框架后露出 G7 的卡耳和 J10 小销。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_156.jpg"
+  },
+  "d162": {
+   "source": "dp",
+   "px": [
+    800,
+    583
+   ],
+   "use": "d154 双销和 E4 键槽，d155 正面 G8 中缝、两级侧托和长窗，d156 G1、G2 后侧凹槽和开口，d162 去掉外层框架后露出 G7 的卡耳和 J10 小销。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_162.jpg"
+  },
+  "d163": {
+   "source": "dp",
+   "px": [
+    488,
+    550
+   ],
+   "use": "d154 双销和 E4 键槽，d155 正面 G8 中缝、两级侧托和长窗，d156 G1、G2 后侧凹槽和开口，d162 去掉外层框架后露出 G7 的卡耳和 J10 小销。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_163.jpg"
+  },
+  "d175": {
+   "source": "dp",
+   "px": [
+    483,
+    600
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_175.jpg"
+  },
+  "d177": {
+   "source": "dp",
+   "px": [
+    800,
+    484
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_177.jpg"
+  },
+  "d185": {
+   "source": "dp",
+   "px": [
+    468,
+    450
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_185.jpg"
+  },
+  "d190": {
+   "source": "dp",
+   "px": [
+    410,
+    650
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_190.jpg"
+  },
+  "d191": {
+   "source": "dp",
+   "px": [
+    651,
+    600
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_191.jpg"
+  },
+  "d193": {
+   "source": "dp",
+   "px": [
+    400,
+    600
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_193.jpg"
+  },
+  "d219": {
+   "source": "dp",
+   "px": [
+    442,
+    650
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_219.jpg"
+  },
+  "d220": {
+   "source": "dp",
+   "px": [
+    391,
+    680
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_220.jpg"
+  },
+  "d221": {
+   "source": "dp",
+   "px": [
+    567,
+    650
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_221.jpg"
+  },
+  "d222": {
+   "source": "dp",
+   "px": [
+    413,
+    650
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_222.jpg"
+  },
+  "d223": {
+   "source": "dp",
+   "px": [
+    542,
+    600
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_223.jpg"
+  },
+  "d272": {
+   "source": "dp",
+   "px": [
+    800,
+    505
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_272.jpg"
+  },
+  "d291": {
+   "source": "dp",
+   "px": [
+    650,
+    454
+   ],
+   "use": "配件、人偶、持枪、盾背和剑柄。D3 取 d291 右侧。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_291.jpg"
+  },
+  "rw11": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_11.jpg"
+  },
+  "rw12": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_12.jpg"
+  },
+  "rw13": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_13.jpg"
+  },
+  "rw14": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_14.jpg"
+  },
+  "rw15": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_15.jpg"
+  },
+  "rw16": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_16.jpg"
+  },
+  "rw17": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_17.jpg"
+  },
+  "rw18": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_18.jpg"
+  },
+  "rw19": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_19.jpg"
+  },
+  "rw20": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_20.jpg"
+  },
+  "rw21": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_21.jpg"
+  },
+  "rw22": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_22.jpg"
+  },
+  "rw23": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_23.jpg"
+  },
+  "rw24": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_24.jpg"
+  },
+  "rw25": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_25.jpg"
+  },
+  "rw26": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_26.jpg"
+  },
+  "rw27": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_27.jpg"
+  },
+  "rw28": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_28.jpg"
+  },
+  "rw29": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_29.jpg"
+  },
+  "rw30": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_30.jpg"
+  },
+  "rw31": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_31.jpg"
+  },
+  "rw32": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_32.jpg"
+  },
+  "rw33": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_33.jpg"
+  },
+  "rw34": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_34.jpg"
+  },
+  "rw35": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_35.jpg"
+  },
+  "rw36": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_36.jpg"
+  },
+  "rw37": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_37.jpg"
+  },
+  "rw38": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_38.jpg"
+  },
+  "rw39": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_39.jpg"
+  },
+  "rw40": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_40.jpg"
+  },
+  "rw41": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_41.jpg"
+  },
+  "rw42": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_42.jpg"
+  },
+  "rw43": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_43.jpg"
+  },
+  "rw44": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_44.jpg"
+  },
+  "rw45": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_45.jpg"
+  },
+  "rw46": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_46.jpg"
+  },
+  "rw47": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_47.jpg"
+  },
+  "rw48": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_48.jpg"
+  },
+  "rw49": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_49.jpg"
+  },
+  "rw51": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_51.jpg"
+  },
+  "rw52": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_52.jpg"
+  },
+  "rw53": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_53.jpg"
+  },
+  "rw55": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_55.jpg"
+  },
+  "rw56": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_56.jpg"
+  },
+  "rw57": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_57.jpg"
+  },
+  "rw58": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_58.jpg"
+  },
+  "rw59": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_59.jpg"
+  },
+  "rw60": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_60.jpg"
+  },
+  "rw78": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_78.jpg"
+  },
+  "rw80": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_80.jpg"
+  },
+  "rw81": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "B1 拆装、头部、胸部滑盖与格栅。rw35 原箔。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_81.jpg"
+  },
+  "pt4": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_04.jpg"
+  },
+  "pt5": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_05.jpg"
+  },
+  "pt6": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_06.jpg"
+  },
+  "pt7": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_07.jpg"
+  },
+  "pt8": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_08.jpg"
+  },
+  "pt9": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_09.jpg"
+  },
+  "pt10": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_10.jpg"
+  },
+  "pt11": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_11.jpg"
+  },
+  "pt12": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_12.jpg"
+  },
+  "pt13": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_13.jpg"
+  },
+  "pt14": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_14.jpg"
+  },
+  "pt15": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_15.jpg"
+  },
+  "pt16": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "肩内架、肘部、手腕和共用指根。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_16.jpg"
+  },
+  "pt18": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "膝、踝和脚底。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_18.jpg"
+  },
+  "pt19": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "膝、踝和脚底。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_19.jpg"
+  },
+  "pt20": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "膝、踝和脚底。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_20.jpg"
+  },
+  "pt22": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "膝、踝和脚底。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_22.jpg"
+  },
+  "pt23": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "膝、踝和脚底。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_23.jpg"
+  },
+  "pt24": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "膝、踝和脚底。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_24.jpg"
+  },
+  "pt26": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "膝、踝和脚底。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_26.jpg"
+  },
+  "pt27": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "膝、踝和脚底。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_27.jpg"
+  },
+  "pt28": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "膝、踝和脚底。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_28.jpg"
+  },
+  "pt29": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "膝、踝和脚底。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_29.jpg"
+  },
+  "pt30": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_30.jpg"
+  },
+  "pt31": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_31.jpg"
+  },
+  "pt32": {
+   "source": "rw2",
+   "px": [
+    600,
+    800
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_32.jpg"
+  },
+  "pt33": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_33.jpg"
+  },
+  "pt34": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_34.jpg"
+  },
+  "pt35": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_35.jpg"
+  },
+  "pt36": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_36.jpg"
+  },
+  "pt37": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_37.jpg"
+  },
+  "pt38": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_38.jpg"
+  },
+  "pt39": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_39.jpg"
+  },
+  "pt40": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_40.jpg"
+  },
+  "pt41": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_41.jpg"
+  },
+  "pt42": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_42.jpg"
+  },
+  "pt43": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_43.jpg"
+  },
+  "pt44": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_44.jpg"
+  },
+  "pt45": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_45.jpg"
+  },
+  "pt48": {
+   "source": "rw2",
+   "px": [
+    600,
+    800
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_48.jpg"
+  },
+  "pt49": {
+   "source": "rw2",
+   "px": [
+    600,
+    800
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_49.jpg"
+  },
+  "pt50": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_50.jpg"
+  },
+  "pt51": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_51.jpg"
+  },
+  "pt52": {
+   "source": "rw2",
+   "px": [
+    600,
+    800
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_52.jpg"
+  },
+  "pt53": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_53.jpg"
+  },
+  "pt54": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_54.jpg"
+  },
+  "pt55": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_55.jpg"
+  },
+  "pt56": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_56.jpg"
+  },
+  "pt57": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_57.jpg"
+  },
+  "pt58": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_58.jpg"
+  },
+  "pt59": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "武器分件、透明特效件与盾背、持握。pt37/38 复核 K19 下缘。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_59.jpg"
+  },
+  "pt46": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "D5、D24 与直尺。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_46.jpg"
+  },
+  "pt47": {
+   "source": "rw2",
+   "px": [
+    800,
+    600
+   ],
+   "use": "D5、D24 与直尺。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/09/gundam_47.jpg"
+  },
+  "pc24": {
+   "source": "pc",
+   "px": [
+    900,
+    362
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-04.jpg"
+  },
+  "pc25": {
+   "source": "pc",
+   "px": [
+    900,
+    765
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-05.jpg"
+  },
+  "pc39": {
+   "source": "pc",
+   "px": [
+    900,
+    727
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-23.jpg"
+  },
+  "pc40": {
+   "source": "pc",
+   "px": [
+    900,
+    525
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-24.jpg"
+  },
+  "pc49": {
+   "source": "pc",
+   "px": [
+    900,
+    516
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-33.jpg"
+  },
+  "pc50": {
+   "source": "pc",
+   "px": [
+    900,
+    910
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-34.jpg"
+  },
+  "pc51": {
+   "source": "pc",
+   "px": [
+    900,
+    1036
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-35.jpg"
+  },
+  "pc54": {
+   "source": "pc",
+   "px": [
+    900,
+    1063
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-38.jpg"
+  },
+  "pc65": {
+   "source": "pc",
+   "px": [
+    900,
+    790
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-49.jpg"
+  },
+  "pc66": {
+   "source": "pc",
+   "px": [
+    900,
+    637
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-50.jpg"
+  },
+  "pc67": {
+   "source": "pc",
+   "px": [
+    900,
+    781
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-51.jpg"
+  },
+  "pc68": {
+   "source": "pc",
+   "px": [
+    900,
+    981
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-52.jpg"
+  },
+  "pc69": {
+   "source": "pc",
+   "px": [
+    900,
+    498
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-53.jpg"
+  },
+  "pc70": {
+   "source": "pc",
+   "px": [
+    900,
+    524
+   ],
+   "use": "原纸、站姿人偶、舱盖、足底与透明件。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-54.jpg"
+  },
+  "gtx24": {
+   "source": "gt",
+   "px": [
+    635,
+    715
+   ],
+   "use": "转接件和人偶。",
+   "url": "https://ganpura-t.com/wp-content/uploads/2022/03/0V7A0063.jpg"
+  },
+  "gtx58": {
+   "source": "gt",
+   "px": [
+    953,
+    626
+   ],
+   "use": "转接件和人偶。",
+   "url": "https://ganpura-t.com/wp-content/uploads/2022/03/0V7A0223.jpg"
+  },
+  "to6": {
+   "source": "toriko",
+   "px": [
+    480,
+    360
+   ],
+   "use": "背包、滑轨与盾。",
+   "url": "https://hobbynotoriko.yumenogotoshi.com/P72509291.jpg"
+  },
+  "to7": {
+   "source": "toriko",
+   "px": [
+    320,
+    240
+   ],
+   "use": "背包、滑轨与盾。",
+   "url": "https://hobbynotoriko.yumenogotoshi.com/P72509311.jpg"
+  },
+  "to8": {
+   "source": "toriko",
+   "px": [
+    320,
+    240
+   ],
+   "use": "背包、滑轨与盾。",
+   "url": "https://hobbynotoriko.yumenogotoshi.com/P72509321.jpg"
+  },
+  "to9": {
+   "source": "toriko",
+   "px": [
+    360,
+    480
+   ],
+   "use": "背包、滑轨与盾。",
+   "url": "https://hobbynotoriko.yumenogotoshi.com/P72509331.jpg"
+  },
+  "to10": {
+   "source": "toriko",
+   "px": [
+    320,
+    240
+   ],
+   "use": "背包、滑轨与盾。",
+   "url": "https://hobbynotoriko.yumenogotoshi.com/P72509361.jpg"
+  },
+  "to11": {
+   "source": "toriko",
+   "px": [
+    320,
+    240
+   ],
+   "use": "背包、滑轨与盾。",
+   "url": "https://hobbynotoriko.yumenogotoshi.com/P72509401.jpg"
+  },
+  "to27": {
+   "source": "toriko",
+   "px": [
+    240,
+    320
+   ],
+   "use": "背包、滑轨与盾。",
+   "url": "https://hobbynotoriko.yumenogotoshi.com/P72509821.jpg"
+  },
+  "am9": {
+   "source": "am",
+   "px": [
+    960,
+    1280
+   ],
+   "use": "盾面 A 加贴。磨损只用来判断轮廓。",
+   "url": "https://stat.ameba.jp/user_images/20210129/22/bunny-says/df/a3/j/o0960128014888615682.jpg"
+  },
+  "am10": {
+   "source": "am",
+   "px": [
+    1280,
+    960
+   ],
+   "use": "腰后符号和面罩，取形排除做旧。",
+   "url": "https://stat.ameba.jp/user_images/20210129/21/bunny-says/cf/59/j/o1280096014888583215.jpg"
+  },
+  "am11": {
+   "source": "am",
+   "px": [
+    960,
+    1280
+   ],
+   "use": "腰后符号和面罩，取形排除做旧。",
+   "url": "https://stat.ameba.jp/user_images/20210129/21/bunny-says/6a/37/j/o0960128014888582647.jpg"
+  },
+  "am12": {
+   "source": "am",
+   "px": [
+    960,
+    1280
+   ],
+   "use": "腰后符号和面罩，取形排除做旧。",
+   "url": "https://stat.ameba.jp/user_images/20210129/21/bunny-says/f6/ec/j/o0960128014888582650.jpg"
+  },
+  "am13": {
+   "source": "am",
+   "px": [
+    960,
+    1280
+   ],
+   "use": "腰后符号和面罩，取形排除做旧。",
+   "url": "https://stat.ameba.jp/user_images/20210129/21/bunny-says/8e/43/j/o0960128014888582655.jpg"
+  },
+  "am14": {
+   "source": "am",
+   "px": [
+    960,
+    1280
+   ],
+   "use": "腰后符号和面罩，取形排除做旧。",
+   "url": "https://stat.ameba.jp/user_images/20210129/21/bunny-says/0e/be/j/o0960128014888582661.jpg"
+  },
+  "am15": {
+   "source": "am",
+   "px": [
+    960,
+    1280
+   ],
+   "use": "腰后符号和面罩，取形排除做旧。",
+   "url": "https://stat.ameba.jp/user_images/20210129/21/bunny-says/b9/bc/j/o0960128014888582669.jpg"
+  },
+  "am16": {
+   "source": "am",
+   "px": [
+    1280,
+    960
+   ],
+   "use": "H 的 WHITE BASE、102，O 与 B，贴膜可见范围。",
+   "url": "https://stat.ameba.jp/user_images/20210129/23/bunny-says/c4/ea/j/o1280096014888628991.jpg"
+  },
+  "am17": {
+   "source": "am",
+   "px": [
+    1280,
+    960
+   ],
+   "use": "H 的 WHITE BASE、102，O 与 B，贴膜可见范围。",
+   "url": "https://stat.ameba.jp/user_images/20210129/21/bunny-says/3c/a4/j/o1280096014888583202.jpg"
+  },
+  "ks3620": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "足底分段、后跟和中段机构、脚踝活塞、J17 的转动和极限姿势。忽略制作者的银色补漆。",
+   "url": "https://www.gunplablog.com/img/026/R1033620.jpg"
+  },
+  "ks3621": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "足底分段、后跟和中段机构、脚踝活塞、J17 的转动和极限姿势。忽略制作者的银色补漆。",
+   "url": "https://www.gunplablog.com/img/026/R1033621.jpg"
+  },
+  "ks3622": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "足底分段、后跟和中段机构、脚踝活塞、J17 的转动和极限姿势。忽略制作者的银色补漆。",
+   "url": "https://www.gunplablog.com/img/026/R1033622.jpg"
+  },
+  "ks3623": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "足底分段、后跟和中段机构、脚踝活塞、J17 的转动和极限姿势。忽略制作者的银色补漆。",
+   "url": "https://www.gunplablog.com/img/026/R1033623.jpg"
+  },
+  "ks3624": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "足底分段、后跟和中段机构、脚踝活塞、J17 的转动和极限姿势。忽略制作者的银色补漆。",
+   "url": "https://www.gunplablog.com/img/026/R1033624.jpg"
+  },
+  "ks3625": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "足底分段、后跟和中段机构、脚踝活塞、J17 的转动和极限姿势。忽略制作者的银色补漆。",
+   "url": "https://www.gunplablog.com/img/026/R1033625.jpg"
+  },
+  "ks3626": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "足底分段、后跟和中段机构、脚踝活塞、J17 的转动和极限姿势。忽略制作者的银色补漆。",
+   "url": "https://www.gunplablog.com/img/026/R1033626.jpg"
+  },
+  "ks3627": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "足底分段、后跟和中段机构、脚踝活塞、J17 的转动和极限姿势。忽略制作者的银色补漆。",
+   "url": "https://www.gunplablog.com/img/026/R1033627.jpg"
+  },
+  "ks3628": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "足底分段、后跟和中段机构、脚踝活塞、J17 的转动和极限姿势。忽略制作者的银色补漆。",
+   "url": "https://www.gunplablog.com/img/026/R1033628.jpg"
+  },
+  "ks3671": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033671.jpg"
+  },
+  "ks3704": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033704.jpg"
+  },
+  "ks3826": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033826.jpg"
+  },
+  "ks3842": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033842.jpg"
+  },
+  "ks3843": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033843.jpg"
+  },
+  "ks3853": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033853.jpg"
+  },
+  "ks3854": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033854.jpg"
+  },
+  "ks3855": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033855.jpg"
+  },
+  "ks3856": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033856.jpg"
+  },
+  "ks3857": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033857.jpg"
+  },
+  "ks3858": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033858.jpg"
+  },
+  "ks3918": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033918.jpg"
+  },
+  "ks3920": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033920.jpg"
+  },
+  "ks3921": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033921.jpg"
+  },
+  "ks3922": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033922.jpg"
+  },
+  "ks3923": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033923.jpg"
+  },
+  "ks3924": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033924.jpg"
+  },
+  "ks3925": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033925.jpg"
+  },
+  "ks3926": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033926.jpg"
+  },
+  "ks3927": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "组装前零件和穿入方向。",
+   "url": "https://www.gunplablog.com/img/026/R1033927.jpg"
+  },
+  "gun13": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "另一个原纸实拍。",
+   "imageInArticle": "_DSC1650.JPG"
+  },
+  "gun14": {
+   "source": "gun",
+   "px": [
+    1062,
+    1600
+   ],
+   "use": "核心战机。",
+   "imageInArticle": "_DSC1485.JPG"
+  },
+  "gun15": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "核心战机。",
+   "imageInArticle": "_DSC1486.JPG"
+  },
+  "gun16": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "核心战机。",
+   "imageInArticle": "_DSC1487.JPG"
+  },
+  "gun17": {
+   "source": "gun",
+   "px": [
+    960,
+    540
+   ],
+   "use": "核心战机。",
+   "imageInArticle": "22711408_1705487242796757_585840777_n.jpg"
+  },
+  "gun18": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "核心战机。",
+   "imageInArticle": "_DSC1491.JPG"
+  },
+  "gun19": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "核心战机。",
+   "imageInArticle": "_DSC1492.JPG"
+  },
+  "gun20": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "核心战机。",
+   "imageInArticle": "_DSC1493.JPG"
+  },
+  "gun21": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "核心战机。",
+   "imageInArticle": "_DSC1494.JPG"
+  },
+  "gun25": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "盔壳、透明件、面罩与颈部散件。方格垫上 H14 横台、杆端与 G6 上下缘，估算宽度。",
+   "imageInArticle": "_DSC1499.JPG"
+  },
+  "gun26": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "盔壳、透明件、面罩与颈部散件。方格垫上 H14 横台、杆端与 G6 上下缘，估算宽度。",
+   "imageInArticle": "_DSC1500.JPG"
+  },
+  "gun27": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "盔壳、透明件、面罩与颈部散件。方格垫上 H14 横台、杆端与 G6 上下缘，估算宽度。",
+   "imageInArticle": "_DSC1501.JPG"
+  },
+  "gun28": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "盔壳、透明件、面罩与颈部散件。方格垫上 H14 横台、杆端与 G6 上下缘，估算宽度。",
+   "imageInArticle": "_DSC1503.JPG"
+  },
+  "gun29": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "盔壳、透明件、面罩与颈部散件。方格垫上 H14 横台、杆端与 G6 上下缘，估算宽度。",
+   "imageInArticle": "_DSC1504.JPG"
+  },
+  "gun30": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "中央腰盖，gun30 的 H17 暗槽。",
+   "imageInArticle": "_DSC1497.JPG"
+  },
+  "gun31": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "中央腰盖，gun30 的 H17 暗槽。",
+   "imageInArticle": "_DSC1496.JPG"
+  },
+  "gun32": {
+   "source": "gun",
+   "px": [
+    1062,
+    1600
+   ],
+   "use": "中央腰盖，gun30 的 H17 暗槽。",
+   "imageInArticle": "_DSC1502.JPG"
+  },
+  "gun33": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "背包、喷口。",
+   "imageInArticle": "_DSC1556.JPG"
+  },
+  "gun34": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "背包、喷口。",
+   "imageInArticle": "_DSC1557.JPG"
+  },
+  "gun35": {
+   "source": "gun",
+   "px": [
+    1062,
+    1600
+   ],
+   "use": "背包、喷口。",
+   "imageInArticle": "_DSC1558.JPG"
+  },
+  "gun36": {
+   "source": "gun",
+   "px": [
+    1062,
+    1600
+   ],
+   "use": "背包、喷口。",
+   "imageInArticle": "_DSC1559.JPG"
+  },
+  "gun37": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "脚掌、内架及底环的方格参照，gun41 可见 J13–16 轴头和 E4。",
+   "imageInArticle": "_DSC1561.JPG"
+  },
+  "gun38": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "脚掌、内架及底环的方格参照，gun41 可见 J13–16 轴头和 E4。",
+   "imageInArticle": "_DSC1562.JPG"
+  },
+  "gun39": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "脚掌、内架及底环的方格参照，gun41 可见 J13–16 轴头和 E4。",
+   "imageInArticle": "_DSC1564.JPG"
+  },
+  "gun40": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "脚掌、内架及底环的方格参照，gun41 可见 J13–16 轴头和 E4。",
+   "imageInArticle": "_DSC1563.JPG"
+  },
+  "gun41": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "脚掌、内架及底环的方格参照，gun41 可见 J13–16 轴头和 E4。",
+   "imageInArticle": "_DSC1566.JPG"
+  },
+  "gun42": {
+   "source": "gun",
+   "px": [
+    1062,
+    1600
+   ],
+   "use": "脚掌、内架及底环的方格参照，gun41 可见 J13–16 轴头和 E4。",
+   "imageInArticle": "_DSC1567.JPG"
+  },
+  "gun53": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "脚掌、内架及底环的方格参照，gun41 可见 J13–16 轴头和 E4。",
+   "imageInArticle": "_DSC1579.JPG"
+  },
+  "gun43": {
+   "source": "gun",
+   "px": [
+    1062,
+    1600
+   ],
+   "use": "肩部和手臂。",
+   "imageInArticle": "_DSC1568.JPG"
+  },
+  "gun44": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "肩部和手臂。",
+   "imageInArticle": "_DSC1569.JPG"
+  },
+  "gun45": {
+   "source": "gun",
+   "px": [
+    1062,
+    1600
+   ],
+   "use": "肩部和手臂。",
+   "imageInArticle": "_DSC1570.JPG"
+  },
+  "gun46": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "胸部结构和领口。",
+   "imageInArticle": "_DSC1571.JPG"
+  },
+  "gun47": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "胸部结构和领口。",
+   "imageInArticle": "_DSC1572.JPG"
+  },
+  "gun48": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "胸部结构和领口。",
+   "imageInArticle": "_DSC1574.JPG"
+  },
+  "gun49": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "胸部结构和领口。",
+   "imageInArticle": "_DSC1575.JPG"
+  },
+  "gun50": {
+   "source": "gun",
+   "px": [
+    1062,
+    1600
+   ],
+   "use": "胸部结构和领口。",
+   "imageInArticle": "_DSC1576.JPG"
+  },
+  "gun51": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "胸部结构和领口。",
+   "imageInArticle": "_DSC1577.JPG"
+  },
+  "gun55": {
+   "source": "gun",
+   "px": [
+    1600,
+    1062
+   ],
+   "use": "剑柄与粉红束刃，方格参照。",
+   "imageInArticle": "_DSC1582.JPG"
+  },
+  "zv16": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    600
+   ],
+   "use": "HM-1、链条、PC、SB1 与装盒。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-16.jpg"
+  },
+  "zv17": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    378
+   ],
+   "use": "HM-1、链条、PC、SB1 与装盒。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-21.jpg"
+  },
+  "zv18": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    621
+   ],
+   "use": "HM-1、链条、PC、SB1 与装盒。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-17.jpg"
+  },
+  "zv19": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    324
+   ],
+   "use": "HM-1、链条、PC、SB1 与装盒。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-18.jpg"
+  },
+  "zv23": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    695
+   ],
+   "use": "HM-1、链条、PC、SB1 与装盒。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-24.jpg"
+  },
+  "zv20": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    684
+   ],
+   "use": "依次为标记贴、箔贴和干转印。网格分别量取。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-19.jpg"
+  },
+  "zv21": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    773
+   ],
+   "use": "依次为标记贴、箔贴和干转印。网格分别量取。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-20.jpg"
+  },
+  "zv22": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    782
+   ],
+   "use": "依次为标记贴、箔贴和干转印。网格分别量取。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-22.jpg"
+  },
+  "kg3": {
+   "source": "kaka2",
+   "px": [
+    715,
+    477
+   ],
+   "use": "原文 img03 至 img06，居中正面、斜前、侧面和背面。",
+   "url": "https://img1.kakaku.k-img.com/images/maga/icv/pc715/15266/img03.jpg"
+  },
+  "kg4": {
+   "source": "kaka2",
+   "px": [
+    715,
+    477
+   ],
+   "use": "原文 img03 至 img06，居中正面、斜前、侧面和背面。",
+   "url": "https://img1.kakaku.k-img.com/images/maga/icv/pc715/15266/img04.jpg"
+  },
+  "kg5": {
+   "source": "kaka2",
+   "px": [
+    715,
+    477
+   ],
+   "use": "原文 img03 至 img06，居中正面、斜前、侧面和背面。",
+   "url": "https://img1.kakaku.k-img.com/images/maga/icv/pc715/15266/img05.jpg"
+  },
+  "kg6": {
+   "source": "kaka2",
+   "px": [
+    715,
+    477
+   ],
+   "use": "原文 img03 至 img06，居中正面、斜前、侧面和背面。",
+   "url": "https://img1.kakaku.k-img.com/images/maga/icv/pc715/15266/img06.jpg"
+  },
+  "kg7": {
+   "source": "kaka2",
+   "px": [
+    715,
+    477
+   ],
+   "use": "分体布局、双油缸和 D17 的贯通口。",
+   "url": "https://img1.kakaku.k-img.com/images/maga/icv/pc715/15266/img07.jpg"
+  },
+  "kg8": {
+   "source": "kaka2",
+   "px": [
+    715,
+    477
+   ],
+   "use": "分体布局、双油缸和 D17 的贯通口。",
+   "url": "https://img1.kakaku.k-img.com/images/maga/icv/pc715/15266/img08.jpg"
+  },
+  "pto9": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1500
+   ],
+   "use": "机体小腿 き 的上下断框和两组细字。",
+   "imageInArticle": "gudam_n_GFighter_013.jpg"
+  },
+  "pto8": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1400
+   ],
+   "use": "胸口 O、腹部救援标识、腰背接地符号、肩章和步枪。",
+   "imageInArticle": "gudam_n_GFighter_011.jpg"
+  },
+  "pto10": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1500
+   ],
+   "use": "胸口 O、腹部救援标识、腰背接地符号、肩章和步枪。",
+   "imageInArticle": "gudam_n_GFighter_015.jpg"
+  },
+  "pto11": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1300
+   ],
+   "use": "胸口 O、腹部救援标识、腰背接地符号、肩章和步枪。",
+   "imageInArticle": "gudam_n_GFighter_017.jpg"
+  },
+  "pto13": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1200
+   ],
+   "use": "胸口 O、腹部救援标识、腰背接地符号、肩章和步枪。",
+   "imageInArticle": "gudam_n_GFighter_020.jpg"
+  },
+  "pto14": {
+   "source": "ptmask",
+   "px": [
+    2100,
+    1400
+   ],
+   "use": "胸口 O、腹部救援标识、腰背接地符号、肩章和步枪。",
+   "imageInArticle": "gudam_n_GFighter_021.jpg"
+  },
+  "pto16": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1200
+   ],
+   "use": "胸口 O、腹部救援标识、腰背接地符号、肩章和步枪。",
+   "imageInArticle": "gudam_n_GFighter_026.jpg"
+  },
+  "pto17": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1200
+   ],
+   "use": "胸口 O、腹部救援标识、腰背接地符号、肩章和步枪。",
+   "imageInArticle": "gudam_n_GFighter_027.jpg"
+  },
+  "pto32": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    800
+   ],
+   "use": "胸口 O、腹部救援标识、腰背接地符号、肩章和步枪。",
+   "imageInArticle": "gudam_n_GFighter_055.jpg"
+  },
+  "vt2": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_2962.jpg"
+  },
+  "vt4": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_2964.jpg"
+  },
+  "vt6": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_2966.jpg"
+  },
+  "vt8": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_2968.jpg"
+  },
+  "vt11": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_2979.jpg"
+  },
+  "vt13": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_2982.jpg"
+  },
+  "vt17": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_2986.jpg"
+  },
+  "vt18": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_2987.jpg"
+  },
+  "vt20": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_2989.jpg"
+  },
+  "vt24": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_2996.jpg"
+  },
+  "vt27": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_3000.jpg"
+  },
+  "vt29": {
+   "source": "vertony",
+   "px": [
+    800,
+    533
+   ],
+   "use": "开盒及分件旁证。",
+   "url": "https://pub-b81afaf2340a47e79a9949c0650b872e.r2.dev/uploads/2017/09/IMG_3002.jpg"
+  },
+  "gky79": {
+   "source": "godknowsyou",
+   "px": [
+    740,
+    555
+   ],
+   "use": "贴后作例，排除混用的其他图案。",
+   "imageInArticle": "PICT0353.JPG"
+  },
+  "gky80": {
+   "source": "godknowsyou",
+   "px": [
+    740,
+    510
+   ],
+   "use": "贴后作例，排除混用的其他图案。",
+   "imageInArticle": "PICT0355.JPG"
+  },
+  "gky82": {
+   "source": "godknowsyou",
+   "px": [
+    740,
+    626
+   ],
+   "use": "贴后作例，排除混用的其他图案。",
+   "imageInArticle": "PICT0356.JPG"
+  },
+  "gky87": {
+   "source": "godknowsyou",
+   "px": [
+    740,
+    1407
+   ],
+   "use": "贴后作例，排除混用的其他图案。",
+   "imageInArticle": "PICT0362.JPG"
+  },
+  "gky101": {
+   "source": "godknowsyou",
+   "px": [
+    740,
+    943
+   ],
+   "use": "贴后作例，排除混用的其他图案。",
+   "imageInArticle": "PICT0383.JPG"
+  },
+  "gky131": {
+   "source": "godknowsyou",
+   "px": [
+    740,
+    425
+   ],
+   "use": "贴后作例，排除混用的其他图案。",
+   "imageInArticle": "PICT0424.JPG"
+  },
+  "gky139": {
+   "source": "godknowsyou",
+   "px": [
+    740,
+    497
+   ],
+   "use": "贴后作例，排除混用的其他图案。",
+   "imageInArticle": "PICT0282.JPG"
+  },
+  "gky144": {
+   "source": "godknowsyou",
+   "px": [
+    740,
+    442
+   ],
+   "use": "贴后作例，排除混用的其他图案。",
+   "imageInArticle": "PICT0287.JPG"
+  },
+  "gky150": {
+   "source": "godknowsyou",
+   "px": [
+    740,
+    616
+   ],
+   "use": "贴后作例，排除混用的其他图案。",
+   "imageInArticle": "PICT0294.JPG"
+  },
+  "gky160": {
+   "source": "godknowsyou",
+   "px": [
+    740,
+    745
+   ],
+   "use": "贴后作例，排除混用的其他图案。",
+   "imageInArticle": "PICT0306.JPG"
+  },
+  "dend10": {
+   "source": "dend",
+   "px": [
+    480,
+    640
+   ],
+   "use": "标枪成型色。",
+   "url": "https://livedoor.blogimg.jp/denderono/imgs/4/1/4177fb88.jpg"
+  },
+  "mifx58": {
+   "source": "mif",
+   "px": [
+    640,
+    480
+   ],
+   "use": "人偶衣着旁证。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7335_20140915080350835.jpg"
+  },
+  "mifx59": {
+   "source": "mif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "人偶衣着旁证。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7336_20140915080400157.jpg"
+  },
+  "mifx60": {
+   "source": "mif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "人偶衣着旁证。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7338_2014091508041093f.jpg"
+  },
+  "mifx61": {
+   "source": "mif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "人偶衣着旁证。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7337_201409150804217af.jpg"
+  },
+  "mifx62": {
+   "source": "mif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "人偶衣着旁证。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7339_201409150804304f2.jpg"
+  },
+  "mifx63": {
+   "source": "mif",
+   "px": [
+    640,
+    480
+   ],
+   "use": "人偶衣着旁证。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7340_20140915080441c59.jpg"
+  },
+  "mifx64": {
+   "source": "mif",
+   "px": [
+    640,
+    480
+   ],
+   "use": "人偶衣着旁证。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7341_2014091508045138d.jpg"
+  },
+  "mifx65": {
+   "source": "mif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "人偶衣着旁证。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7342_20140915080500b19.jpg"
+  },
+  "mifx66": {
+   "source": "mif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "人偶衣着旁证。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7343_20140915080511618.jpg"
+  },
+  "mu1": {
+   "source": "mu",
+   "px": [
+    1200,
+    3976
+   ],
+   "use": "肩章组合的旁证。",
+   "url": "https://mu-la.net/wp-content/uploads/2019/05/MGRX-78-2ver.2.001.jpg"
+  },
+  "mu3": {
+   "source": "mu",
+   "px": [
+    1200,
+    7016
+   ],
+   "use": "肩章组合的旁证。",
+   "url": "https://mu-la.net/wp-content/uploads/2019/05/MGRX-78-2ver.2.002.jpg"
+  },
+  "mu4": {
+   "source": "mu",
+   "px": [
+    1200,
+    3992
+   ],
+   "use": "肩章组合的旁证。",
+   "url": "https://mu-la.net/wp-content/uploads/2019/05/MGRX-78-2ver.2.003.jpg"
+  },
+  "mu5": {
+   "source": "mu",
+   "px": [
+    1200,
+    3188
+   ],
+   "use": "肩章组合的旁证。",
+   "url": "https://mu-la.net/wp-content/uploads/2019/05/MGRX-78-2ver.2.004.jpg"
+  },
+  "mu6": {
+   "source": "mu",
+   "px": [
+    1200,
+    3184
+   ],
+   "use": "肩章组合的旁证。",
+   "url": "https://mu-la.net/wp-content/uploads/2019/05/MGRX-78-2ver.2.005.jpg"
+  },
+  "mu7": {
+   "source": "mu",
+   "px": [
+    1200,
+    5680
+   ],
+   "use": "肩章组合的旁证。",
+   "url": "https://mu-la.net/wp-content/uploads/2019/05/MGRX-78-2ver.2.006.jpg"
+  },
+  "mbs9": {
+   "source": "mb1304",
+   "px": [
+    320,
+    240
+   ],
+   "use": "G14 端面与咬合台阶，忽略打磨修整。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_4015_201408091719168c3.jpg"
+  },
+  "mbs10": {
+   "source": "mb1304",
+   "px": [
+    320,
+    240
+   ],
+   "use": "G14 端面与咬合台阶，忽略打磨修整。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_4016_20140809171924d3a.jpg"
+  },
+  "mbs11": {
+   "source": "mb1304",
+   "px": [
+    400,
+    300
+   ],
+   "use": "G14 端面与咬合台阶，忽略打磨修整。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_4017_201408091719323b8.jpg"
+  },
+  "mbt34": {
+   "source": "mb1330",
+   "px": [
+    400,
+    300
+   ],
+   "use": "G12–G15 拆装、方向和外形，涂装和加贴排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7102_20140915063213c16.jpg"
+  },
+  "mbt35": {
+   "source": "mb1330",
+   "px": [
+    400,
+    300
+   ],
+   "use": "G12–G15 拆装、方向和外形，涂装和加贴排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7103_20140915063223a0e.jpg"
+  },
+  "mbt36": {
+   "source": "mb1330",
+   "px": [
+    400,
+    300
+   ],
+   "use": "G12–G15 拆装、方向和外形，涂装和加贴排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7104_20140915063233493.jpg"
+  },
+  "ks3680": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "2008-07-31 その7。H16 侧面孔、A19 横筋、H12 在 G6 内的位置、H14 横台与俯仰两端，同组未装白色盔壳。",
+   "url": "https://www.gunplablog.com/img/026/R1033680.jpg"
+  },
+  "ks3681": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "2008-07-31 その7。H16 侧面孔、A19 横筋、H12 在 G6 内的位置、H14 横台与俯仰两端，同组未装白色盔壳。",
+   "url": "https://www.gunplablog.com/img/026/R1033681.jpg"
+  },
+  "ks3682": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "2008-07-31 その7。H16 侧面孔、A19 横筋、H12 在 G6 内的位置、H14 横台与俯仰两端，同组未装白色盔壳。",
+   "url": "https://www.gunplablog.com/img/026/R1033682.jpg"
+  },
+  "ks3683": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "2008-07-31 その7。H16 侧面孔、A19 横筋、H12 在 G6 内的位置、H14 横台与俯仰两端，同组未装白色盔壳。",
+   "url": "https://www.gunplablog.com/img/026/R1033683.jpg"
+  },
+  "ks3684": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "2008-07-31 その7。H16 侧面孔、A19 横筋、H12 在 G6 内的位置、H14 横台与俯仰两端，同组未装白色盔壳。",
+   "url": "https://www.gunplablog.com/img/026/R1033684.jpg"
+  },
+  "ks3685": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "2008-07-31 その7。H16 侧面孔、A19 横筋、H12 在 G6 内的位置、H14 横台与俯仰两端，同组未装白色盔壳。",
+   "url": "https://www.gunplablog.com/img/026/R1033685.jpg"
+  },
+  "ks3686": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "2008-07-31 その7。H16 侧面孔、A19 横筋、H12 在 G6 内的位置、H14 横台与俯仰两端，同组未装白色盔壳。",
+   "url": "https://www.gunplablog.com/img/026/R1033686.jpg"
+  },
+  "ks3689": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "2008-07-31 その7。H16 侧面孔、A19 横筋、H12 在 G6 内的位置、H14 横台与俯仰两端，同组未装白色盔壳。",
+   "url": "https://www.gunplablog.com/img/026/R1033689.jpg"
+  },
+  "ken0": {
+   "source": "ken262",
+   "px": [
+    205,
+    340
+   ],
+   "use": "原版服役样式及仰视时下巴和颈套的关系。排除刻线涂色、涂装后的色调。",
+   "url": "https://snapfit.web.fc2.com/a-column/2008/a-000262.files/a-262a.jpg"
+  },
+  "ken1": {
+   "source": "ken262",
+   "px": [
+    185,
+    335
+   ],
+   "use": "原版服役样式及仰视时下巴和颈套的关系。排除刻线涂色、涂装后的色调。",
+   "url": "https://snapfit.web.fc2.com/a-column/2008/a-000262.files/a-262b.jpg"
+  },
+  "ken2": {
+   "source": "ken262",
+   "px": [
+    295,
+    210
+   ],
+   "use": "原版服役样式及仰视时下巴和颈套的关系。排除刻线涂色、涂装后的色调。",
+   "url": "https://snapfit.web.fc2.com/a-column/2008/a-000262.files/a-262c.jpg"
+  },
+  "ken3": {
+   "source": "ken262",
+   "px": [
+    270,
+    175
+   ],
+   "use": "原版服役样式及仰视时下巴和颈套的关系。排除刻线涂色、涂装后的色调。",
+   "url": "https://snapfit.web.fc2.com/a-column/2008/a-000262.files/a-262h.jpg"
+  },
+  "ken4": {
+   "source": "ken262",
+   "px": [
+    210,
+    210
+   ],
+   "use": "原版服役样式及仰视时下巴和颈套的关系。排除刻线涂色、涂装后的色调。",
+   "url": "https://snapfit.web.fc2.com/a-column/2008/a-000262.files/a-262g.jpg"
+  },
+  "rw50": {
+   "source": "rw",
+   "px": [
+    800,
+    600
+   ],
+   "use": "A5 前后平边和四个削角，判断颈套周围留白。",
+   "url": "https://robot.watch.impress.co.jp/cda/static/image/2009/04/02/gundam_50.jpg"
+  },
+  "skh2": {
+   "source": "sk63",
+   "px": [
+    566,
+    374
+   ],
+   "use": "C4 折角、A19 与面罩开缝。",
+   "url": "https://souraku.jp/home/img/P1010313s1.jpg"
+  },
+  "skh3": {
+   "source": "sk63",
+   "px": [
+    317,
+    231
+   ],
+   "use": "C4 折角、A19 与面罩开缝。",
+   "url": "https://souraku.jp/home/img/PICT1449s.jpg"
+  },
+  "skh4": {
+   "source": "sk63",
+   "px": [
+    320,
+    303
+   ],
+   "use": "C4 折角、A19 与面罩开缝。",
+   "url": "https://souraku.jp/home/img/PICT1452s1.jpg"
+  },
+  "skh5": {
+   "source": "sk63",
+   "px": [
+    413,
+    376
+   ],
+   "use": "D16 横梁高低、H15 顶部弧面与前端导轨、盔壳天线座开口。",
+   "url": "https://souraku.jp/home/img/PICT1453s1.jpg"
+  },
+  "skh6": {
+   "source": "sk63",
+   "px": [
+    399,
+    367
+   ],
+   "use": "D16 横梁高低、H15 顶部弧面与前端导轨、盔壳天线座开口。",
+   "url": "https://souraku.jp/home/img/PICT1454s1.jpg"
+  },
+  "skh7": {
+   "source": "sk63",
+   "px": [
+    410,
+    362
+   ],
+   "use": "D16 横梁高低、H15 顶部弧面与前端导轨、盔壳天线座开口。",
+   "url": "https://souraku.jp/home/img/PICT1455s1.jpg"
+  },
+  "skh8": {
+   "source": "sk63",
+   "px": [
+    418,
+    401
+   ],
+   "use": "A18 下半部两个转折面，D15 翼的厚度和朝向。",
+   "url": "https://souraku.jp/home/img/P1010314s.jpg"
+  },
+  "skh9": {
+   "source": "sk63",
+   "px": [
+    680,
+    500
+   ],
+   "use": "A18 下半部两个转折面，D15 翼的厚度和朝向。",
+   "url": "https://souraku.jp/home/img/PICT1456.JPG"
+  },
+  "skh10": {
+   "source": "sk63",
+   "px": [
+    680,
+    480
+   ],
+   "use": "A18 下半部两个转折面，D15 翼的厚度和朝向。",
+   "url": "https://souraku.jp/home/img/PICT1457.JPG"
+  },
+  "skh11": {
+   "source": "sk63",
+   "px": [
+    700,
+    500
+   ],
+   "use": "G6 颈甲和 H12 杆的遮挡，排除渗线与消光。",
+   "url": "https://souraku.jp/home/img/PICT1461.JPG"
+  },
+  "skh12": {
+   "source": "sk63",
+   "px": [
+    760,
+    740
+   ],
+   "use": "G6 颈甲和 H12 杆的遮挡，排除渗线与消光。",
+   "url": "https://souraku.jp/home/img/PICT1466.JPG"
+  },
+  "mbf12": {
+   "source": "mb1328",
+   "px": [
+    320,
+    240
+   ],
+   "use": "头框、下巴双杆、炮管及颈球。作者扩孔和双杆银色处理不用于素组。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7010_20140915060339d19.jpg"
+  },
+  "mbf13": {
+   "source": "mb1328",
+   "px": [
+    320,
+    240
+   ],
+   "use": "头框、下巴双杆、炮管及颈球。作者扩孔和双杆银色处理不用于素组。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7011_20140915060347b07.jpg"
+  },
+  "mbf14": {
+   "source": "mb1328",
+   "px": [
+    320,
+    240
+   ],
+   "use": "头框、下巴双杆、炮管及颈球。作者扩孔和双杆银色处理不用于素组。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7012_20140915060355ed6.jpg"
+  },
+  "mbf15": {
+   "source": "mb1328",
+   "px": [
+    400,
+    300
+   ],
+   "use": "头框、下巴双杆、炮管及颈球。作者扩孔和双杆银色处理不用于素组。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7013_20140915060404033.jpg"
+  },
+  "ap31": {
+   "source": "apochi",
+   "px": [
+    900,
+    517
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-15.jpg"
+  },
+  "ap32": {
+   "source": "apochi",
+   "px": [
+    900,
+    950
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-17.jpg"
+  },
+  "ap33": {
+   "source": "apochi",
+   "px": [
+    900,
+    632
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-16.jpg"
+  },
+  "ap39": {
+   "source": "apochi",
+   "px": [
+    900,
+    727
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-23.jpg"
+  },
+  "ap40": {
+   "source": "apochi",
+   "px": [
+    900,
+    525
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-24.jpg"
+  },
+  "ap41": {
+   "source": "apochi",
+   "px": [
+    900,
+    594
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-25.jpg"
+  },
+  "ap42": {
+   "source": "apochi",
+   "px": [
+    900,
+    741
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-26.jpg"
+  },
+  "ap43": {
+   "source": "apochi",
+   "px": [
+    900,
+    648
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-27.jpg"
+  },
+  "ap44": {
+   "source": "apochi",
+   "px": [
+    900,
+    517
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-28.jpg"
+  },
+  "ap46": {
+   "source": "apochi",
+   "px": [
+    900,
+    814
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-30.jpg"
+  },
+  "ap47": {
+   "source": "apochi",
+   "px": [
+    900,
+    750
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-31.jpg"
+  },
+  "ap48": {
+   "source": "apochi",
+   "px": [
+    900,
+    808
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-32.jpg"
+  },
+  "ap49": {
+   "source": "apochi",
+   "px": [
+    900,
+    516
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-33.jpg"
+  },
+  "ap50": {
+   "source": "apochi",
+   "px": [
+    900,
+    910
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-34.jpg"
+  },
+  "ap51": {
+   "source": "apochi",
+   "px": [
+    900,
+    1036
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-35.jpg"
+  },
+  "ap52": {
+   "source": "apochi",
+   "px": [
+    900,
+    933
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-36.jpg"
+  },
+  "ap53": {
+   "source": "apochi",
+   "px": [
+    900,
+    807
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-37.jpg"
+  },
+  "ap54": {
+   "source": "apochi",
+   "px": [
+    900,
+    1063
+   ],
+   "use": "臂部直伸和深弯，步枪握把卡入手心，枪尾在肩甲前方。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-38.jpg"
+  },
+  "ap55": {
+   "source": "apochi",
+   "px": [
+    900,
+    506
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-39.jpg"
+  },
+  "ap56": {
+   "source": "apochi",
+   "px": [
+    900,
+    1016
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-40.jpg"
+  },
+  "ap57": {
+   "source": "apochi",
+   "px": [
+    900,
+    675
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-41.jpg"
+  },
+  "ap58": {
+   "source": "apochi",
+   "px": [
+    900,
+    900
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-42.jpg"
+  },
+  "ap59": {
+   "source": "apochi",
+   "px": [
+    900,
+    964
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-43.jpg"
+  },
+  "ap60": {
+   "source": "apochi",
+   "px": [
+    900,
+    742
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-44.jpg"
+  },
+  "ap61": {
+   "source": "apochi",
+   "px": [
+    900,
+    834
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-45.jpg"
+  },
+  "ap62": {
+   "source": "apochi",
+   "px": [
+    900,
+    563
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-46.jpg"
+  },
+  "ap63": {
+   "source": "apochi",
+   "px": [
+    900,
+    1087
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-47.jpg"
+  },
+  "ap64": {
+   "source": "apochi",
+   "px": [
+    900,
+    749
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-48.jpg"
+  },
+  "ap65": {
+   "source": "apochi",
+   "px": [
+    900,
+    790
+   ],
+   "use": "前握把和下挂组件、扛肩时 K2/K3 张开的角度、背部卡钩、握盾手势与双刀。",
+   "url": "https://gunplapocchi.com/wp-content/uploads/2023/02/MG-RX-78-2-GUNDAM-Ver2-49.jpg"
+  },
+  "fu22": {
+   "source": "awm",
+   "px": [
+    800,
+    600
+   ],
+   "use": "同组原尺寸照片。fu22 脚踝上座及活塞，fu24 纵放的 J10 和 G8，切割垫网格用于比例核对。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_8016.jpg"
+  },
+  "fu23": {
+   "source": "awm",
+   "px": [
+    800,
+    600
+   ],
+   "use": "同组原尺寸照片。fu22 脚踝上座及活塞，fu24 纵放的 J10 和 G8，切割垫网格用于比例核对。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_80192.jpg"
+  },
+  "fu24": {
+   "source": "awm",
+   "px": [
+    800,
+    600
+   ],
+   "use": "同组原尺寸照片。fu22 脚踝上座及活塞，fu24 纵放的 J10 和 G8，切割垫网格用于比例核对。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_80211.jpg"
+  },
+  "aw24": {
+   "source": "awm",
+   "px": [
+    390,
+    292
+   ],
+   "use": "脚与腿部框架。aw24 展开在方格切割垫，透视大，仅用作比例复核。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_80211.jpg?w=390&h=293"
+  },
+  "aw25": {
+   "source": "awm",
+   "px": [
+    390,
+    292
+   ],
+   "use": "脚与腿部框架。aw24 展开在方格切割垫，透视大，仅用作比例复核。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_8024.jpg?w=390&h=293"
+  },
+  "aw26": {
+   "source": "awm",
+   "px": [
+    390,
+    292
+   ],
+   "use": "脚与腿部框架。aw24 展开在方格切割垫，透视大，仅用作比例复核。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_8022.jpg?w=390&h=293"
+  },
+  "aw73": {
+   "source": "awm",
+   "px": [
+    390,
+    260
+   ],
+   "use": "核对肘部、手掌、枪口方向与装盾时的关系，不取涂装颜色。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_3074.jpg?w=390&h=260"
+  },
+  "aw75": {
+   "source": "awm",
+   "px": [
+    390,
+    260
+   ],
+   "use": "核对肘部、手掌、枪口方向与装盾时的关系，不取涂装颜色。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_3078.jpg?w=390&h=260"
+  },
+  "aw80": {
+   "source": "awm",
+   "px": [
+    390,
+    260
+   ],
+   "use": "核对肘部、手掌、枪口方向与装盾时的关系，不取涂装颜色。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_3225.jpg?w=390&h=260"
+  },
+  "aw86": {
+   "source": "awm",
+   "px": [
+    390,
+    260
+   ],
+   "use": "核对肘部、手掌、枪口方向与装盾时的关系，不取涂装颜色。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_3146.jpg?w=390&h=260"
+  },
+  "aw92": {
+   "source": "awm",
+   "px": [
+    390,
+    260
+   ],
+   "use": "核对肘部、手掌、枪口方向与装盾时的关系，不取涂装颜色。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_3208.jpg?w=390&h=260"
+  },
+  "aw94": {
+   "source": "awm",
+   "px": [
+    390,
+    260
+   ],
+   "use": "核对肘部、手掌、枪口方向与装盾时的关系，不取涂装颜色。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_3215.jpg?w=390&h=260"
+  },
+  "aw97": {
+   "source": "awm",
+   "px": [
+    390,
+    260
+   ],
+   "use": "核对肘部、手掌、枪口方向与装盾时的关系，不取涂装颜色。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_3198.jpg?w=390&h=260"
+  },
+  "aw102": {
+   "source": "awm",
+   "px": [
+    1024,
+    683
+   ],
+   "use": "核对肘部、手掌、枪口方向与装盾时的关系，不取涂装颜色。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_3228.jpg?w=1200"
+  },
+  "aw107": {
+   "source": "awm",
+   "px": [
+    390,
+    260
+   ],
+   "use": "核对肘部、手掌、枪口方向与装盾时的关系，不取涂装颜色。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_3267.jpg?w=390&h=260"
+  },
+  "aw111": {
+   "source": "awm",
+   "px": [
+    1024,
+    683
+   ],
+   "use": "核对肘部、手掌、枪口方向与装盾时的关系，不取涂装颜色。",
+   "url": "https://fudoushin.wordpress.com/wp-content/uploads/2009/04/img_3280.jpg?w=1200"
+  },
+  "fm4": {
+   "source": "kneeMif",
+   "px": [
+    390,
+    520
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7043_20140915061508f4a.jpg"
+  },
+  "fm5": {
+   "source": "kneeMif",
+   "px": [
+    390,
+    520
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7042_20140915061515813.jpg"
+  },
+  "fm6": {
+   "source": "kneeMif",
+   "px": [
+    390,
+    520
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7044_20140915061523451.jpg"
+  },
+  "fm7": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7048_201409150615595c9.jpg"
+  },
+  "fm8": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7049_2014091506160709b.jpg"
+  },
+  "fm9": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7050_20140915061615c05.jpg"
+  },
+  "fm10": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7051_201409150616225b4.jpg"
+  },
+  "fm11": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7052_2014091506163046e.jpg"
+  },
+  "fm12": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7053_20140915061637cfe.jpg"
+  },
+  "fm13": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7054_201409150616457fc.jpg"
+  },
+  "fm16": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7057_20140915061709aff.jpg"
+  },
+  "fm22": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7063_20140915061801a82.jpg"
+  },
+  "fm23": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7064_20140915061950773.jpg"
+  },
+  "fm24": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7065_201409150619583f1.jpg"
+  },
+  "fm25": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7066_201409150620066e3.jpg"
+  },
+  "fm26": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7067_20140915062016df7.jpg"
+  },
+  "fm27": {
+   "source": "kneeMif",
+   "px": [
+    400,
+    300
+   ],
+   "use": "膝部侧面，圆盖拆下时的凸轴和屈膝姿态。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7068_20140915062025125.jpg"
+  },
+  "eq1": {
+   "source": "mb1302",
+   "px": [
+    320,
+    240
+   ],
+   "use": "eq11 直腿时的后横梁和中间竖槽。文末两图为前臂，排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_3955_20140809164855841.jpg"
+  },
+  "eq2": {
+   "source": "mb1302",
+   "px": [
+    320,
+    240
+   ],
+   "use": "eq11 直腿时的后横梁和中间竖槽。文末两图为前臂，排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_3956_20140809164903b55.jpg"
+  },
+  "eq3": {
+   "source": "mb1302",
+   "px": [
+    320,
+    240
+   ],
+   "use": "eq11 直腿时的后横梁和中间竖槽。文末两图为前臂，排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_3957_201408091649323ed.jpg"
+  },
+  "eq4": {
+   "source": "mb1302",
+   "px": [
+    320,
+    240
+   ],
+   "use": "eq11 直腿时的后横梁和中间竖槽。文末两图为前臂，排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_3958_20140809164939a77.jpg"
+  },
+  "eq5": {
+   "source": "mb1302",
+   "px": [
+    320,
+    240
+   ],
+   "use": "eq11 直腿时的后横梁和中间竖槽。文末两图为前臂，排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_3959_20140809164946d08.jpg"
+  },
+  "eq7": {
+   "source": "mb1302",
+   "px": [
+    320,
+    240
+   ],
+   "use": "eq11 直腿时的后横梁和中间竖槽。文末两图为前臂，排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_3961_20140809165002483.jpg"
+  },
+  "eq8": {
+   "source": "mb1302",
+   "px": [
+    320,
+    240
+   ],
+   "use": "eq11 直腿时的后横梁和中间竖槽。文末两图为前臂，排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_3962_20140809165010b53.jpg"
+  },
+  "eq9": {
+   "source": "mb1302",
+   "px": [
+    320,
+    240
+   ],
+   "use": "eq11 直腿时的后横梁和中间竖槽。文末两图为前臂，排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_3963_20140809165017474.jpg"
+  },
+  "eq10": {
+   "source": "mb1302",
+   "px": [
+    320,
+    240
+   ],
+   "use": "eq11 直腿时的后横梁和中间竖槽。文末两图为前臂，排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_3964_20140809165025ec5.jpg"
+  },
+  "eq11": {
+   "source": "mb1302",
+   "px": [
+    320,
+    240
+   ],
+   "use": "eq11 直腿时的后横梁和中间竖槽。文末两图为前臂，排除。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_3965_20140809165033187.jpg"
+  },
+  "zv11": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    656
+   ],
+   "use": "G7 六耳、两对 G1 和 G2 的后轮廓，G8 胴体开孔、圆点和下缘尺寸比。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-11.jpg"
+  },
+  "zv9": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    620
+   ],
+   "use": "E、J 两板的凸轴与圆盖，J13–J16 的斜槽方向。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-9.jpg"
+  },
+  "zv14": {
+   "source": "zvw35",
+   "px": [
+    1000,
+    675
+   ],
+   "use": "E、J 两板的凸轴与圆盖，J13–J16 的斜槽方向。",
+   "url": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-14.jpg"
+  },
+  "ks3633": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "腿架、上销和下段折叠、盖底与内架姿态。",
+   "url": "https://www.gunplablog.com/img/026/R1033633.jpg"
+  },
+  "ks3634": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "腿架、上销和下段折叠、盖底与内架姿态。",
+   "url": "https://www.gunplablog.com/img/026/R1033634.jpg"
+  },
+  "ks3635": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "腿架、上销和下段折叠、盖底与内架姿态。",
+   "url": "https://www.gunplablog.com/img/026/R1033635.jpg"
+  },
+  "ks3636": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "腿架、上销和下段折叠、盖底与内架姿态。",
+   "url": "https://www.gunplablog.com/img/026/R1033636.jpg"
+  },
+  "ks3637": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "腿架、上销和下段折叠、盖底与内架姿态。",
+   "url": "https://www.gunplablog.com/img/026/R1033637.jpg"
+  },
+  "ks3638": {
+   "source": "katana",
+   "px": [
+    360,
+    480
+   ],
+   "use": "腿架、上销和下段折叠、盖底与内架姿态。",
+   "url": "https://www.gunplablog.com/img/026/R1033638.jpg"
+  },
+  "ks3639": {
+   "source": "katana",
+   "px": [
+    480,
+    360
+   ],
+   "use": "腿架、上销和下段折叠、盖底与内架姿态。",
+   "url": "https://www.gunplablog.com/img/026/R1033639.jpg"
+  },
+  "j_leg": {
+   "source": "dl",
+   "px": [
+    707,
+    600
+   ],
+   "use": "腿部框架与说明书分步示意。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_j_leg.jpg"
+  },
+  "mo8": {
+   "source": "plamochi",
+   "px": [
+    640,
+    255
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5090.jpg"
+  },
+  "mo9": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5100.jpg"
+  },
+  "mo10": {
+   "source": "plamochi",
+   "px": [
+    640,
+    255
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5120.jpg"
+  },
+  "mo12": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5135.jpg"
+  },
+  "mo14": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5150.jpg"
+  },
+  "mo15": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5160.jpg"
+  },
+  "mo18": {
+   "source": "plamochi",
+   "px": [
+    640,
+    255
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5190.jpg"
+  },
+  "mo19": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5200.jpg"
+  },
+  "mo23": {
+   "source": "plamochi",
+   "px": [
+    640,
+    255
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5240.jpg"
+  },
+  "mo24": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5250.jpg"
+  },
+  "mo25": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5260.jpg"
+  },
+  "mo26": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5270.jpg"
+  },
+  "mo27": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5280.jpg"
+  },
+  "mo28": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5290.jpg"
+  },
+  "mo29": {
+   "source": "plamochi",
+   "px": [
+    640,
+    182
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5300.jpg"
+  },
+  "mo30": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5310.jpg"
+  },
+  "mo31": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5320.jpg"
+  },
+  "mo32": {
+   "source": "plamochi",
+   "px": [
+    640,
+    255
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5330.jpg"
+  },
+  "mo33": {
+   "source": "plamochi",
+   "px": [
+    640,
+    480
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5340.jpg"
+  },
+  "mo34": {
+   "source": "plamochi",
+   "px": [
+    640,
+    426
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5350.jpg"
+  },
+  "mo35": {
+   "source": "plamochi",
+   "px": [
+    640,
+    255
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5360.jpg"
+  },
+  "mo36": {
+   "source": "plamochi",
+   "px": [
+    640,
+    255
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/5370.jpg"
+  },
+  "mo37": {
+   "source": "plamochi",
+   "px": [
+    640,
+    960
+   ],
+   "use": "C4 单独看无色，组装后眼窝变黑。D18 转角、前臂 F10 外壁和肘口连续过渡，K19 双支脚之间留空。",
+   "url": "https://pla-mochi.com/11-gallery/0W/W23-MG-GUNDAM-V2/8010.jpg"
+  },
+  "mbd10": {
+   "source": "mb1325",
+   "px": [
+    400,
+    300
+   ],
+   "use": "锚徽下留有空隙。保留手册 P.23 单侧，图形尺寸取随盒原纸。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_6684_2014090616372918d.jpg"
+  },
+  "mbf10": {
+   "source": "mb1328",
+   "px": [
+    320,
+    240
+   ],
+   "use": "C4 眼窗和摄影机，排除涂装修饰。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7008_201409150603217e6.jpg"
+  },
+  "mbf11": {
+   "source": "mb1328",
+   "px": [
+    320,
+    240
+   ],
+   "use": "C4 眼窗和摄影机，排除涂装修饰。",
+   "url": "https://blog-imgs-65.fc2.com/m/i/f/miffyburian/IMG_7009_20140915060331ebc.jpg"
+  },
+  "dp24": {
+   "source": "dp",
+   "px": [
+    650,
+    428
+   ],
+   "use": "G13 与 G15 的背面和前盖，G12 的并排插入角度。",
+   "url": "https://www.dalong.net/reviews/mg/m111/p/m111_25.jpg"
+  },
+  "pto2": {
+   "source": "ptmask",
+   "px": [
+    2100,
+    1400
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_001.jpg"
+  },
+  "pto3": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1600
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_003.jpg"
+  },
+  "pto4": {
+   "source": "ptmask",
+   "px": [
+    1500,
+    2000
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_005.jpg"
+  },
+  "pto5": {
+   "source": "ptmask",
+   "px": [
+    1500,
+    2000
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_007.jpg"
+  },
+  "pto6": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    2000
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_009.jpg"
+  },
+  "pto7": {
+   "source": "ptmask",
+   "px": [
+    1800,
+    1800
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_010.jpg"
+  },
+  "pto12": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1400
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_019.jpg"
+  },
+  "pto15": {
+   "source": "ptmask",
+   "px": [
+    2100,
+    1400
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_025.jpg"
+  },
+  "pto33": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1300
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_057.jpg"
+  },
+  "pto34": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1400
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_059.jpg"
+  },
+  "pto35": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1200
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_061.jpg"
+  },
+  "pto36": {
+   "source": "ptmask",
+   "px": [
+    1920,
+    960
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_063.jpg"
+  },
+  "pto38": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1500
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_067.jpg"
+  },
+  "pto39": {
+   "source": "ptmask",
+   "px": [
+    1800,
+    2000
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_068.jpg"
+  },
+  "pto40": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1500
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_069.jpg"
+  },
+  "pto42": {
+   "source": "ptmask",
+   "px": [
+    2000,
+    1200
+   ],
+   "use": "成品体态、步枪、超级凝固汽油弹、盾牌和整机贴后旁证。盾牌印字清晰度不足以完整辨字。",
+   "imageInArticle": "gudam_n_GFighter_073.jpg"
+  }
+ }
+}

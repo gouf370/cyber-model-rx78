@@ -1,0 +1,39 @@
+{
+  "steps": 101,
+  "paths": [
+    {
+      "path": "Arm",
+      "pairs": 790426,
+      "broad": 19504,
+      "hits": []
+    },
+    {
+      "path": "Shoulder",
+      "pairs": 790426,
+      "broad": 17900,
+      "hits": []
+    },
+    {
+      "path": "together",
+      "pairs": 790426,
+      "broad": 19186,
+      "hits": []
+    },
+    {
+      "path": "opposite",
+      "pairs": 790426,
+      "broad": 19404,
+      "hits": []
+    },
+    {
+      "path": "Pitch",
+      "pairs": 790426,
+      "broad": 20170,
+      "hits": []
+    }
+  ],
+  "maxPinError": 3.03543989777123e-14,
+  "maxCylinderError": 1.0770880041763767e-14,
+  "minRodOverlap": 0.46350733892647256,
+  "minRingClearance": 0.5107982387375679
+}

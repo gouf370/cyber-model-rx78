@@ -1,0 +1,88 @@
+{
+  "samples": 101,
+  "paths": [
+    {
+      "key": "visor",
+      "pairs": 4545,
+      "broad": 1616,
+      "hits": []
+    },
+    {
+      "key": "brace",
+      "pairs": 4545,
+      "broad": 1577,
+      "hits": []
+    },
+    {
+      "key": "rail",
+      "pairs": 4545,
+      "broad": 1616,
+      "hits": []
+    },
+    {
+      "key": "hooks",
+      "pairs": 4545,
+      "broad": 1616,
+      "hits": []
+    },
+    {
+      "key": "bracket",
+      "pairs": 4545,
+      "broad": 1616,
+      "hits": []
+    },
+    {
+      "key": "shieldGrip",
+      "pairs": 4545,
+      "broad": 1662,
+      "hits": []
+    },
+    {
+      "key": "compound",
+      "pairs": 4545,
+      "broad": 1649,
+      "hits": []
+    },
+    {
+      "key": "arm-hand",
+      "pairs": 674377,
+      "broad": 15643,
+      "hits": []
+    },
+    {
+      "key": "arm-shield",
+      "pairs": 674377,
+      "broad": 12276,
+      "hits": []
+    },
+    {
+      "key": "back-hand",
+      "pairs": 674377,
+      "broad": 8181,
+      "hits": []
+    },
+    {
+      "key": "back-shield",
+      "pairs": 674377,
+      "broad": 2448,
+      "hits": []
+    }
+  ],
+  "maxPivotError": 3.014577520672848e-14,
+  "maxSeatError": 2.9326704586727914e-14,
+  "rays": {
+    "grid": 297,
+    "bores": 594,
+    "obscured": {
+      "open": 0,
+      "mid": 135,
+      "closed": 297
+    }
+  },
+  "avoidance": {
+    "tests": 1300,
+    "pairs": 13000,
+    "hits": [],
+    "max": 43
+  }
+}

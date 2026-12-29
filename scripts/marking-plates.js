@@ -11,17 +11,19 @@ import {capture} from './image.js';
 const dir=process.argv[2]||'artifacts/print';
 fs.mkdirSync(dir,{recursive:true});
 const {root}=build(),w=520,h=302;
-const order=[];
+const order=[],selected=new Set(process.argv.slice(3).map(Number));
+if([...selected].some(n=>!placements[n-1]))throw Error('Unknown position number');
 for(const [i,m] of placements.entries()){
  const n=String(i+1).padStart(2,'0');
- apply({...defaults(),view:m.group,mark:m.key,stand:false,effects:'hide'});
+ apply({...defaults(),view:m.group,decals:m.example?'example':'guide',mark:m.key,stand:false,effects:'hide'});
  for(const p of parts)for(const a of p.node.children){
    if(a.userData.layer&&a.userData.placement!==m.key)a.visible=false;
  }
  const cam=markCamera(m,w,h,[0,0,0,0],null,true);
  if(m.id==='イ'||m.id==='ウ')cam.scale=w/7.7;
  if(m.id==='ア')cam.scale=w/16.3;
- capture(root,dir+'/'+n+'.png',{w,h,cam,factor:2,quality:2});
+ const file=dir+'/'+n+'.png';
+ if(!selected.size||selected.has(i+1)||!fs.existsSync(file))capture(root,file,{w,h,cam,factor:2,quality:2});
  order.push({order:n,key:m.key,id:m.id,part:m.part,code:byKey[m.part].code,group:groupMap[m.group].name,layer:m.layer,location:m.location,title:m.name});
  if((i+1)%10===0)console.log(i+1,'of',placements.length);
 }

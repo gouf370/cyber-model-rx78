@@ -1,8 +1,8 @@
 import {parts,groups,groupMap,byKey,materialName,manual,match,url} from './inventory.js';
-import {steps,stepFor,plans,weapons,shields} from './steps.js';
+import {steps,stepFor,plans,motionMin,weapons,shields} from './steps.js';
 import {flow} from './flow.js';
-import {shown,stage,actions} from './rig.js';
-import {ref,evidenceFor} from './evidence.js';
+import {stage,actions} from './rig.js';
+import {ref} from './evidence.js';
 import {icon} from './icons.js';
 import {ico,btn,link,attr,asset,slider,tools} from './shell.js';
 import {hasEffect} from './state.js';
@@ -93,8 +93,8 @@ export const titleBox=s=>{
 const gTitle=group=>groupMap[group].name;
 export function rangeMotion(s,key,mini=false){
  const values=stage(s).values,[title,start,end]=plans[key];
- const off=(key==='canopy'||key==='missiles')&&!!values.fold;
- return slider('motion:'+key,title,values[key]||0,{start,end,mini,off})
+ const off=key==='blockDoor'?values.fold!==100:(key==='canopy'||key==='missiles')&&!!values.fold;
+ return slider('motion:'+key,title,Math.round(values[key]||0),{start,end,mini,off,min:motionMin(key)})
 }
 export function studyNav(s){
  const process=s.tab==='flow',total=process?flow.length:steps.length,n=process?s.flow:s.step,list=process?flow:steps;
@@ -146,21 +146,29 @@ function gearBox(s){
 function motionBox(s){
  const all=actions(s);
  if(s.study||!all.length)return `<p>${s.study?'比例草模仅用于观察尺寸和轮廓。':'当前对象没有单独设置可动轴。'}</p>${btn('demo:core','查看战机折叠','soft')}`;
- const core=stage(s).openCore;
+ const {openCore:core,armShield,onShield,noArm}=stage(s);
  return `<div class="motion-header"><small>行程按结构估算</small>${btn('neutral','关节复位','inline')}</div>
- ${core?`${toggle(s,'stand','展示透明支架')}<p class="tip">开始折叠时，支架会收起，舱盖和发射舱自动闭合。</p>`:''}
+ ${!noArm?'<p class="tip">持握或挂载装备时，关节在接触前停住。提示中的两个板号表示相邻部件。进入单独的手臂可查看完整行程。</p>':''}
+ ${all.includes('headPitch')?'<p class="tip">转头时，抬头与低头的幅度会随领圈余量收窄。'+(s.view==='head'?'隐藏颈甲 G6，可以看到下巴背后的双杆摆出。':'')+'</p>':''}
+ ${core?`${toggle(s,'stand','展示透明支架')}<p class="tip">开始折叠时，支架会收起，舱盖和发射舱自动闭合。折到核心块后，可沿滑轨拉开内舱盖。</p>`:all.includes('blockDoor')?'<p class="tip">合体时，上推滑盖会联动下拉机鼻，打开内舱盖会先掀起外盖。实物需分步操作。</p>':''}
+ ${stage(s).hipCarry?'<p class="tip">后腰挂枪时后裙甲保持闭合。盾牌若装在背包上，转座会转到横置位让开枪身。</p>':''}
+ ${all.includes('sideSkirt')&&s.view==='full'?'<p class="tip">抬起侧裙甲会带动两臂向外让位。持火箭筒的右臂保留扛肩姿势。</p>':''}
+ ${armShield&&!onShield?'<p class="tip">推高臂盾时，左肩甲会先抬起，让开盾背挂钩。这是展示用的联动，实物需手动调整。</p>':''}
+ ${onShield?'<p class="tip">步枪收在盾背时，挂扣转入左方孔，握把折回，转座随安装位置调整。取下步枪可单独调节瞄准镜和前握把。</p>':''}
+ ${all.includes('rightRack')?'<p class="tip">收剑座时会先取下对应剑柄，回到外展位后装回。已握在手中的武器不受影响。</p>':''}
  <div class="motion-stack">${all.map(key=>rangeMotion(s,key)).join('')}</div>`
 }
 function finishBox(s){
- const st=stage(s);
- const layers=s.mark?`<h4>当前标记</h4><div class="callouts">${btn('ink-toggle:peel',s.peel?'贴回这一处':'揭下这一处','soft')}${btn('modal:recheck','修订前后','soft')}</div>`:
- `<h4>表面标记</h4>${pickSet('decals',s.decals,{plain:'素组',foil:'仅箔贴',sticker:'箔贴＋标记贴',transfer:'箔贴＋干转印',guide:'说明书全套'},'two ink-choices')}
- <p class="tip">3 处箔贴、71 处标记贴、17 处干转印。细小警告字按行距和笔画示意。</p>
- <div class="callouts">${btn('tab:marks',icon('focus',17)+'逐处核对','soft')}${btn('modal:recheck','修订前后','soft')}</div>`;
+ const printButtons=first=>`<div class="callouts print-buttons">${first}${btn('modal:prints','印花放大','soft')}${btn('modal:recheck','修订对照','soft')}</div>`;
+ const layers=s.mark?`<h4>当前标记</h4>${printButtons(btn('ink-toggle:peel',s.peel?'贴回此处':'揭下此处','soft'))}`:
+ `<h4>表面标记</h4>${pickSet('decals',s.decals,{plain:'素组',foil:'仅箔贴',sticker:'箔贴＋标记贴',transfer:'箔贴＋干转印',guide:'说明书全套',example:'含作例加贴'},'two ink-choices')}
+ <p class="tip">说明书贴法共 91 处。作例另在盾面加贴白色 E.F.S.F.。无法辨清的微字按行分组示意。</p>
+ ${printButtons(btn('tab:marks','逐处核对','soft'))}`;
  return `${layers}
  <div class="separator"></div>
  ${toggle(s,'metal','金属反射')}
  ${slider('light','主灯方位',s.light,{min:-85,max:85,unit:'°',start:'左侧',end:'右侧'})}
+ <div class="callouts">${btn('demo:surface','材质前后','soft')}${btn('demo:light','转灯对照','soft')}</div>
  <div class="separator"></div>
  ${s.mark?'':hasEffect(s)?`<h4>特效件</h4>${pickSet('effects',s.effects,{auto:'安装',spread:'分离',hide:'隐藏'})}`:`<h4>透明件特写</h4><div class="callouts">${btn('demo:blade','粉红剑刃','soft')}${btn('demo:spear','透明标枪','soft')}</div>`}
  ${toggle(s,'grid','工作台网格')}

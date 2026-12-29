@@ -2,6 +2,7 @@
 // interpolated vertex normals, then add continuous recessed floors and edge walls.
 // Dimensions are in the parent part's rest axes, before rigging and paint.
 import * as T from 'three';
+import {toCreasedNormals} from 'three/addons/utils/BufferGeometryUtils.js';
 import {at,V,put} from './tools.js';
 export const cuts=[];
 export function pocket(mesh,center,angles,width,height,depth,opts={}){
@@ -31,25 +32,43 @@ export function pocket(mesh,center,angles,width,height,depth,opts={}){
    }
    return [front,back]
  };
+ const lineA=V(),lineB=V();
  const emit=poly=>{
+   const a=poly[0];
    for(let i=2;i<poly.length;i++){
-     let a=poly[0],b=poly[i-1],c=poly[i];
-     if(b.p.clone().sub(a.p).cross(c.p.clone().sub(a.p)).lengthSq()<1e-17)continue;
-     for(let v of [a,b,c]){output.push(v.p.x,v.p.y,v.p.z);normals.push(v.n.x,v.n.y,v.n.z)}
+     const b=poly[i-1],c=poly[i];
+     if(lineA.subVectors(b.p,a.p).cross(lineB.subVectors(c.p,a.p)).lengthSq()<1e-17)continue;
+     output.push(a.p.x,a.p.y,a.p.z,b.p.x,b.p.y,b.p.z,c.p.x,c.p.y,c.p.z);
+     normals.push(a.n.x,a.n.y,a.n.z,b.n.x,b.n.y,b.n.z,c.n.x,c.n.y,c.n.z)
    }
  };
- const read=i=>{
-   let k=g.index?g.index.getX(i):i;
-   const p=V().fromBufferAttribute(pos,k);
-   return {p,n:V().fromBufferAttribute(norm,k),uv:p.clone().applyMatrix4(check)}
+ const read=(v,i)=>{
+   const k=g.index?g.index.getX(i):i;
+   v.p.fromBufferAttribute(pos,k);v.n.fromBufferAttribute(norm,k);v.uv.copy(v.p).applyMatrix4(check)
  };
- const back=v=>v.uv.clone().sub(V(0,0,depth)).applyMatrix4(frame);
+ const buf=Array.from({length:3},()=>({p:V(),n:V(),uv:V()}));
+ const [a,b,c]=buf.map(p=>p.uv);
+ const xs=boundary.map(q=>q[0]),ys=boundary.map(q=>q[1]);
+ const left=Math.min(...xs)-1e-6,right=Math.max(...xs)+1e-6;
+ const low=Math.min(...ys)-1e-6,high=Math.max(...ys)+1e-6;
+ // Optional drawn well with elliptical throat. Stations are relative x/y
+ // radii and fraction along the true lip-to-base depth, in the cutter frame.
+ const stations=opts.stations||[[1,1,1]];
+ const section=(v,[sx,sy,t])=>{
+   const q=v.uv;
+   return V(q.x*sx,q.y*sy,q.z*(1-t)-t*depth).applyMatrix4(frame);
+ };
+ const back=v=>section(v,stations.at(-1));
  const rim=v=>v.uv.clone().applyMatrix4(frame);
  const tri=(out,a,b,c)=>out.push(a.x,a.y,a.z,b.x,b.y,b.z,c.x,c.y,c.z);
  let area=0;
  for(let i=0;i<(g.index||pos).count;i+=3){
-   const poly=[read(i),read(i+1),read(i+2)],uv=poly.map(v=>v.uv);
-   if(uv.every(v=>v.z>reach)||uv.every(v=>v.z< -reach)||lines.some(fn=>uv.every(v=>fn(v)<-1e-7))){emit(poly);continue}
+   const poly=buf;
+   read(poly[0],i);read(poly[1],i+1);read(poly[2],i+2);
+   if(Math.min(a.z,b.z,c.z)>reach||Math.max(a.z,b.z,c.z)< -reach||
+      Math.max(a.x,b.x,c.x)<left||Math.min(a.x,b.x,c.x)>right||
+      Math.max(a.y,b.y,c.y)<low||Math.min(a.y,b.y,c.y)>high||
+      lines.some(fn=>fn(a)<-1e-7&&fn(b)<-1e-7&&fn(c)<-1e-7)){emit(poly);continue}
    let mid=poly,rem=[],piece;
    for(let fn of lines){
      [mid,piece]=split(mid,fn);
@@ -68,7 +87,11 @@ export function pocket(mesh,center,angles,width,height,depth,opts={}){
      const a=mid[j],b=mid[(j+1)%mid.length];
      if(a.p.distanceToSquared(b.p)<1e-14)continue;
      if(lines.some(fn=>Math.abs(fn(a.uv))<3e-7&&Math.abs(fn(b.uv))<3e-7)){
-       tri(sides,rim(a),rim(b),back(a));tri(sides,rim(b),back(b),back(a));
+       let x=rim(a),y=rim(b);
+       for(const station of stations){
+         const xx=section(a,station),yy=section(b,station);
+         tri(sides,x,y,xx);tri(sides,y,yy,xx);x=xx;y=yy;
+       }
      }
    }
  }
@@ -79,6 +102,7 @@ export function pocket(mesh,center,angles,width,height,depth,opts={}){
  function insert(buf,color){
    if(!buf.length)return;
    let geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(buf,3));geo.computeVertexNormals();
+   if(opts.softWall&&buf===sides)geo=toCreasedNormals(geo,Math.PI*.43);
    put(mesh.parent,color,geo)
  }
  insert(bottom,floor);insert(sides,wall);
@@ -94,4 +118,3 @@ export function rounded(w,h,r,n=4){
    return [x+r*Math.cos(a),y+r*Math.sin(a)]
  }))
 }
-

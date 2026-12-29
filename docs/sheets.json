@@ -1,0 +1,983 @@
+{
+ "title": "MG 1/100 RX-78-2 Ver.2.0 印花宽度推算",
+ "article": "https://zvw35.blog.fc2.com/blog-entry-591.html",
+ "notes": [
+  "原图左上角为原点，像素向右、向下为正。坐标保留在原本的拍摄分辨率上。每相邻两条主网格线相距约 10 mm。",
+  "取纸张上、下两端可辨的格线中心，先除以跨距，再取均值。裁切线、徽记或印刷外缘由目测定位。aroundY 仅定位图案，左右极值不一定在同一行。",
+  "两色或多行取全幅，不计胶膜。重复版式使用相同标称尺寸。黑、红箔用刀线内侧形状。白墨与背纸接近，估计端点各有约 1–3 像素读数误差，另有光斑、透视、纸张高度等系统误差。",
+  "usedMM 为建模用值，保留小数方便复算。residualPx 仅为与手选端点的差值，不能据此推断实物公差。drawnHeightMM 来自展开稿。on 是网站的核对序号，92 为作例。",
+  "K、L 中无法辨认的副文与其它微字按原纸估计行宽。作例的改涂、附加水贴、底纸边角料不进入标记清单。"
+ ],
+ "grids": [
+  {
+   "id": "zv20",
+   "sheet": "标记贴",
+   "photo": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-19.jpg",
+   "size": [
+    1000,
+    684
+   ],
+   "gridMM": 10,
+   "rows": [
+    {
+     "y": 19,
+     "mm": 70,
+     "ticks": [
+      109,
+      221,
+      332.5,
+      445,
+      557.5,
+      669.5,
+      782,
+      894.5
+     ],
+     "pxPerMM": 11.2214
+    },
+    {
+     "y": 660,
+     "mm": 60,
+     "ticks": [
+      222,
+      333,
+      445,
+      557,
+      668.5,
+      780.5,
+      892.5
+     ],
+     "pxPerMM": 11.175
+    }
+   ],
+   "pxPerMM": 11.1982
+  },
+  {
+   "id": "zv21",
+   "sheet": "箔贴",
+   "photo": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-20.jpg",
+   "size": [
+    1000,
+    773
+   ],
+   "gridMM": 10,
+   "rows": [
+    {
+     "y": 37,
+     "mm": 30,
+     "ticks": [
+      187.5,
+      408.5,
+      630,
+      851.5
+     ],
+     "pxPerMM": 22.1333
+    },
+    {
+     "y": 691,
+     "mm": 30,
+     "ticks": [
+      200.5,
+      421.5,
+      642.5,
+      863.5
+     ],
+     "pxPerMM": 22.1
+    }
+   ],
+   "pxPerMM": 22.1166
+  },
+  {
+   "id": "zv22",
+   "sheet": "干转印",
+   "photo": "https://blog-imgs-144.fc2.com/z/v/w/zvw35/MGGNDM2-0302-22.jpg",
+   "size": [
+    1000,
+    782
+   ],
+   "gridMM": 10,
+   "rows": [
+    {
+     "y": 26,
+     "mm": 70,
+     "ticks": [
+      55.5,
+      188,
+      320,
+      452.5,
+      585,
+      718,
+      851,
+      984.5
+     ],
+     "pxPerMM": 13.2714
+    },
+    {
+     "y": 736,
+     "mm": 50,
+     "ticks": [
+      320.5,
+      453,
+      585,
+      717.5,
+      850,
+      982.5
+     ],
+     "pxPerMM": 13.24
+    }
+   ],
+   "pxPerMM": 13.2557
+  }
+ ],
+ "eye": {
+  "foldedFrontMM": 9.376,
+  "unfoldedMM": 12.06,
+  "halfAngleDeg": 38.9727
+ },
+ "records": [
+  {
+   "source": "zv21",
+   "id": "ア",
+   "name": "双眼与黑色眼框",
+   "ends": [
+    238,
+    505
+   ],
+   "aroundY": 332,
+   "estimateMM": 12.0724,
+   "usedMM": 12.06,
+   "residualPx": -0.2738,
+   "drawnHeightMM": 2.964,
+   "on": [
+    1
+   ],
+   "observation": "黑框内切线，沿鼻梁对折"
+  },
+  {
+   "source": "zv21",
+   "id": "イ",
+   "name": "前摄影机红片",
+   "ends": [
+    589,
+    639
+   ],
+   "aroundY": 320,
+   "estimateMM": 2.2607,
+   "usedMM": 2.24,
+   "residualPx": -0.4588,
+   "drawnHeightMM": 1.962,
+   "on": [
+    3
+   ],
+   "observation": "红色内切线"
+  },
+  {
+   "source": "zv21",
+   "id": "ウ",
+   "name": "后摄影机红片",
+   "ends": [
+    732,
+    782
+   ],
+   "aroundY": 317,
+   "estimateMM": 2.2607,
+   "usedMM": 2.25,
+   "residualPx": -0.2377,
+   "drawnHeightMM": 1.914,
+   "on": [
+    2
+   ],
+   "observation": "红色内切线"
+  },
+  {
+   "source": "zv22",
+   "id": "A",
+   "name": "白色 E.F.S.F.",
+   "ends": [
+    220,
+    400
+   ],
+   "aroundY": 117,
+   "estimateMM": 13.5791,
+   "usedMM": 13.56,
+   "residualPx": -0.2527,
+   "drawnHeightMM": 2.213,
+   "on": [
+    83,
+    92
+   ],
+   "observation": "白字，与 B 同版心"
+  },
+  {
+   "source": "zv22",
+   "id": "B",
+   "name": "深色 E.F.S.F.",
+   "ends": [
+    442,
+    621
+   ],
+   "aroundY": 185,
+   "estimateMM": 13.5036,
+   "usedMM": 13.56,
+   "residualPx": 0.7473,
+   "drawnHeightMM": 2.213,
+   "on": [
+    35,
+    86
+   ],
+   "observation": "中央一枚，另测右边一枚"
+  },
+  {
+   "source": "zv22",
+   "id": "C",
+   "name": "白色锚徽",
+   "ends": [
+    191,
+    248
+   ],
+   "aroundY": 299,
+   "estimateMM": 4.3,
+   "usedMM": 4.32,
+   "residualPx": 0.2646,
+   "drawnHeightMM": 4.9582,
+   "on": [
+    88
+   ],
+   "observation": "白锚上横臂尖端"
+  },
+  {
+   "source": "zv22",
+   "id": "D",
+   "name": "弹仓 X4",
+   "ends": [
+    368,
+    490
+   ],
+   "aroundY": 252,
+   "estimateMM": 9.2036,
+   "usedMM": 9.2,
+   "residualPx": -0.0476,
+   "drawnHeightMM": 1.24,
+   "on": [
+    89
+   ],
+   "observation": "三行微字至 X4 右缘"
+  },
+  {
+   "source": "zv22",
+   "id": "E",
+   "name": "锚徽与 SUPER NAPALM X4",
+   "ends": [
+    346,
+    495
+   ],
+   "aroundY": 315,
+   "estimateMM": 11.2404,
+   "usedMM": 11.21,
+   "residualPx": -0.4036,
+   "drawnHeightMM": 2.5929,
+   "on": [
+    85
+   ],
+   "observation": "锚臂至 X4 右缘"
+  },
+  {
+   "source": "zv22",
+   "id": "F",
+   "name": "BEAM RIFLE 与框线",
+   "ends": [
+    579,
+    838
+   ],
+   "aroundY": 252,
+   "estimateMM": 19.5388,
+   "usedMM": 19.55,
+   "residualPx": 0.1489,
+   "drawnHeightMM": 1.2539,
+   "on": [
+    84
+   ],
+   "observation": "含右侧镂空小框"
+  },
+  {
+   "source": "zv22",
+   "id": "G",
+   "name": "HYPER BAZOOKA 与下标",
+   "ends": [
+    583,
+    841
+   ],
+   "aroundY": 306,
+   "estimateMM": 19.4633,
+   "usedMM": 19.55,
+   "residualPx": 1.1489,
+   "drawnHeightMM": 3.0205,
+   "on": [
+    87
+   ],
+   "observation": "标题全宽"
+  },
+  {
+   "source": "zv22",
+   "id": "H",
+   "name": "锚徽 · WHITE BASE 102",
+   "ends": [
+    366,
+    464
+   ],
+   "aroundY": 391,
+   "estimateMM": 7.393,
+   "usedMM": 7.41,
+   "residualPx": 0.2247,
+   "drawnHeightMM": 2.5557,
+   "on": [
+    28,
+    36
+   ],
+   "observation": "锚臂至数字 2 右缘"
+  },
+  {
+   "source": "zv22",
+   "id": "I",
+   "name": "RX-78-2 GUNDAM",
+   "ends": [
+    221,
+    353
+   ],
+   "aroundY": 475,
+   "estimateMM": 9.958,
+   "usedMM": 9.98,
+   "residualPx": 0.2919,
+   "drawnHeightMM": 4.0094,
+   "on": [
+    27,
+    37
+   ],
+   "observation": "以较宽的第二行计"
+  },
+  {
+   "source": "zv22",
+   "id": "J",
+   "name": "E.F.S.F. · RX-78-2 · WHITE BASE",
+   "ends": [
+    586,
+    839
+   ],
+   "aroundY": 495,
+   "estimateMM": 19.0861,
+   "usedMM": 19.13,
+   "residualPx": 0.5815,
+   "drawnHeightMM": 9.477,
+   "on": [],
+   "observation": "下部 WHITE BASE 外框，手册未指定贴附"
+  },
+  {
+   "source": "zv22",
+   "id": "K",
+   "name": "右胸折角 · DANGER",
+   "ends": [
+    161,
+    245
+   ],
+   "aroundY": 588,
+   "estimateMM": 6.3369,
+   "usedMM": 6.32,
+   "residualPx": -0.224,
+   "drawnHeightMM": 4.0847,
+   "on": [
+    12
+   ],
+   "observation": "最宽一行到折角尖端"
+  },
+  {
+   "source": "zv22",
+   "id": "L",
+   "name": "左胸折角 · DANGER",
+   "ends": [
+    291,
+    375
+   ],
+   "aroundY": 588,
+   "estimateMM": 6.3369,
+   "usedMM": 6.32,
+   "residualPx": -0.224,
+   "drawnHeightMM": 4.0847,
+   "on": [
+    14
+   ],
+   "observation": "与 K 对称的外端"
+  },
+  {
+   "source": "zv22",
+   "id": "M",
+   "name": "垂尾左锚 · E.F.S.F. / WB",
+   "ends": [
+    488,
+    542
+   ],
+   "aroundY": 610,
+   "estimateMM": 4.0737,
+   "usedMM": 4.04,
+   "residualPx": -0.447,
+   "drawnHeightMM": 3.8576,
+   "on": [
+    76
+   ],
+   "observation": "下行 WB"
+  },
+  {
+   "source": "zv22",
+   "id": "N",
+   "name": "垂尾右锚 · E.F.S.F. / WB",
+   "ends": [
+    636,
+    690
+   ],
+   "aroundY": 610,
+   "estimateMM": 4.0737,
+   "usedMM": 4.04,
+   "residualPx": -0.447,
+   "drawnHeightMM": 3.8576,
+   "on": [
+    77
+   ],
+   "observation": "下行 WB"
+  },
+  {
+   "source": "zv22",
+   "id": "O",
+   "name": "左胸白色短标 · A.RAY",
+   "ends": [
+    797,
+    837
+   ],
+   "aroundY": 558,
+   "estimateMM": 3.0176,
+   "usedMM": 3.01,
+   "residualPx": -0.1003,
+   "drawnHeightMM": 0.4987,
+   "on": [
+    15
+   ],
+   "observation": "A.RAY 前方小图形的含义未知"
+  },
+  {
+   "source": "zv20",
+   "id": "あ",
+   "name": "右侧上指箭头 · CAUTION",
+   "ends": [
+    199,
+    232
+   ],
+   "aroundY": 140,
+   "estimateMM": 2.9469,
+   "usedMM": 2.95,
+   "residualPx": 0.0347,
+   "drawnHeightMM": 1.6083,
+   "on": [
+    41,
+    57,
+    65
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "い",
+   "name": "左侧上指箭头 · CAUTION",
+   "ends": [
+    198,
+    231
+   ],
+   "aroundY": 303,
+   "estimateMM": 2.9469,
+   "usedMM": 2.95,
+   "residualPx": 0.0347,
+   "drawnHeightMM": 1.6083,
+   "on": [
+    32,
+    50,
+    71
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "う",
+   "name": "黄色菱标 · DANGER",
+   "ends": [
+    196,
+    229.5
+   ],
+   "aroundY": 460,
+   "estimateMM": 2.9916,
+   "usedMM": 2.96,
+   "residualPx": -0.3533,
+   "drawnHeightMM": 1.1105,
+   "on": [
+    21,
+    22,
+    58,
+    66
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "え",
+   "name": "灰色双行",
+   "ends": [
+    299,
+    326.5
+   ],
+   "aroundY": 137,
+   "estimateMM": 2.4558,
+   "usedMM": 2.43,
+   "residualPx": -0.2884,
+   "drawnHeightMM": 0.4622,
+   "on": [
+    4,
+    5,
+    45,
+    52
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "お",
+   "name": "红色双行",
+   "ends": [
+    298,
+    325.5
+   ],
+   "aroundY": 239,
+   "estimateMM": 2.4558,
+   "usedMM": 2.43,
+   "residualPx": -0.2884,
+   "drawnHeightMM": 0.4622,
+   "on": [
+    30,
+    39,
+    64,
+    70,
+    90,
+    91
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "か",
+   "name": "白色双行",
+   "ends": [
+    297,
+    324
+   ],
+   "aroundY": 441,
+   "estimateMM": 2.4111,
+   "usedMM": 2.43,
+   "residualPx": 0.2116,
+   "drawnHeightMM": 0.4622,
+   "on": [
+    7,
+    11,
+    13,
+    23,
+    24
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "き",
+   "name": "上指框标",
+   "ends": [
+    389,
+    421.5
+   ],
+   "aroundY": 145,
+   "estimateMM": 2.9023,
+   "usedMM": 2.88,
+   "residualPx": -0.2492,
+   "drawnHeightMM": 1.542,
+   "on": [
+    33,
+    42,
+    48,
+    55
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "く",
+   "name": "下指框标",
+   "ends": [
+    387,
+    419
+   ],
+   "aroundY": 391,
+   "estimateMM": 2.8576,
+   "usedMM": 2.88,
+   "residualPx": 0.2508,
+   "drawnHeightMM": 1.542,
+   "on": [
+    29,
+    38,
+    73,
+    75
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "け",
+   "name": "左侧成对边标",
+   "ends": [
+    490,
+    534.5
+   ],
+   "aroundY": 106,
+   "estimateMM": 3.9739,
+   "usedMM": 3.99,
+   "residualPx": 0.1808,
+   "drawnHeightMM": 0.8507,
+   "on": [
+    67,
+    69
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "こ",
+   "name": "救援箭头 · PULL HANDLE",
+   "ends": [
+    488,
+    533.5
+   ],
+   "aroundY": 174,
+   "estimateMM": 4.0632,
+   "usedMM": 4.01,
+   "residualPx": -0.5952,
+   "drawnHeightMM": 1.5088,
+   "on": [
+    6,
+    78
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "さ",
+   "name": "右侧成对边标",
+   "ends": [
+    488,
+    533
+   ],
+   "aroundY": 250,
+   "estimateMM": 4.0185,
+   "usedMM": 3.99,
+   "residualPx": -0.3192,
+   "drawnHeightMM": 0.8507,
+   "on": [
+    59,
+    61
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "し",
+   "name": "灰色 CAUTION 三行",
+   "ends": [
+    488,
+    531
+   ],
+   "aroundY": 362,
+   "estimateMM": 3.8399,
+   "usedMM": 3.84,
+   "residualPx": 0.0011,
+   "drawnHeightMM": 0.962,
+   "on": [
+    25,
+    44,
+    51
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "す",
+   "name": "白色 CAUTION 三行",
+   "ends": [
+    487,
+    530
+   ],
+   "aroundY": 464,
+   "estimateMM": 3.8399,
+   "usedMM": 3.84,
+   "residualPx": 0.0011,
+   "drawnHeightMM": 0.962,
+   "on": [
+    8,
+    34,
+    43
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "せ",
+   "name": "CAUTION · 圆点在右",
+   "ends": [
+    602,
+    654
+   ],
+   "aroundY": 106,
+   "estimateMM": 4.6436,
+   "usedMM": 4.62,
+   "residualPx": -0.2643,
+   "drawnHeightMM": 1.0345,
+   "on": [
+    31,
+    53,
+    56
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "そ",
+   "name": "CAUTION · 圆点在左",
+   "ends": [
+    600,
+    652
+   ],
+   "aroundY": 208,
+   "estimateMM": 4.6436,
+   "usedMM": 4.62,
+   "residualPx": -0.2643,
+   "drawnHeightMM": 1.0345,
+   "on": [
+    40,
+    46,
+    49
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "た",
+   "name": "NO STEP",
+   "ends": [
+    606,
+    649
+   ],
+   "aroundY": 356,
+   "estimateMM": 3.8399,
+   "usedMM": 3.84,
+   "residualPx": 0.0011,
+   "drawnHeightMM": 1.0534,
+   "on": [
+    72,
+    74
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "ち",
+   "name": "WINDOW 与上下箭头",
+   "ends": [
+    602,
+    650
+   ],
+   "aroundY": 423,
+   "estimateMM": 4.2864,
+   "usedMM": 4.22,
+   "residualPx": -0.7436,
+   "drawnHeightMM": 1.2482,
+   "on": [
+    81
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "つ",
+   "name": "白色横标",
+   "ends": [
+    604,
+    647
+   ],
+   "aroundY": 490,
+   "estimateMM": 3.8399,
+   "usedMM": 3.9,
+   "residualPx": 0.673,
+   "drawnHeightMM": 0.5505,
+   "on": [
+    60,
+    68
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "て",
+   "name": "深色上下箭头 · CAUTION",
+   "ends": [
+    721,
+    747
+   ],
+   "aroundY": 122,
+   "estimateMM": 2.3218,
+   "usedMM": 2.32,
+   "residualPx": -0.0202,
+   "drawnHeightMM": 1.8695,
+   "on": [
+    82
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "と",
+   "name": "白色上下箭头 · CAUTION",
+   "ends": [
+    720,
+    746
+   ],
+   "aroundY": 214,
+   "estimateMM": 2.3218,
+   "usedMM": 2.32,
+   "residualPx": -0.0202,
+   "drawnHeightMM": 1.8695,
+   "on": [
+    18,
+    19
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "な",
+   "name": "黄色接地符号",
+   "ends": [
+    719,
+    745
+   ],
+   "aroundY": 300,
+   "estimateMM": 2.3218,
+   "usedMM": 2.32,
+   "residualPx": -0.0202,
+   "drawnHeightMM": 2.2141,
+   "on": [
+    10,
+    63
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "に",
+   "name": "红色方框",
+   "ends": [
+    720,
+    743
+   ],
+   "aroundY": 385,
+   "estimateMM": 2.0539,
+   "usedMM": 2.06,
+   "residualPx": 0.0683,
+   "drawnHeightMM": 1.5336,
+   "on": [
+    47,
+    54
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "ぬ",
+   "name": "黄色 E 形标",
+   "ends": [
+    718,
+    743
+   ],
+   "aroundY": 472,
+   "estimateMM": 2.2325,
+   "usedMM": 2.23,
+   "residualPx": -0.028,
+   "drawnHeightMM": 2.1815,
+   "on": [
+    9,
+    62
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "ね",
+   "name": "后腰双环 · CAUTION",
+   "ends": [
+    816,
+    846.5
+   ],
+   "aroundY": 140,
+   "estimateMM": 2.7237,
+   "usedMM": 2.68,
+   "residualPx": -0.4888,
+   "drawnHeightMM": 3.0009,
+   "on": [
+    26
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "の",
+   "name": "背包铭牌",
+   "ends": [
+    815,
+    849
+   ],
+   "aroundY": 180,
+   "estimateMM": 3.0362,
+   "usedMM": 3.04,
+   "residualPx": 0.0425,
+   "drawnHeightMM": 1.7114,
+   "on": [
+    20
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "は",
+   "name": "肩轴后方内向箭头",
+   "ends": [
+    813,
+    848
+   ],
+   "aroundY": 270,
+   "estimateMM": 3.1255,
+   "usedMM": 3.13,
+   "residualPx": 0.0504,
+   "drawnHeightMM": 1.7905,
+   "on": [
+    16,
+    17
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "ひ",
+   "name": "红箭头朝左上",
+   "ends": [
+    820,
+    841.5
+   ],
+   "aroundY": 437,
+   "estimateMM": 1.92,
+   "usedMM": 1.92,
+   "residualPx": 0.0005,
+   "drawnHeightMM": 1.8087,
+   "on": [
+    80
+   ]
+  },
+  {
+   "source": "zv20",
+   "id": "ふ",
+   "name": "红箭头朝右上",
+   "ends": [
+    820,
+    842
+   ],
+   "aroundY": 480,
+   "estimateMM": 1.9646,
+   "usedMM": 1.92,
+   "residualPx": -0.4995,
+   "drawnHeightMM": 1.8087,
+   "on": [
+    79
+   ]
+  }
+ ]
+}

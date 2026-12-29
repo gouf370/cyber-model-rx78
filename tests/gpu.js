@@ -22,7 +22,27 @@ for(let [i,item] of [
   {view:'javelin',explode:50},{view:'shield',angle:[179,6]},{mode:'wire',view:'head'},
   {mode:'frame'},{angle:[180,0],gear:false},{study:true},{explode:100},{part:'chest-b8',mode:'solid'},
   {view:'head',part:'head-d15',only:true},{view:'core',motions:{canopy:100}},{weapon:'hammer',light:-52},
-  ...placements.map(m=>({mark:m.key,view:m.group,stand:false,effects:'hide'}))
+  {view:'waist',motions:{skirt:83,sideSkirt:68,rearSkirt:47,heat:100},angle:[-27,47]},
+  {view:'left-arm',motions:{leftElbow:85,leftGrip:66,leftIndex:30,leftShoulder:40},metal:true,light:73},
+  {view:'backpack',motions:{rightRack:87,leftBell:45},light:-41},
+  {view:'javelin',angle:[35,17],light:85},
+  {view:'left-foot',motions:{leftAnkle:100,leftCuff:74,leftToe:92,leftArch:76,leftHeel:90},angle:[59,12]},
+  {view:'chest',motions:{hatch:86,vents:63,shutter:97},part:'chest-a13',metal:true,angle:[-31,13]},
+  {view:'head',angle:[23,-7],decals:'plain',light:52},
+  {view:'core',motions:{fold:54},angle:[147,24],metal:true,light:-69},
+  {weapon:'bazooka',shield:'none',angle:[-37,11],metal:true,light:56},
+  {weapon:'rifle',carry:'shield',shield:'back',angle:[177,22]},
+  {weapon:'dual',angle:[-23,4],light:-53},
+  ...[-53,-29,0,26,55].map((light,i)=>({
+    view:'head',angle:[-14+i*7,-5],motions:{head:-100+50*i,headPitch:i%2?0:100},light
+  })),
+  {view:'head',angle:[-85,-29],motions:{head:-74,headPitch:0},hidden:new Set(['head-g6'])},
+  {view:'head',part:'head-c4',only:true,decals:'plain',angle:[-33,17],light:-51},
+  ...['head-c4-ア','left-arm-f13-b','left-arm-f13-h','right-arm-f13-i','chest-a13-こ',
+      'waist-e14-ね','shield-a17-a','rifle-k20-f','bazooka-d1-g','core-a8-n','sabers-d3-1-お']
+    .map((mark,i)=>{const m=findMark(mark);return {mark,part:m.part,view:m.group,decals:m.example?'example':'guide',
+         stand:false,effects:'hide',metal:true,light:i%2?-43:62}}),
+  ...placements.map(m=>({mark:m.key,view:m.group,decals:m.example?'example':'guide',stand:false,effects:'hide'}))
 ].entries()){
   let scene=item.study?study:root,state={...defaults(),...item};
   apply(state);

@@ -1,0 +1,1667 @@
+{
+ "summary": {
+  "samples": 207,
+  "checks": 4906500,
+  "broad": 113518,
+  "hits": 0,
+  "restored": 69
+ },
+ "rows": [
+  {
+   "label": "group/head",
+   "explode": 0,
+   "parts": 16,
+   "count": 120,
+   "broad": 67,
+   "total": 0
+  },
+  {
+   "label": "group/head",
+   "explode": 50,
+   "parts": 16,
+   "count": 120,
+   "broad": 4,
+   "total": 0
+  },
+  {
+   "label": "group/head",
+   "explode": 100,
+   "parts": 16,
+   "count": 120,
+   "broad": 1,
+   "total": 0
+  },
+  {
+   "label": "group/chest",
+   "explode": 0,
+   "parts": 38,
+   "count": 703,
+   "broad": 140,
+   "total": 0
+  },
+  {
+   "label": "group/chest",
+   "explode": 50,
+   "parts": 38,
+   "count": 703,
+   "broad": 19,
+   "total": 0
+  },
+  {
+   "label": "group/chest",
+   "explode": 100,
+   "parts": 38,
+   "count": 703,
+   "broad": 9,
+   "total": 0
+  },
+  {
+   "label": "group/core",
+   "explode": 0,
+   "parts": 29,
+   "count": 406,
+   "broad": 58,
+   "total": 0
+  },
+  {
+   "label": "group/core",
+   "explode": 50,
+   "parts": 29,
+   "count": 406,
+   "broad": 6,
+   "total": 0
+  },
+  {
+   "label": "group/core",
+   "explode": 100,
+   "parts": 29,
+   "count": 406,
+   "broad": 4,
+   "total": 0
+  },
+  {
+   "label": "group/backpack",
+   "explode": 0,
+   "parts": 10,
+   "count": 45,
+   "broad": 19,
+   "total": 0
+  },
+  {
+   "label": "group/backpack",
+   "explode": 50,
+   "parts": 10,
+   "count": 45,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "label": "group/backpack",
+   "explode": 100,
+   "parts": 10,
+   "count": 45,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "label": "group/right-arm",
+   "explode": 0,
+   "parts": 34,
+   "count": 561,
+   "broad": 131,
+   "total": 0
+  },
+  {
+   "label": "group/right-arm",
+   "explode": 50,
+   "parts": 34,
+   "count": 561,
+   "broad": 22,
+   "total": 0
+  },
+  {
+   "label": "group/right-arm",
+   "explode": 100,
+   "parts": 34,
+   "count": 561,
+   "broad": 4,
+   "total": 0
+  },
+  {
+   "label": "group/left-arm",
+   "explode": 0,
+   "parts": 34,
+   "count": 561,
+   "broad": 131,
+   "total": 0
+  },
+  {
+   "label": "group/left-arm",
+   "explode": 50,
+   "parts": 34,
+   "count": 561,
+   "broad": 36,
+   "total": 0
+  },
+  {
+   "label": "group/left-arm",
+   "explode": 100,
+   "parts": 34,
+   "count": 561,
+   "broad": 14,
+   "total": 0
+  },
+  {
+   "label": "group/waist",
+   "explode": 0,
+   "parts": 33,
+   "count": 528,
+   "broad": 68,
+   "total": 0
+  },
+  {
+   "label": "group/waist",
+   "explode": 50,
+   "parts": 33,
+   "count": 528,
+   "broad": 6,
+   "total": 0
+  },
+  {
+   "label": "group/waist",
+   "explode": 100,
+   "parts": 33,
+   "count": 528,
+   "broad": 6,
+   "total": 0
+  },
+  {
+   "label": "group/right-leg",
+   "explode": 0,
+   "parts": 25,
+   "count": 300,
+   "broad": 164,
+   "total": 0
+  },
+  {
+   "label": "group/right-leg",
+   "explode": 50,
+   "parts": 25,
+   "count": 300,
+   "broad": 58,
+   "total": 0
+  },
+  {
+   "label": "group/right-leg",
+   "explode": 100,
+   "parts": 25,
+   "count": 300,
+   "broad": 32,
+   "total": 0
+  },
+  {
+   "label": "group/left-leg",
+   "explode": 0,
+   "parts": 25,
+   "count": 300,
+   "broad": 164,
+   "total": 0
+  },
+  {
+   "label": "group/left-leg",
+   "explode": 50,
+   "parts": 25,
+   "count": 300,
+   "broad": 58,
+   "total": 0
+  },
+  {
+   "label": "group/left-leg",
+   "explode": 100,
+   "parts": 25,
+   "count": 300,
+   "broad": 32,
+   "total": 0
+  },
+  {
+   "label": "group/right-foot",
+   "explode": 0,
+   "parts": 26,
+   "count": 325,
+   "broad": 158,
+   "total": 0
+  },
+  {
+   "label": "group/right-foot",
+   "explode": 50,
+   "parts": 26,
+   "count": 325,
+   "broad": 42,
+   "total": 0
+  },
+  {
+   "label": "group/right-foot",
+   "explode": 100,
+   "parts": 26,
+   "count": 325,
+   "broad": 23,
+   "total": 0
+  },
+  {
+   "label": "group/left-foot",
+   "explode": 0,
+   "parts": 26,
+   "count": 325,
+   "broad": 158,
+   "total": 0
+  },
+  {
+   "label": "group/left-foot",
+   "explode": 50,
+   "parts": 26,
+   "count": 325,
+   "broad": 42,
+   "total": 0
+  },
+  {
+   "label": "group/left-foot",
+   "explode": 100,
+   "parts": 26,
+   "count": 325,
+   "broad": 23,
+   "total": 0
+  },
+  {
+   "label": "group/shield",
+   "explode": 0,
+   "parts": 10,
+   "count": 45,
+   "broad": 16,
+   "total": 0
+  },
+  {
+   "label": "group/shield",
+   "explode": 50,
+   "parts": 10,
+   "count": 45,
+   "broad": 3,
+   "total": 0
+  },
+  {
+   "label": "group/shield",
+   "explode": 100,
+   "parts": 10,
+   "count": 45,
+   "broad": 2,
+   "total": 0
+  },
+  {
+   "label": "group/rifle",
+   "explode": 0,
+   "parts": 12,
+   "count": 66,
+   "broad": 26,
+   "total": 0
+  },
+  {
+   "label": "group/rifle",
+   "explode": 50,
+   "parts": 12,
+   "count": 66,
+   "broad": 5,
+   "total": 0
+  },
+  {
+   "label": "group/rifle",
+   "explode": 100,
+   "parts": 12,
+   "count": 66,
+   "broad": 2,
+   "total": 0
+  },
+  {
+   "label": "group/napalm",
+   "explode": 0,
+   "parts": 5,
+   "count": 10,
+   "broad": 7,
+   "total": 0
+  },
+  {
+   "label": "group/napalm",
+   "explode": 50,
+   "parts": 5,
+   "count": 10,
+   "broad": 2,
+   "total": 0
+  },
+  {
+   "label": "group/napalm",
+   "explode": 100,
+   "parts": 5,
+   "count": 10,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "label": "group/sabers",
+   "explode": 0,
+   "parts": 4,
+   "count": 6,
+   "broad": 2,
+   "total": 0
+  },
+  {
+   "label": "group/sabers",
+   "explode": 50,
+   "parts": 4,
+   "count": 6,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "label": "group/sabers",
+   "explode": 100,
+   "parts": 4,
+   "count": 6,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "label": "group/bazooka",
+   "explode": 0,
+   "parts": 14,
+   "count": 91,
+   "broad": 19,
+   "total": 0
+  },
+  {
+   "label": "group/bazooka",
+   "explode": 50,
+   "parts": 14,
+   "count": 91,
+   "broad": 2,
+   "total": 0
+  },
+  {
+   "label": "group/bazooka",
+   "explode": 100,
+   "parts": 14,
+   "count": 91,
+   "broad": 1,
+   "total": 0
+  },
+  {
+   "label": "group/javelin",
+   "explode": 0,
+   "parts": 8,
+   "count": 28,
+   "broad": 9,
+   "total": 0
+  },
+  {
+   "label": "group/javelin",
+   "explode": 50,
+   "parts": 8,
+   "count": 28,
+   "broad": 1,
+   "total": 0
+  },
+  {
+   "label": "group/javelin",
+   "explode": 100,
+   "parts": 8,
+   "count": 28,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "label": "group/hammer",
+   "explode": 0,
+   "parts": 16,
+   "count": 120,
+   "broad": 28,
+   "total": 0
+  },
+  {
+   "label": "group/hammer",
+   "explode": 50,
+   "parts": 16,
+   "count": 120,
+   "broad": 15,
+   "total": 0
+  },
+  {
+   "label": "group/hammer",
+   "explode": 100,
+   "parts": 16,
+   "count": 120,
+   "broad": 9,
+   "total": 0
+  },
+  {
+   "label": "group/accessories",
+   "explode": 0,
+   "parts": 3,
+   "count": 3,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "label": "group/accessories",
+   "explode": 50,
+   "parts": 3,
+   "count": 3,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "label": "group/accessories",
+   "explode": 100,
+   "parts": 3,
+   "count": 3,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "label": "step/1",
+   "explode": 0,
+   "parts": 29,
+   "count": 406,
+   "broad": 58,
+   "total": 0
+  },
+  {
+   "label": "step/1",
+   "explode": 50,
+   "parts": 29,
+   "count": 406,
+   "broad": 6,
+   "total": 0
+  },
+  {
+   "label": "step/1",
+   "explode": 100,
+   "parts": 29,
+   "count": 406,
+   "broad": 4,
+   "total": 0
+  },
+  {
+   "label": "step/2",
+   "explode": 0,
+   "parts": 48,
+   "count": 1128,
+   "broad": 167,
+   "total": 0
+  },
+  {
+   "label": "step/2",
+   "explode": 50,
+   "parts": 48,
+   "count": 1128,
+   "broad": 159,
+   "total": 0
+  },
+  {
+   "label": "step/2",
+   "explode": 100,
+   "parts": 48,
+   "count": 1128,
+   "broad": 9,
+   "total": 0
+  },
+  {
+   "label": "step/3",
+   "explode": 0,
+   "parts": 16,
+   "count": 120,
+   "broad": 67,
+   "total": 0
+  },
+  {
+   "label": "step/3",
+   "explode": 50,
+   "parts": 16,
+   "count": 120,
+   "broad": 4,
+   "total": 0
+  },
+  {
+   "label": "step/3",
+   "explode": 100,
+   "parts": 16,
+   "count": 120,
+   "broad": 1,
+   "total": 0
+  },
+  {
+   "label": "step/4",
+   "explode": 0,
+   "parts": 31,
+   "count": 465,
+   "broad": 107,
+   "total": 0
+  },
+  {
+   "label": "step/4",
+   "explode": 50,
+   "parts": 31,
+   "count": 465,
+   "broad": 20,
+   "total": 0
+  },
+  {
+   "label": "step/4",
+   "explode": 100,
+   "parts": 31,
+   "count": 465,
+   "broad": 3,
+   "total": 0
+  },
+  {
+   "label": "step/5",
+   "explode": 0,
+   "parts": 31,
+   "count": 465,
+   "broad": 107,
+   "total": 0
+  },
+  {
+   "label": "step/5",
+   "explode": 50,
+   "parts": 31,
+   "count": 465,
+   "broad": 30,
+   "total": 0
+  },
+  {
+   "label": "step/5",
+   "explode": 100,
+   "parts": 31,
+   "count": 465,
+   "broad": 11,
+   "total": 0
+  },
+  {
+   "label": "step/6",
+   "explode": 0,
+   "parts": 134,
+   "count": 8911,
+   "broad": 540,
+   "total": 0
+  },
+  {
+   "label": "step/6",
+   "explode": 50,
+   "parts": 134,
+   "count": 8911,
+   "broad": 488,
+   "total": 0
+  },
+  {
+   "label": "step/6",
+   "explode": 100,
+   "parts": 134,
+   "count": 8911,
+   "broad": 28,
+   "total": 0
+  },
+  {
+   "label": "step/7",
+   "explode": 0,
+   "parts": 52,
+   "count": 1326,
+   "broad": 316,
+   "total": 0
+  },
+  {
+   "label": "step/7",
+   "explode": 50,
+   "parts": 52,
+   "count": 1326,
+   "broad": 316,
+   "total": 0
+  },
+  {
+   "label": "step/7",
+   "explode": 100,
+   "parts": 52,
+   "count": 1326,
+   "broad": 46,
+   "total": 0
+  },
+  {
+   "label": "step/8",
+   "explode": 0,
+   "parts": 51,
+   "count": 1275,
+   "broad": 352,
+   "total": 0
+  },
+  {
+   "label": "step/8",
+   "explode": 50,
+   "parts": 51,
+   "count": 1275,
+   "broad": 322,
+   "total": 0
+  },
+  {
+   "label": "step/8",
+   "explode": 100,
+   "parts": 51,
+   "count": 1275,
+   "broad": 55,
+   "total": 0
+  },
+  {
+   "label": "step/9",
+   "explode": 0,
+   "parts": 51,
+   "count": 1275,
+   "broad": 352,
+   "total": 0
+  },
+  {
+   "label": "step/9",
+   "explode": 50,
+   "parts": 51,
+   "count": 1275,
+   "broad": 322,
+   "total": 0
+  },
+  {
+   "label": "step/9",
+   "explode": 100,
+   "parts": 51,
+   "count": 1275,
+   "broad": 55,
+   "total": 0
+  },
+  {
+   "label": "step/10",
+   "explode": 0,
+   "parts": 33,
+   "count": 528,
+   "broad": 68,
+   "total": 0
+  },
+  {
+   "label": "step/10",
+   "explode": 50,
+   "parts": 33,
+   "count": 528,
+   "broad": 6,
+   "total": 0
+  },
+  {
+   "label": "step/10",
+   "explode": 100,
+   "parts": 33,
+   "count": 528,
+   "broad": 6,
+   "total": 0
+  },
+  {
+   "label": "step/11",
+   "explode": 0,
+   "parts": 135,
+   "count": 9045,
+   "broad": 827,
+   "total": 0
+  },
+  {
+   "label": "step/11",
+   "explode": 50,
+   "parts": 135,
+   "count": 9045,
+   "broad": 712,
+   "total": 0
+  },
+  {
+   "label": "step/11",
+   "explode": 100,
+   "parts": 135,
+   "count": 9045,
+   "broad": 116,
+   "total": 0
+  },
+  {
+   "label": "step/12",
+   "explode": 0,
+   "parts": 296,
+   "count": 43660,
+   "broad": 1583,
+   "total": 0
+  },
+  {
+   "label": "step/12",
+   "explode": 50,
+   "parts": 296,
+   "count": 43660,
+   "broad": 1295,
+   "total": 0
+  },
+  {
+   "label": "step/12",
+   "explode": 100,
+   "parts": 296,
+   "count": 43660,
+   "broad": 156,
+   "total": 0
+  },
+  {
+   "label": "step/13",
+   "explode": 0,
+   "parts": 12,
+   "count": 66,
+   "broad": 26,
+   "total": 0
+  },
+  {
+   "label": "step/13",
+   "explode": 50,
+   "parts": 12,
+   "count": 66,
+   "broad": 5,
+   "total": 0
+  },
+  {
+   "label": "step/13",
+   "explode": 100,
+   "parts": 12,
+   "count": 66,
+   "broad": 2,
+   "total": 0
+  },
+  {
+   "label": "step/14",
+   "explode": 0,
+   "parts": 17,
+   "count": 136,
+   "broad": 36,
+   "total": 0
+  },
+  {
+   "label": "step/14",
+   "explode": 50,
+   "parts": 17,
+   "count": 136,
+   "broad": 30,
+   "total": 0
+  },
+  {
+   "label": "step/14",
+   "explode": 100,
+   "parts": 17,
+   "count": 136,
+   "broad": 24,
+   "total": 0
+  },
+  {
+   "label": "step/15",
+   "explode": 0,
+   "parts": 14,
+   "count": 91,
+   "broad": 19,
+   "total": 0
+  },
+  {
+   "label": "step/15",
+   "explode": 50,
+   "parts": 14,
+   "count": 91,
+   "broad": 2,
+   "total": 0
+  },
+  {
+   "label": "step/15",
+   "explode": 100,
+   "parts": 14,
+   "count": 91,
+   "broad": 1,
+   "total": 0
+  },
+  {
+   "label": "step/16",
+   "explode": 0,
+   "parts": 8,
+   "count": 28,
+   "broad": 9,
+   "total": 0
+  },
+  {
+   "label": "step/16",
+   "explode": 50,
+   "parts": 8,
+   "count": 28,
+   "broad": 1,
+   "total": 0
+  },
+  {
+   "label": "step/16",
+   "explode": 100,
+   "parts": 8,
+   "count": 28,
+   "broad": 0,
+   "total": 0
+  },
+  {
+   "label": "step/17",
+   "explode": 0,
+   "parts": 16,
+   "count": 120,
+   "broad": 28,
+   "total": 0
+  },
+  {
+   "label": "step/17",
+   "explode": 50,
+   "parts": 16,
+   "count": 120,
+   "broad": 15,
+   "total": 0
+  },
+  {
+   "label": "step/17",
+   "explode": 100,
+   "parts": 16,
+   "count": 120,
+   "broad": 9,
+   "total": 0
+  },
+  {
+   "label": "step/18",
+   "explode": 0,
+   "parts": 10,
+   "count": 45,
+   "broad": 16,
+   "total": 0
+  },
+  {
+   "label": "step/18",
+   "explode": 50,
+   "parts": 10,
+   "count": 45,
+   "broad": 3,
+   "total": 0
+  },
+  {
+   "label": "step/18",
+   "explode": 100,
+   "parts": 10,
+   "count": 45,
+   "broad": 2,
+   "total": 0
+  },
+  {
+   "label": "step/19",
+   "explode": 0,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1789,
+   "total": 0
+  },
+  {
+   "label": "step/19",
+   "explode": 50,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1378,
+   "total": 0
+  },
+  {
+   "label": "step/19",
+   "explode": 100,
+   "parts": 318,
+   "count": 50403,
+   "broad": 177,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hand/arm",
+   "explode": 0,
+   "parts": 320,
+   "count": 51040,
+   "broad": 1767,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hand/arm",
+   "explode": 50,
+   "parts": 320,
+   "count": 51040,
+   "broad": 1386,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hand/arm",
+   "explode": 100,
+   "parts": 320,
+   "count": 51040,
+   "broad": 200,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hand/back",
+   "explode": 0,
+   "parts": 320,
+   "count": 51040,
+   "broad": 1709,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hand/back",
+   "explode": 50,
+   "parts": 320,
+   "count": 51040,
+   "broad": 1374,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hand/back",
+   "explode": 100,
+   "parts": 320,
+   "count": 51040,
+   "broad": 193,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hand/none",
+   "explode": 0,
+   "parts": 310,
+   "count": 47895,
+   "broad": 1680,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hand/none",
+   "explode": 50,
+   "parts": 310,
+   "count": 47895,
+   "broad": 1358,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hand/none",
+   "explode": 100,
+   "parts": 310,
+   "count": 47895,
+   "broad": 191,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hip/arm",
+   "explode": 0,
+   "parts": 320,
+   "count": 51040,
+   "broad": 1693,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hip/arm",
+   "explode": 50,
+   "parts": 320,
+   "count": 51040,
+   "broad": 1342,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hip/arm",
+   "explode": 100,
+   "parts": 320,
+   "count": 51040,
+   "broad": 166,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hip/back",
+   "explode": 0,
+   "parts": 320,
+   "count": 51040,
+   "broad": 1621,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hip/back",
+   "explode": 50,
+   "parts": 320,
+   "count": 51040,
+   "broad": 1330,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hip/back",
+   "explode": 100,
+   "parts": 320,
+   "count": 51040,
+   "broad": 159,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hip/none",
+   "explode": 0,
+   "parts": 310,
+   "count": 47895,
+   "broad": 1603,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hip/none",
+   "explode": 50,
+   "parts": 310,
+   "count": 47895,
+   "broad": 1314,
+   "total": 0
+  },
+  {
+   "label": "bazooka/hip/none",
+   "explode": 100,
+   "parts": 310,
+   "count": 47895,
+   "broad": 157,
+   "total": 0
+  },
+  {
+   "label": "dual/hand/back",
+   "explode": 0,
+   "parts": 308,
+   "count": 47278,
+   "broad": 1664,
+   "total": 0
+  },
+  {
+   "label": "dual/hand/back",
+   "explode": 50,
+   "parts": 308,
+   "count": 47278,
+   "broad": 1359,
+   "total": 0
+  },
+  {
+   "label": "dual/hand/back",
+   "explode": 100,
+   "parts": 308,
+   "count": 47278,
+   "broad": 173,
+   "total": 0
+  },
+  {
+   "label": "dual/hand/none",
+   "explode": 0,
+   "parts": 298,
+   "count": 44253,
+   "broad": 1645,
+   "total": 0
+  },
+  {
+   "label": "dual/hand/none",
+   "explode": 50,
+   "parts": 298,
+   "count": 44253,
+   "broad": 1343,
+   "total": 0
+  },
+  {
+   "label": "dual/hand/none",
+   "explode": 100,
+   "parts": 298,
+   "count": 44253,
+   "broad": 171,
+   "total": 0
+  },
+  {
+   "label": "hammer/hand/arm",
+   "explode": 0,
+   "parts": 322,
+   "count": 51681,
+   "broad": 1742,
+   "total": 0
+  },
+  {
+   "label": "hammer/hand/arm",
+   "explode": 50,
+   "parts": 322,
+   "count": 51681,
+   "broad": 1379,
+   "total": 0
+  },
+  {
+   "label": "hammer/hand/arm",
+   "explode": 100,
+   "parts": 322,
+   "count": 51681,
+   "broad": 185,
+   "total": 0
+  },
+  {
+   "label": "hammer/hand/back",
+   "explode": 0,
+   "parts": 322,
+   "count": 51681,
+   "broad": 1674,
+   "total": 0
+  },
+  {
+   "label": "hammer/hand/back",
+   "explode": 50,
+   "parts": 322,
+   "count": 51681,
+   "broad": 1367,
+   "total": 0
+  },
+  {
+   "label": "hammer/hand/back",
+   "explode": 100,
+   "parts": 322,
+   "count": 51681,
+   "broad": 178,
+   "total": 0
+  },
+  {
+   "label": "hammer/hand/none",
+   "explode": 0,
+   "parts": 312,
+   "count": 48516,
+   "broad": 1655,
+   "total": 0
+  },
+  {
+   "label": "hammer/hand/none",
+   "explode": 50,
+   "parts": 312,
+   "count": 48516,
+   "broad": 1351,
+   "total": 0
+  },
+  {
+   "label": "hammer/hand/none",
+   "explode": 100,
+   "parts": 312,
+   "count": 48516,
+   "broad": 176,
+   "total": 0
+  },
+  {
+   "label": "javelin/hand/arm",
+   "explode": 0,
+   "parts": 313,
+   "count": 48828,
+   "broad": 1767,
+   "total": 0
+  },
+  {
+   "label": "javelin/hand/arm",
+   "explode": 50,
+   "parts": 313,
+   "count": 48828,
+   "broad": 1373,
+   "total": 0
+  },
+  {
+   "label": "javelin/hand/arm",
+   "explode": 100,
+   "parts": 313,
+   "count": 48828,
+   "broad": 177,
+   "total": 0
+  },
+  {
+   "label": "javelin/hand/back",
+   "explode": 0,
+   "parts": 313,
+   "count": 48828,
+   "broad": 1699,
+   "total": 0
+  },
+  {
+   "label": "javelin/hand/back",
+   "explode": 50,
+   "parts": 313,
+   "count": 48828,
+   "broad": 1361,
+   "total": 0
+  },
+  {
+   "label": "javelin/hand/back",
+   "explode": 100,
+   "parts": 313,
+   "count": 48828,
+   "broad": 170,
+   "total": 0
+  },
+  {
+   "label": "javelin/hand/none",
+   "explode": 0,
+   "parts": 303,
+   "count": 45753,
+   "broad": 1680,
+   "total": 0
+  },
+  {
+   "label": "javelin/hand/none",
+   "explode": 50,
+   "parts": 303,
+   "count": 45753,
+   "broad": 1345,
+   "total": 0
+  },
+  {
+   "label": "javelin/hand/none",
+   "explode": 100,
+   "parts": 303,
+   "count": 45753,
+   "broad": 168,
+   "total": 0
+  },
+  {
+   "label": "napalm/hand/arm",
+   "explode": 0,
+   "parts": 323,
+   "count": 52003,
+   "broad": 1823,
+   "total": 0
+  },
+  {
+   "label": "napalm/hand/arm",
+   "explode": 50,
+   "parts": 323,
+   "count": 52003,
+   "broad": 1384,
+   "total": 0
+  },
+  {
+   "label": "napalm/hand/arm",
+   "explode": 100,
+   "parts": 323,
+   "count": 52003,
+   "broad": 179,
+   "total": 0
+  },
+  {
+   "label": "napalm/hand/back",
+   "explode": 0,
+   "parts": 323,
+   "count": 52003,
+   "broad": 1755,
+   "total": 0
+  },
+  {
+   "label": "napalm/hand/back",
+   "explode": 50,
+   "parts": 323,
+   "count": 52003,
+   "broad": 1372,
+   "total": 0
+  },
+  {
+   "label": "napalm/hand/back",
+   "explode": 100,
+   "parts": 323,
+   "count": 52003,
+   "broad": 172,
+   "total": 0
+  },
+  {
+   "label": "napalm/hand/none",
+   "explode": 0,
+   "parts": 313,
+   "count": 48828,
+   "broad": 1736,
+   "total": 0
+  },
+  {
+   "label": "napalm/hand/none",
+   "explode": 50,
+   "parts": 313,
+   "count": 48828,
+   "broad": 1356,
+   "total": 0
+  },
+  {
+   "label": "napalm/hand/none",
+   "explode": 100,
+   "parts": 313,
+   "count": 48828,
+   "broad": 170,
+   "total": 0
+  },
+  {
+   "label": "none/hand/arm",
+   "explode": 0,
+   "parts": 306,
+   "count": 46665,
+   "broad": 1670,
+   "total": 0
+  },
+  {
+   "label": "none/hand/arm",
+   "explode": 50,
+   "parts": 306,
+   "count": 46665,
+   "broad": 1323,
+   "total": 0
+  },
+  {
+   "label": "none/hand/arm",
+   "explode": 100,
+   "parts": 306,
+   "count": 46665,
+   "broad": 165,
+   "total": 0
+  },
+  {
+   "label": "none/hand/back",
+   "explode": 0,
+   "parts": 306,
+   "count": 46665,
+   "broad": 1602,
+   "total": 0
+  },
+  {
+   "label": "none/hand/back",
+   "explode": 50,
+   "parts": 306,
+   "count": 46665,
+   "broad": 1311,
+   "total": 0
+  },
+  {
+   "label": "none/hand/back",
+   "explode": 100,
+   "parts": 306,
+   "count": 46665,
+   "broad": 158,
+   "total": 0
+  },
+  {
+   "label": "none/hand/none",
+   "explode": 0,
+   "parts": 296,
+   "count": 43660,
+   "broad": 1583,
+   "total": 0
+  },
+  {
+   "label": "none/hand/none",
+   "explode": 50,
+   "parts": 296,
+   "count": 43660,
+   "broad": 1295,
+   "total": 0
+  },
+  {
+   "label": "none/hand/none",
+   "explode": 100,
+   "parts": 296,
+   "count": 43660,
+   "broad": 156,
+   "total": 0
+  },
+  {
+   "label": "rifle/hand/arm",
+   "explode": 0,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1789,
+   "total": 0
+  },
+  {
+   "label": "rifle/hand/arm",
+   "explode": 50,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1378,
+   "total": 0
+  },
+  {
+   "label": "rifle/hand/arm",
+   "explode": 100,
+   "parts": 318,
+   "count": 50403,
+   "broad": 177,
+   "total": 0
+  },
+  {
+   "label": "rifle/hand/back",
+   "explode": 0,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1721,
+   "total": 0
+  },
+  {
+   "label": "rifle/hand/back",
+   "explode": 50,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1366,
+   "total": 0
+  },
+  {
+   "label": "rifle/hand/back",
+   "explode": 100,
+   "parts": 318,
+   "count": 50403,
+   "broad": 170,
+   "total": 0
+  },
+  {
+   "label": "rifle/hand/none",
+   "explode": 0,
+   "parts": 308,
+   "count": 47278,
+   "broad": 1702,
+   "total": 0
+  },
+  {
+   "label": "rifle/hand/none",
+   "explode": 50,
+   "parts": 308,
+   "count": 47278,
+   "broad": 1350,
+   "total": 0
+  },
+  {
+   "label": "rifle/hand/none",
+   "explode": 100,
+   "parts": 308,
+   "count": 47278,
+   "broad": 168,
+   "total": 0
+  },
+  {
+   "label": "rifle/hip/arm",
+   "explode": 0,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1700,
+   "total": 0
+  },
+  {
+   "label": "rifle/hip/arm",
+   "explode": 50,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1349,
+   "total": 0
+  },
+  {
+   "label": "rifle/hip/arm",
+   "explode": 100,
+   "parts": 318,
+   "count": 50403,
+   "broad": 167,
+   "total": 0
+  },
+  {
+   "label": "rifle/hip/back",
+   "explode": 0,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1634,
+   "total": 0
+  },
+  {
+   "label": "rifle/hip/back",
+   "explode": 50,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1339,
+   "total": 0
+  },
+  {
+   "label": "rifle/hip/back",
+   "explode": 100,
+   "parts": 318,
+   "count": 50403,
+   "broad": 160,
+   "total": 0
+  },
+  {
+   "label": "rifle/hip/none",
+   "explode": 0,
+   "parts": 308,
+   "count": 47278,
+   "broad": 1611,
+   "total": 0
+  },
+  {
+   "label": "rifle/hip/none",
+   "explode": 50,
+   "parts": 308,
+   "count": 47278,
+   "broad": 1321,
+   "total": 0
+  },
+  {
+   "label": "rifle/hip/none",
+   "explode": 100,
+   "parts": 308,
+   "count": 47278,
+   "broad": 158,
+   "total": 0
+  },
+  {
+   "label": "rifle/shield/arm",
+   "explode": 0,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1744,
+   "total": 0
+  },
+  {
+   "label": "rifle/shield/arm",
+   "explode": 50,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1364,
+   "total": 0
+  },
+  {
+   "label": "rifle/shield/arm",
+   "explode": 100,
+   "parts": 318,
+   "count": 50403,
+   "broad": 179,
+   "total": 0
+  },
+  {
+   "label": "rifle/shield/back",
+   "explode": 0,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1636,
+   "total": 0
+  },
+  {
+   "label": "rifle/shield/back",
+   "explode": 50,
+   "parts": 318,
+   "count": 50403,
+   "broad": 1340,
+   "total": 0
+  },
+  {
+   "label": "rifle/shield/back",
+   "explode": 100,
+   "parts": 318,
+   "count": 50403,
+   "broad": 160,
+   "total": 0
+  },
+  {
+   "label": "saber/hand/arm",
+   "explode": 0,
+   "parts": 307,
+   "count": 46971,
+   "broad": 1701,
+   "total": 0
+  },
+  {
+   "label": "saber/hand/arm",
+   "explode": 50,
+   "parts": 307,
+   "count": 46971,
+   "broad": 1347,
+   "total": 0
+  },
+  {
+   "label": "saber/hand/arm",
+   "explode": 100,
+   "parts": 307,
+   "count": 46971,
+   "broad": 171,
+   "total": 0
+  },
+  {
+   "label": "saber/hand/back",
+   "explode": 0,
+   "parts": 307,
+   "count": 46971,
+   "broad": 1633,
+   "total": 0
+  },
+  {
+   "label": "saber/hand/back",
+   "explode": 50,
+   "parts": 307,
+   "count": 46971,
+   "broad": 1335,
+   "total": 0
+  },
+  {
+   "label": "saber/hand/back",
+   "explode": 100,
+   "parts": 307,
+   "count": 46971,
+   "broad": 164,
+   "total": 0
+  },
+  {
+   "label": "saber/hand/none",
+   "explode": 0,
+   "parts": 297,
+   "count": 43956,
+   "broad": 1614,
+   "total": 0
+  },
+  {
+   "label": "saber/hand/none",
+   "explode": 50,
+   "parts": 297,
+   "count": 43956,
+   "broad": 1319,
+   "total": 0
+  },
+  {
+   "label": "saber/hand/none",
+   "explode": 100,
+   "parts": 297,
+   "count": 43956,
+   "broad": 162,
+   "total": 0
+  }
+ ]
+}

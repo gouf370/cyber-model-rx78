@@ -2,15 +2,31 @@
   "source": "https://manual.bandai-hobby.net/pdf/557.pdf",
   "groups": 19,
   "instances": 367,
-  "meshes": 1162,
-  "triangles": 295234,
-  "recesses": 49,
+  "meshes": 1202,
+  "triangles": 1022757,
+  "recesses": 283,
   "markings": {
-    "sites": 91,
+    "sites": 92,
     "designs": 45,
-    "owners": 58
+    "owners": 59
   },
-  "comparisons": 30,
+  "comparisons": 144,
+  "pairs": [
+    {
+      "fileCount": 144,
+      "located": 91,
+      "minMargin": 25.131,
+      "minArea": 14,
+      "minBorder": 27
+    },
+    {
+      "fileCount": 144,
+      "located": 92,
+      "minMargin": 18,
+      "minArea": 64,
+      "minBorder": 12
+    }
+  ],
   "ledger": {
     "A": 33,
     "B": 8,
@@ -29,23 +45,40 @@
     "POM": 3
   },
   "surfaceLayerMeshes": [
-    1044,
-    7,
-    94,
-    17
+    1023,
+    5,
+    156,
+    17,
+    1
   ],
+  "modelViews": {
+    "head": 4,
+    "leg": 4,
+    "shin": 8,
+    "foot": 5,
+    "chest": 4,
+    "body": 4,
+    "surface": 4,
+    "light": 8
+  },
   "assembledVisible": 318,
   "bareBounds": {
     "min": [
-      -42.183843147856685,
-      -0.11800000071526952,
-      -22.5049991607666
+      -50.88082941522793,
+      -1.7642999736885796e-8,
+      -22.682979583740234
     ],
     "max": [
-      42.183843147856685,
-      180.1772699356079,
-      27.63755684193572
+      50.88082941522793,
+      181.43264770507812,
+      25.159829456708007
     ]
+  },
+  "heights": {
+    "headCap": 179.97294236993793,
+    "vFin": 181.43264772272113,
+    "overall": 181.43264772272113,
+    "sole": -1.7642999736885796e-8
   },
   "partAudit": {
     "only": 367,
@@ -75,22 +108,22 @@
   ],
   "equipmentInputs": 72,
   "motion": {
-    "distinctTransforms": 89,
-    "drivers": 39,
+    "distinctTransforms": 336,
+    "drivers": 66,
     "samplesPerTransform": 101,
-    "rotationCount": 8989,
-    "rigidityChecks": 75750,
-    "maxPivotError": 1.0658141036401503e-14,
-    "maxMatrixError": 6.661338147750939e-16,
+    "rotationCount": 33936,
+    "rigidityChecks": 142511,
+    "maxPivotError": 2.1463801355982377e-14,
+    "maxMatrixError": 7.771561172376096e-16,
     "returnError": 0
   },
   "pickAndLayers": {
     "isolated": 367,
-    "minimumPixels": 230,
+    "minimumPixels": 200,
     "groupViews": 228,
     "reachable": 367,
-    "transparentCover": 2615,
-    "behindCanopy": 2365,
+    "transparentCover": 2184,
+    "behindCanopy": 2015,
     "tables": [
       {
         "group": "head",

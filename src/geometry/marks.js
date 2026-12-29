@@ -1,11 +1,44 @@
+import {filmPlan,contour} from './stock.js';
 // Decals are built in the owner's rest space, never in the camera plane.
 // Clip the ink to the actual carrier faces, then resolve which face is outermost.
 // This preserves type counters, bent surfaces, openings, the pick ID and all joints.
 import * as T from 'three';
 import {V,rot,mark,put} from './tools.js';
+import {printWidth} from './print-scale.js';
 import {parts} from '../inventory.js';
-import {artwork,groupFor,describe,kindNames} from './artwork.js';
+import {triangulate} from './lettering.js';
+import {artwork,groupFor,describe} from './artwork.js';
 export const placements=[];
+// The public #01–#91 numbering predates the current mesh builders.
+// Keep the example last and the printed checklist independent of build order.
+export const checklist=`
+head-c4:ア head-c5:ウイ head-d20:え head-d19:え chest-a13:こ chest-a20:かすぬな
+chest-b8:かKかLO chest-b7:はは chest-b4:とと backpack-g10:のうう backpack-g11-1:か
+backpack-g11-2:か waist-e15:し waist-e14:ね right-arm-f13:IHく right-arm-f10:おせ
+right-arm-e1:い right-arm-e2:き right-arm-g3:す left-arm-f13:BHIく left-arm-f10:おそ
+left-arm-e1:あ left-arm-e2:き left-arm-g4:す right-leg-f6:し right-leg-f5:えそ
+right-leg-f9:に right-leg-f12:きそ right-leg-e6:い left-leg-f8:し left-leg-f7:えせ
+left-leg-f9:に left-leg-f12:きせ left-leg-e5:あ right-foot-a16:うさ right-foot-a14:つ
+right-foot-a15:さぬな right-foot-e3:お right-foot-f2:あ left-foot-a16:うけ
+left-foot-a14:つ left-foot-a15:け left-foot-e3:お left-foot-f2:い core-a12:た
+core-d12:く core-a11:た core-d13:く core-a8:MN core-b1:こ shield-d22:ふひちて
+rifle-k20:AF napalm-g14:E bazooka-d1:BG bazooka-k19:C bazooka-k8:D sabers-d3-1:お
+sabers-d3-2:お shield-a17:A
+`.trim().split(/\s+/).flatMap(entry=>{
+ const [part,ids]=entry.split(':');
+ const seen=new Map();
+ return Array.from(ids,id=>{
+   const i=(seen.get(id)||0)+1;seen.set(id,i);
+   return {part,id,key:part+'-'+id.toLowerCase()+(i>1?'-'+i:'')}
+ })
+});
+// Plate numbers identify a location. The ankle arrows printed on page 23
+// point the other way from the calf arrows immediately above them.
+export const oldPrintKey=new Map([
+ ['right-foot-f2-あ','right-foot-f2-い'],
+ ['left-foot-f2-い','left-foot-f2-あ']
+]);
+const order=new Map(checklist.map(({key},i)=>[key,i]));
 const plates=new Map();
 export function resetMarks(){
  placements.length=0;
@@ -16,14 +49,16 @@ function place(parent,id,location,point,angles,width,extra){
  while(node&&!node.userData.p)node=node.parent;
  const p=node?.userData.p;
  if(!p||!groupFor(id))throw Error('Invalid placement '+id);
- const layer=groupFor(id),ordinal=p.markings.filter(v=>v.id===id).length;
- const key=p.key+'-'+(layer===3?id.toLowerCase():id)+(ordinal?'-'+(ordinal+1):'');
+ const layer=extra.example?4:groupFor(id),ordinal=p.markings.filter(v=>v.id===id).length;
+ const key=p.key+'-'+(layer>=3?id.toLowerCase():id)+(ordinal?'-'+(ordinal+1):'');
  const meta={key,part:p.key,group:p.group,id,layer,location,name:describe(id),width,point,angles,...extra};
  p.markings.push(meta);placements.push(meta);
  meta.parent=parent;
  return meta
 }
-export function stamp(parent,id,location,point,width,angles=[0,0,0],opt={}){
+export function stamp(parent,id,location,point,angles=[0,0,0],opt={}){
+ const width=opt.fit??printWidth[id];
+ if(!(width>0))throw Error('No width for '+id);
  return place(parent,id,location,point,angles,width,opt);
 }
 // Foil is burnished over a moulded lens (p.10). Its contoured masks share
@@ -65,7 +100,12 @@ function subtract(a,borders){
  return pieces
 }
 function extent(t){
- return [Math.min(...t.map(p=>p[0])),Math.max(...t.map(p=>p[0])),Math.min(...t.map(p=>p[1])),Math.max(...t.map(p=>p[1]))]
+ let x=Infinity,y=Infinity,u=-Infinity,v=-Infinity;
+ for(let p of t){
+   x=Math.min(x,p[0]);u=Math.max(u,p[0]);
+   y=Math.min(y,p[1]);v=Math.max(v,p[1])
+ }
+ return [x,u,y,v]
 }
 const overlaps=([a,b,c,d],[i,j,k,l])=>a<j-1e-8&&i<b-1e-8&&c<l-1e-8&&k<d-1e-8;
 function carriers(root,frame,box,meta){
@@ -73,14 +113,32 @@ function carriers(root,frame,box,meta){
  let inverse=frame.clone().invert(),m=new T.Matrix4(),p=V();
  root.traverse(obj=>{
    if(!obj.isMesh||obj.userData.layer||meta.base&&!meta.base.includes(obj.userData.color))return;
-   const {attributes:{position:pos},index}=obj.geometry;
+   const {attributes:{position:pos,normal:ns},index}=obj.geometry;
    m.multiplyMatrices(inverse,obj.matrixWorld);
-   const toPoint=i=>p.fromBufferAttribute(pos,index?index.getX(i):i).applyMatrix4(m).toArray();
+   // A placement only spans a few square millimetres. Cull the whole
+   // submesh first, before projecting its triangles and their normals.
    const depth=meta.depth??3.5;
+   const g=obj.geometry;
+   if(!g.boundingBox)g.computeBoundingBox();
+   const local=g.boundingBox.clone().applyMatrix4(m);
+   if(local.max.x<box[0]||local.min.x>box[1]||local.max.y<box[2]||local.min.y>box[3]||
+      local.max.z< -depth||local.min.z>depth)return;
+   const normalMatrix=new T.Matrix3().getNormalMatrix(m);
+   const from=(q,i)=>q.fromBufferAttribute(pos,index?index.getX(i):i).applyMatrix4(m);
+   const toPoint=(q,i)=>{
+     p.fromBufferAttribute(ns,index?index.getX(i):i).applyMatrix3(normalMatrix).normalize();
+     return [q.x,q.y,q.z,p.x,p.y,p.z]
+   };
+   const l=V(),r=V(),t=V();
    for(let i=0;i<(index||pos).count;i+=3){
-     let a=toPoint(i),b=toPoint(i+1),c=toPoint(i+2);
-     if(Math.min(a[2],b[2],c[2])>depth||Math.max(a[2],b[2],c[2])<-depth)continue;
-     const bounds=extent([a,b,c]);if(!overlaps(bounds,box))continue;
+     from(l,i);from(r,i+1);from(t,i+2);
+     if(Math.min(l.z,r.z,t.z)>depth||Math.max(l.z,r.z,t.z)<-depth)continue;
+     const minX=Math.min(l.x,r.x,t.x),maxX=Math.max(l.x,r.x,t.x);
+     if(minX>=box[1]-1e-8||box[0]>=maxX-1e-8)continue;
+     const minY=Math.min(l.y,r.y,t.y),maxY=Math.max(l.y,r.y,t.y);
+     if(minY>=box[3]-1e-8||box[2]>=maxY-1e-8)continue;
+     const bounds=[minX,maxX,minY,maxY];
+     let a=toPoint(l,i),b=toPoint(r,i+1),c=toPoint(t,i+2);
      let den=area(a,b,c);if(Math.abs(den)<1e-8)continue;
      if(den<0){[b,c]=[c,b];den=-den}
      let u=((b[2]-a[2])*(c[1]-a[1])-(c[2]-a[2])*(b[1]-a[1]))/den,
@@ -88,7 +146,16 @@ function carriers(root,frame,box,meta){
      if(Math.hypot(u,v)>(meta.slope||3.2))continue;
      const z=([x,y])=>a[2]+(x-a[0])*u+(y-a[1])*v;
      const border=[p=>area(a,b,p),p=>area(b,c,p),p=>area(c,a,p),p=>depth-z(p),p=>depth+z(p)];
-     faces.push({z,bounds,border,order:faces.length,color:obj.userData.color})
+     const outward=V(-u,-v,1).normalize();
+     const normals=[a,b,c].map(h=>{
+       let n=V(...h.slice(3));if(n.dot(outward)<0)n.negate();
+       return n.dot(outward)>.65?n:outward
+     });
+     const normal=q=>{
+       const ub=area(c,a,q)/den,uc=area(a,b,q)/den;
+       return normals[0].clone().multiplyScalar(1-ub-uc).addScaledVector(normals[1],ub).addScaledVector(normals[2],uc).transformDirection(frame)
+     };
+     faces.push({z,normal,axis:outward.clone().transformDirection(frame),bounds,border,order:faces.length,color:obj.userData.color})
    }
  });
  return faces
@@ -96,15 +163,44 @@ function carriers(root,frame,box,meta){
 function conform(root,meta,frame){
  let {width,id,key,layer}=meta;
  if(!plates.has(id))plates.set(id,artwork(id));
- const art=plates.get(id).map(({t,color})=>({color,t:t.map(([x,y])=>[x*width*.01,y*width*.01])}));
+ // Preserve the artwork's centre on the carrier even when its printed
+ // width differs from the nominal 100-unit working rectangle.
+ const triangles=plates.get(id);
+ const [left,right]=extent(triangles.flatMap(a=>a.t)),scale=width/(right-left);
+ const art=triangles.map(({t,color})=>({color,t:t.map(([x,y])=>[x*scale,y*scale])}));
+ // P.23 kana labels use a clear, unprinted surround. Only apply this to
+ // evidenced adhesive labels. Dry transfers have no backing in this build.
+ const pigment=extent(art.flatMap(o=>o.t));
+ if(layer===2){
+   const {bounds,paper,cut}=filmPlan(key,id,pigment);
+   const ring=contour(bounds,cut);
+   art.unshift(...triangulate(ring).map(t=>({t,color:'film'})));
+   meta.film={bounds,paper,cut};
+ }
+
+ // The transfer lies on the outside of the cylinder. Its width on a flat
+ // sheet is an arc length. Convert it to a chord before face clipping.
+ if(meta.wrapX||meta.wrapY){
+   const k=meta.wrapX?0:1,r=meta.wrapX||meta.wrapY;
+   for(const {t} of art)for(const p of t)p[k]=Math.sin(p[k]/r)*r;
+ }
  const limits=extent(art.flatMap(item=>item.t));
  const surfaces=carriers(root,frame,limits,meta);
  const visible=new Map(),colors=new Set();
- const lift=.009,hold=V();
- let total=0,covered=0,near=Infinity,far=-Infinity;
+ const lift=.009;
+ // Test the winding at the same precision used in the renderer and GLB.
+ // Coplanar fragments can collapse or invert at a clipping boundary.
+ const direction=V(0,0,1).transformDirection(frame);
+ const points=[V(),V(),V()],a3=V(),b3=V();
+ const cast=(corner,v,z)=>{
+   corner.set(v[0],v[1],z).applyMatrix4(frame);
+   corner.set(Math.fround(corner.x),Math.fround(corner.y),Math.fround(corner.z))
+ };
+ let filmTotal=0,filmCovered=0,total=0,covered=0,near=Infinity,far=-Infinity;
  for(let {t,color} of art){
-   const a=area(...t);total+=Math.abs(a);
-   if(!visible.has(color))visible.set(color,[]);
+   const a=area(...t),film=color==='film';
+   if(film)filmTotal+=Math.abs(a);else total+=Math.abs(a);
+   if(!visible.has(color))visible.set(color,{positions:[],normals:[]});
    const buf=visible.get(color),bbox=extent(t);
    const faces=surfaces.filter(f=>overlaps(f.bounds,bbox));
    for(const f of faces){
@@ -125,10 +221,21 @@ function conform(root,meta,frame){
          let p=poly[0],q=poly[i-1],r=poly[i],d=area(p,q,r);
          if(Math.abs(d)<2e-9)continue;
          if(d<0)[q,r]=[r,q];
-         covered+=Math.abs(d);colors.add(f.color);
-         for(let v of [p,q,r]){
-           let z=f.z(v);near=Math.min(near,z);far=Math.max(far,z);
-           hold.set(v[0],v[1],z+lift).applyMatrix4(frame);buf.push(hold.x,hold.y,hold.z)
+         const triangle=[p,q,r],levels=triangle.map(f.z);
+         for(let j=0;j<3;j++)cast(points[j],triangle[j],levels[j]+(film?.004:lift));
+         a3.subVectors(points[1],points[0]);b3.subVectors(points[2],points[0]);
+         // A rounded sliver can remain front-facing yet stand almost
+         // perpendicular to its own plastic. Reject that collapsed edge.
+         const n=a3.cross(b3);
+         if(n.dot(direction)<=0||n.dot(f.axis)<.1*n.length())continue;
+         if(film)filmCovered+=Math.abs(d);
+         else {
+           covered+=Math.abs(d);colors.add(f.color);
+           near=Math.min(near,...levels);far=Math.max(far,...levels)
+         }
+         for(let j=0;j<3;j++){
+           buf.positions.push(...points[j].toArray());
+           buf.normals.push(...f.normal(triangle[j]).toArray())
          }
        }
      }
@@ -136,20 +243,23 @@ function conform(root,meta,frame){
  }
  let faces=0;
  mark(()=>{
-   for(let [color,positions] of visible){
+   for(let [color,{positions,normals}] of visible){
      if(!positions.length)continue;
-     faces+=positions.length/9;
+     if(color!=='film')faces+=positions.length/9;
      const geo=new T.BufferGeometry();
      geo.setAttribute('position',new T.Float32BufferAttribute(positions,3));
-     geo.computeVertexNormals();put(root,color,geo);
+     geo.setAttribute('normal',new T.Float32BufferAttribute(normals,3));put(root,color,geo);
    }
  },layer,key);
  if(!faces){near=far=0}
  meta.coverage=covered/total;meta.faceCount=faces;meta.range=[near,far];meta.baseColors=[...colors];
- meta.height=limits[3]-limits[2];
+ if(filmTotal)meta.filmCoverage=filmCovered/filmTotal;
+ meta.height=pigment[3]-pigment[2];
  return (near+far)/2+lift;
 }
 export function settleMarks(){
+ // Keep every numbered guide entry stable even when new examples are added.
+ placements.sort((a,b)=>order.get(a.key)-order.get(b.key));
  for(let p of parts){
    if(!p.markings.length)continue;
    const root=p.node;root.updateMatrixWorld(true);
@@ -163,6 +273,6 @@ export function settleMarks(){
      delete meta.parent;
    }
    const list=p.markings.map(v=>v.id+' '+v.name+'（'+v.location+'）').join(' · ');
-   p.decals=(p.markings[0].layer===1?'p.10 箔贴 · ':'p.23 · ')+list
+   p.decals=(p.markings[0].example?'作例加贴 · ':p.markings[0].layer===1?'p.10 箔贴 · ':'p.23 · ')+list
  }
 }
